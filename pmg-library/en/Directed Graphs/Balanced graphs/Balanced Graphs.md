@@ -2,8 +2,8 @@
 title: Balanced Graphs
 date: 2026-10-24
 updated: 2026-12-12
-revision: 6
-translated_revision: 5
+revision: 7
+translated_revision: 6
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -23,7 +23,7 @@ aliases:
 
 This series extends PMG to **balanced graphs**: the total incoming weight equals the outgoing weight at every vertex. Undirected graphs form the symmetric special case. Balance retains boundary forms, a finite Laplacian exponential, and one common spanning-tree coefficient. Asymmetry adds a directional bilinear pairing and circulation.
 
-Twelve notes form a complete introductory route. Algebraic definitions precede interpretations: one-way resistances are defined by form potentials and subsequently interpreted as hitting times. Electrical and geometric explanations state their applicability conditions.
+The first twelve notes form an introductory route. Note 13 continues the geometric part of the series and builds on notes 6 and 7. Algebraic definitions precede interpretations: one-way resistances are defined by form potentials and subsequently interpreted as hitting times. Electrical and geometric explanations state their applicability conditions.
 
 ## Place in the library
 
@@ -51,6 +51,7 @@ Secondary thematic entries:
 | 10 | [[Balancing a Directed Graph by Spanning-Tree Potentials]] | Unique normalized scaling of outgoing couplings, computation, limitations, and the additive alternative |
 | 11 | [[Toponomes of Balanced Graphs and Directed Forests]] | Rooted-forest types, two normalizations, the symmetric limit, determinants, and information loss |
 | 12 | [[Permutation Digraphs and Cycle Combinatorics]] | Degree-one graphs, cycle probabilities and means, marked paths, and regular-graph decompositions |
+| 13 | [[Resistance Symmetrization of a Balanced Graph]] | Realizability of pair resistances, the three-vertex case and a smallest counterexample |
 
 ## Main results
 
@@ -106,6 +107,6 @@ For $i\to j$, the first index denotes the source and the second the receiver. Th
 
 Circulation forms are defined beyond Laplacians with nonnegative weights. A toponome refers to a chosen forest representation, not an arbitrary polyform expression. Triangulating circulation does not imply a positive decomposition into directed 3-cycles.
 
-The general algebra of marked types, component probabilities in regular balanced graphs, resistance symmetrization, and connections between circulation, electrodynamics, and holonomy remain research topics. Their questions and sources are recorded in the [[en/Getting Started and Foundations/Navigation/Library Map|library map]].
+The general algebra of marked types, component probabilities in regular balanced graphs, structural classes admitting resistance symmetrization, and connections between circulation, electrodynamics, and holonomy remain research topics. Their questions and sources are recorded in the [[en/Getting Started and Foundations/Navigation/Library Map|library map]].
 
 Proofs appear in the individual notes; computations supplement them. References to established results accompany the corresponding constructions. General definitions and terminology are in [[Core specification]] and [[PMG terminology]]; the core's main graph model remains symmetric.

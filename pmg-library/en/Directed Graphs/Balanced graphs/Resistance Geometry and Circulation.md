@@ -1,15 +1,15 @@
 ---
 title: Resistance Geometry and Circulation
 date: 2026-10-24
-updated: 2026-11-13
-revision: 5
+updated: 2026-12-12
+revision: 6
+translated_revision: 9
 status: draft
 text_prepared_by: ChatGPT
 translation_key: resistance-geometry-and-circulation
 lang: en
 description: Euclidean pair geometry, circulation as nonreciprocal response, and a three-vertex resistance formula combining area and circulation.
 order: 7
-source_revision: 8
 aliases:
   - "en/Balanced graphs/Resistance Geometry and Circulation"
   - "en/Directed Graphs and Extensions/Balanced graphs/Resistance Geometry and Circulation"
@@ -88,7 +88,7 @@ Write $\mathbf S=(\mathbf L+\mathbf L^{\mathsf T})/2$ for the symmetrized Laplac
 
 Ordinary distance geometry thus survives directed couplings. For the continuous-time walk with generator $-\mathbf L$, the identity $H_{ij}=nr_{ij}$ interprets $nR_{ij}$ as the mean time to reach $j$ from $i$ and return. Euclidean geometry of such times for nonreversible chains is studied in [1].
 
-Generally, $g$ differs from the resistance metric of $\mathbf S$: inversion and symmetrization do not commute. Directionality affects distances even though distances themselves are symmetric.
+Generally, $g$ differs from the resistance metric of $\mathbf S$: inversion and symmetrization do not commute. Directionality affects distances even though distances themselves are symmetric. [[Resistance Symmetrization of a Balanced Graph]] gives a criterion for the existence of an undirected network with the same table of distances.
 
 ### Example: the unit directed 3-cycle
 

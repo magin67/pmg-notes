@@ -1,15 +1,15 @@
 ---
 title: Balancing a Directed Graph by Spanning-Tree Potentials
 date: 2026-10-24
-updated: 2026-11-11
-revision: 3
+updated: 2026-12-12
+revision: 4
+translated_revision: 4
 status: draft
 text_prepared_by: ChatGPT
 lang: en
 translation_key: directed-graph-balancing-by-spanning-tree-potentials
 order: 10
 description: 'Positive scaling of outgoing couplings by spanning-tree potentials: uniqueness, computation, applications, and comparison with additive balancing.'
-source_revision: 3
 aliases:
   - "en/Balanced graphs/Balancing a Directed Graph by Spanning-Tree Potentials"
   - "en/Directed Graphs and Extensions/Balanced graphs/Balancing a Directed Graph by Spanning-Tree Potentials"
@@ -320,7 +320,7 @@ If a disconnected graph has strongly connected weak components, balance each sep
 
 After balancing, $\mathbf L_{\mathrm{bal}}$ has zero row and column sums. It admits [[The Bilinear Laplacian of a Balanced Graph|boundary-form representations]], [[One-Way Resistance and Hitting Times|one-way resistances]], and the [[The Isotropic Space and Sphere of a Balanced Graph|balanced isotropic construction]]. The resulting parameters belong to the balanced graph; assigning them to the original digraph needs a separate definition.
 
-Another transformation is resistance symmetrization using $R_{ij}=r_{ij}+r_{ji}$. It preserves pair resistances and removes the metric's circulation part, but may require negative coupling weights. This is a separate question from balancing by spanning-tree potentials.
+Another transformation is [[Resistance Symmetrization of a Balanced Graph|resistance symmetrization]] using $R_{ij}=r_{ij}+r_{ji}$. It preserves pair resistances and removes the metric's circulation part, but may require negative coupling weights. This is a separate question from balancing by spanning-tree potentials.
 
 ## Status and sources
 

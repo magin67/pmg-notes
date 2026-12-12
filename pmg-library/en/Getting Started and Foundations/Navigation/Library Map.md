@@ -1,9 +1,9 @@
 ---
 title: Library Map
 date: 2026-11-11
-updated: 2026-11-21
-revision: 18
-translated_revision: 104
+updated: 2026-12-12
+revision: 19
+translated_revision: 105
 status: published
 text_prepared_by: ChatGPT
 lang: en
@@ -20,7 +20,7 @@ The map shows which PMG directions are developed in the library, how they connec
 
 ## Library contents
 
-The library has 20 bilingual series, with 144 substantive notes in each language. Navigators, references, bibliographies, and programming examples are counted separately. The [[en/Getting Started and Foundations/Navigation/Thematic Index|Thematic Index]] provides the complete series list and search by tags.
+The library has 20 bilingual series, with 145 substantive notes in each language. Navigators, references, bibliographies, and programming examples are counted separately. The [[en/Getting Started and Foundations/Navigation/Thematic Index|Thematic Index]] provides the complete series list and search by tags.
 
 Definitions and conventions are recorded in [[en/Getting Started and Foundations/Foundations/Core specification|Core Specification]] and [[en/Getting Started and Foundations/Foundations/PMG terminology|Terminology]]. Series navigators give reading order and prerequisites.
 
@@ -47,7 +47,7 @@ One direction can span several series, and a series can cover several directions
 | А03 | **Partitions and toponomes.** Algebra of the second kind, coefficient tables, forest polynomials, and graph realizability. Developed in two series. | [[en/Polyform Algebra and Combinatorics/Partition toponomes/Partition Toponomes\|Partition Toponomes]]<br>[[en/Polyform Algebra and Combinatorics/Polynomial toponomes/Polynomial Toponomes\|Polynomial Toponomes]] |
 | А04 | **Metric distribution and path intersections.** The operator $D_L$, edge influence, the tree case, and higher grades. A joint series with Д04. | [[en/Resistance Geometry and Duality/Metric Distributions and Edge Influence/Metric Distributions and Edge Influence\|Metric Distributions and Edge Influence]] |
 | А05 | **KVP and oriented extensions.** Pair-data projectors, KVPOU, the Green matrix, resistances, potentials, and applications. | [[en/Invariants, Decompositions, and Spectra/KVP decomposition/KVP Decomposition and Oriented Extensions\|KVP Decomposition and Oriented Extensions]] |
-| А06 | **Balanced and general digraphs.** Balance, the bilinear exponential, circulation, directed geometry, spheres, forests, and permutation digraphs. Polyforms of general digraphs, rooted potentials and boundary measurements. | [[en/Directed Graphs/Balanced graphs/Balanced Graphs\|Balanced Graphs]] · [[en/Directed Graphs/Digraph Polyforms/Digraph Polyforms\|Digraph Polyforms]] |
+| А06 | **Balanced and general digraphs.** Balance, the bilinear exponential, circulation, directed geometry, spheres, forests, and permutation digraphs. [[en/Directed Graphs/Balanced graphs/Resistance Symmetrization of a Balanced Graph\|Resistance symmetrization criterion]] and a smallest counterexample. Polyforms of general digraphs, rooted potentials and boundary measurements. | [[en/Directed Graphs/Balanced graphs/Balanced Graphs\|Balanced Graphs]] · [[en/Directed Graphs/Digraph Polyforms/Digraph Polyforms\|Digraph Polyforms]] |
 | А07 | **Combinatorial potentials.** Ordinary and cyclic partitions, both kinds of potential, path-cycle states, and forest counting. | [[en/Polyform Algebra and Combinatorics/Combinatorial potentials/Combinatorial Potentials\|Combinatorial Potentials]] |
 | А08 | **Permutations, invariants, and Galois theory.** A research direction. The starting result on permutation invariance is developed in А01. | [[en/Polyform Algebra and Combinatorics/Symmetric polyforms/Fundamental Theorem of Symmetric Polyforms\|Fundamental Theorem of Symmetric Polyforms]] |
 
@@ -159,7 +159,7 @@ These questions extend beyond the agreed scope of the published series. “Plann
 
 **Algebra of labeled paths and cycles (А07, О01).** Define a general product, unit, associativity, coefficients, and potential behavior. Compare path-cycle constructions with partial permutations and Laguerre digraphs. Mixed-state potential formulas are already proved. Deferred. [[en/Directed Graphs/Balanced graphs/Permutation Digraphs and Cycle Combinatorics|Permutation Digraphs and Cycle Combinatorics]] · [Deb](https://arxiv.org/abs/2304.14487) · [Generalized Laguerre, rook, and Lah polynomials](https://arxiv.org/abs/2312.11081) · [Chow, path-cycle symmetric function](https://timothychow.net/pathcycle.pdf)
 
-**Resistance symmetrization of a balanced graph (А06, Г02).** For a connected balanced graph, double centering the table $R_{ij}=r_{ij}+r_{ji}$ gives the symmetric part of the Green matrix. When is the pseudoinverse of that symmetric part a Laplacian with nonnegative conductances? Which metric parameters does the resulting network preserve? For digraphs with positive total spanning-tree potential, [[en/Directed Graphs/Digraph Polyforms/How to Normalize One-Way Resistance in an Unbalanced Digraph|normalization by total rooted potential]] defines the one-way resistances. [[en/Directed Graphs/Balanced graphs/Resistance Geometry and Circulation|Resistance Geometry and Circulation]] · [[en/Getting Started and Foundations/Foundations/Core specification|Core Specification]]
+**Resistance symmetrization of a balanced graph (А06, Г02).** [[en/Directed Graphs/Balanced graphs/Resistance Symmetrization of a Balanced Graph|Resistance Symmetrization of a Balanced Graph]] gives a sign criterion in terms of the original Laplacian. Every three-vertex case is realizable, and a four-vertex counterexample is given. Which classes of balanced graphs admit a realization for all weights preserving balance and connectivity? When are full higher-grade boundary potentials preserved? For digraphs with positive total spanning-tree potential, [[en/Directed Graphs/Digraph Polyforms/How to Normalize One-Way Resistance in an Unbalanced Digraph|normalization by total rooted potential]] defines the one-way resistances. [[en/Directed Graphs/Balanced graphs/Resistance Geometry and Circulation|Resistance Geometry and Circulation]] · [[en/Getting Started and Foundations/Foundations/Core specification|Core Specification]]
 
 **Directed-forest types (А03, А06).** Determine root and direction data sufficient for toponome products and study the full toponome under arc reversal. Investigate directed matroid inequalities and data realizability. Transpose invariance of the Laplacian polynomial is already proved. To investigate. [[en/Directed Graphs/Balanced graphs/Toponomes of Balanced Graphs and Directed Forests|Toponomes of Balanced Graphs and Directed Forests]]
 

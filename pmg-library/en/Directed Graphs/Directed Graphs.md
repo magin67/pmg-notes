@@ -1,8 +1,9 @@
 ---
 title: Directed Graphs
 date: 2026-11-01
-updated: 2026-11-21
-revision: 14
+updated: 2026-12-12
+revision: 15
+translated_revision: 15
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -22,7 +23,7 @@ What changes when couplings become directed and constructions become nonsymmetri
 
 ## Series in this section
 
-- **[[en/Directed Graphs/Balanced graphs/Balanced Graphs|Balanced Graphs]]** (12 notes). Balance, the bilinear Laplacian, circulation, one-way resistances, balancing, and directed forests.
+- **[[en/Directed Graphs/Balanced graphs/Balanced Graphs|Balanced Graphs]]** (13 notes). Balance, the bilinear Laplacian, circulation, one-way resistances, balancing, and directed forests.
 - **[[en/Directed Graphs/Digraph Polyforms/Digraph Polyforms|Digraph Polyforms]]** (8 notes). The forest expansion gives the rooted potentials. Their sum normalizes the measurements of pairs and boundaries. The one-way resistance table gives the directed scalar product. Together with the relative rooted potentials it recovers the arc weights.
 
 ## Reading route
