@@ -1,8 +1,8 @@
 ---
 title: "Cores, Seams, and Admissible Chains"
 date: 2026-10-31
-updated: 2026-11-18
-revision: 5
+updated: 2026-12-12
+revision: 6
 translated_revision: 12
 status: draft
 text_prepared_by: ChatGPT
@@ -20,7 +20,7 @@ The same collection of cycles can be assembled into different graphs. The positi
 
 We begin with open chains of cycles. Changes of configuration with fixed ordered core and seam sizes must be distinguished from permuting seams, branching, and closure. The two chains of three hexagons below provide the initial example: the graphs are nonisomorphic but have the same spanning-tree count and resistance radius. The general explanation is given in [[en/Graph Transformations and Gluing/Chains of cores/Why Chain Configuration Preserves Matroid Parameters|Why Chain Configuration Preserves Matroid Parameters]], and the spanning-tree calculation in [[en/Graph Transformations and Gluing/Chains of cores/Spanning-Tree Polynomials of Chains - Determinant and Recurrence|Spanning-Tree Polynomials of Chains - Determinant and Recurrence]].
 
-Here we define the object and its sequential assembly rule. Boundary data come from [[en/Graph Transformations and Gluing/Boundary polynomials and graph gluing/Boundary Forest States - What to Retain from a Component|Boundary Forest States - What to Retain from a Component]] and [[en/Graph Transformations and Gluing/Boundary polynomials and graph gluing/Gluing Components by Pairing Boundary Data|Gluing Components by Pairing Boundary Data]]; the necessary definitions are recalled below. Matroid and spectral characteristics are distinguished in [[en/Invariants, Decompositions, and Spectra/Matroid parameters and forest characteristics of graphs/Forest Coefficients - Grade, Components, and Corank|Forest Coefficients - Grade, Components, and Corank]] and [[en/Polyform Algebra and Combinatorics/Polynomial toponomes/Forest Coefficients and the Laplacian Polynomial|Forest Coefficients and the Laplacian Polynomial]].
+[[Weaving Graphs - Plug Socket and Recurrence|Weaving Graphs]] derives a recurrence directly from boundary data for repeated copies of one piece with a plug and a socket. Here we define a chain of cycles and how to assemble it step by step. Boundary data come from [[en/Graph Transformations and Gluing/Boundary polynomials and graph gluing/Boundary Forest States - What to Retain from a Component|Boundary Forest States - What to Retain from a Component]] and [[en/Graph Transformations and Gluing/Boundary polynomials and graph gluing/Gluing Components by Pairing Boundary Data|Gluing Components by Pairing Boundary Data]]; the necessary definitions are recalled below. Matroid and spectral characteristics are distinguished in [[en/Invariants, Decompositions, and Spectra/Matroid parameters and forest characteristics of graphs/Forest Coefficients - Grade, Components, and Corank|Forest Coefficients - Grade, Components, and Corank]] and [[en/Polyform Algebra and Combinatorics/Polynomial toponomes/Forest Coefficients and the Laplacian Polynomial|Forest Coefficients and the Laplacian Polynomial]].
 
 > [!note] Origins of the constructions
 > **From the literature.** Polygon chains whose adjacent cycles share one edge are studied by [Chen–Mohar, §3, Lemma 3.1 and the following paragraph](https://arxiv.org/html/1907.08450v1#S3). Forest connectivity tables and the operations of introducing, forgetting, and joining boundaries are used by [Mannens–Nederlof, §4.3, Definition 4.14 and Lemmas 4.17, 4.18, 4.21](https://arxiv.org/html/2307.01046#S4.SS3).

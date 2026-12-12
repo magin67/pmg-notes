@@ -1,9 +1,9 @@
 ---
 title: Partition Forms and the Tetrahedron Identity
 date: 2026-10-18
-updated: 2026-11-10
-revision: 6
-source_revision: 6
+updated: 2026-12-12
+revision: 7
+translated_revision: 7
 status: draft
 text_prepared_by: ChatGPT
 translation_key: partition-forms-and-tetrahedron-identity
@@ -350,6 +350,8 @@ The left-hand side of (1) contains three forms with unit coefficients, whereas t
 > Both sides of (1) are preserved by every permutation of the four vertices. A permutation merely rearranges the terms; any orientation signs disappear in the quadratic forms. The identity therefore also provides an example of equality between symmetric polyforms. Their general properties are treated separately.
 >
 > For the continuation of the structural series, the relevant mechanism is how the equality is obtained: a zero sum of boundaries yields an equality of quadratic forms. Extending such identities to larger vertex sets and obtaining new relations by multiplying forms are treated in [[Constructing Structural Identities]].
+
+[[The Second-Order Symmetric Potential and KVP Decomposition]] applies the identity to the resistance metric and decomposes its numerical value into K, V and P components. It also relates the P component to a sum of squares of four-point polar responses.
 
 ## Related results
 

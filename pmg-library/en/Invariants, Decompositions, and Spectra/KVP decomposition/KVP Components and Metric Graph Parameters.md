@@ -1,9 +1,9 @@
 ---
 title: KVP Components and Metric Graph Parameters
 date: 2026-10-26
-updated: 2026-11-11
-revision: 3
-translated_revision: 6
+updated: 2026-12-12
+revision: 4
+translated_revision: 7
 status: draft
 text_prepared_by: ChatGPT
 translation_key: kvp-components-and-graph-metric-parameters
@@ -80,7 +80,7 @@ $$
 
 These are parameters of different tables. Their connection passes through nonlinear Laplacian inversion, as shown in [[KVP Decomposition of the Green Matrix and Resistances]].
 
-Here w corresponds to $v^{(R)}$ in the Green-matrix note. The next note, on the second-order potential, denotes the same vector by v; in the present note, v already denotes degree deviations of the conductances C.
+Here $w=v^{(R)}$ in the notation of [[KVP Decomposition of the Green Matrix and Resistances|the note on the Green matrix]]. In [[The Second-Order Symmetric Potential and KVP Decomposition]] this vector is denoted by $v$. Here $v$ already denotes the weighted degree deviations for the conductance table $C$.
 
 ## Which components the Kirchhoff index and centralities see
 

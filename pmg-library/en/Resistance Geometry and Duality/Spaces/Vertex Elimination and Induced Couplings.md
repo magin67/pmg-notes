@@ -1,9 +1,9 @@
 ---
 title: Vertex Elimination and Induced Couplings
 date: 2026-10-14
-updated: 2026-11-10
-revision: 7
-translated_revision: 7
+updated: 2026-12-12
+revision: 8
+translated_revision: 8
 status: draft
 text_prepared_by: ChatGPT
 lang: en

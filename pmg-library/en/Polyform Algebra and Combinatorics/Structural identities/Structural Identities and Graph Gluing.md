@@ -1,9 +1,9 @@
 ---
 title: Structural Identities and Graph Gluing
 date: 2026-10-18
-updated: 2026-11-10
-revision: 4
-source_revision: 3
+updated: 2026-12-12
+revision: 5
+translated_revision: 5
 status: draft
 text_prepared_by: ChatGPT
 translation_key: structural-identities-and-graph-gluing

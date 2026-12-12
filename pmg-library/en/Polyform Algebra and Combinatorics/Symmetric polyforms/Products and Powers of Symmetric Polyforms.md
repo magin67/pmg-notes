@@ -1,9 +1,9 @@
 ---
 title: "Products and Powers of Symmetric Polyforms"
 date: 2026-10-19
-updated: 2026-11-10
-revision: 6
-source_revision: 7
+updated: 2026-12-12
+revision: 7
+translated_revision: 8
 status: draft
 text_prepared_by: ChatGPT
 translation_key: products-and-powers-of-symmetric-polyforms
@@ -400,7 +400,7 @@ E_5[1]E_5[2]
 =15E_5[3]
 $$
 
-Here we used $E_5[2,1]=3E_5[3]$, expanded in the [[Fundamental Theorem of Symmetric Polyforms#Five vertices: type $[2,1]$|example on five vertices]]. The result is
+Here we used $E_5[2,1]=3E_5[3]$, expanded in the [[Fundamental Theorem of Symmetric Polyforms#A triple and a pair on five vertices|example on five vertices]]. The result is
 
 $$
 \begin{aligned}
@@ -422,7 +422,7 @@ $$
 =36E_6[4]
 $$
 
-The last step uses $E_6[2,2]=3E_6[4]$ from the [[Fundamental Theorem of Symmetric Polyforms#Six vertices: type $[2,2]$|example with two triples]]. The expanded result is
+The last step uses $E_6[2,2]=3E_6[4]$ from the [[Fundamental Theorem of Symmetric Polyforms#Two triples on six vertices|example with two triples]]. The expanded result is
 
 $$
 \begin{aligned}

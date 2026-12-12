@@ -1,9 +1,9 @@
 ---
 title: Basis and Dimension of the Space of Partition Forms
 date: 2026-10-18
-updated: 2026-11-10
-revision: 4
-source_revision: 5
+updated: 2026-12-12
+revision: 5
+translated_revision: 6
 status: draft
 text_prepared_by: ChatGPT
 translation_key: partition-form-basis-and-dimension
@@ -220,7 +220,7 @@ $$
 
 Structural identities concern the forms $q_\pi$. They do not imply that the original coefficients $g_\pi$, such as weight sums of forests of specified types, satisfy the same relations.
 
-[[Structural Identities and Graph Gluing]] proves how the spanning-tree coefficient of a glued graph is expressed by such a pairing of polyforms on the shared vertices. It also considers the reverse reading of the construction: computing from a prescribed graph decomposition. The full unrooted spanning-forest polynomial requires a separate compatibility check; the result about $\beta$ does not transfer to it automatically. Here $C_n$ describes a linear space of forms and is not asserted to be the minimum number of arbitrary, possibly nonlinear, parameters of a particular graph.
+[[Structural Identities and Graph Gluing]] proves how the spanning-tree coefficient of a glued graph is expressed by such a pairing of polyforms on the shared vertices. It also considers the reverse reading of the construction: computing from a prescribed graph decomposition. The full unrooted spanning-forest polynomial requires a separate compatibility check; the result about $\beta$ does not transfer to it automatically. [[The Four-Point Passport and State Reduction]] proves that the full forest pairing has Catalan rank and explains why its radical differs from the structural kernel despite their equal dimensions. Here $C_n$ describes a linear space of forms and is not asserted to be the minimum number of arbitrary, possibly nonlinear, parameters of a particular graph.
 
 ## Why the chosen forms span the space
 

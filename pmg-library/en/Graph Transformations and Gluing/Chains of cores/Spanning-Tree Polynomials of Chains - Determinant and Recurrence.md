@@ -1,8 +1,8 @@
 ---
 title: "Spanning-Tree Polynomials of Chains: Determinant and Recurrence"
 date: 2026-10-31
-updated: 2026-11-18
-revision: 5
+updated: 2026-12-12
+revision: 6
 translated_revision: 10
 status: draft
 text_prepared_by: ChatGPT
@@ -18,7 +18,7 @@ Russian version: [[ru/Преобразования и сочленения гр�
 
 The spanning-tree count of a chain can be computed from a matrix whose size is the number of cores. Its tridiagonal structure gives a two-step recurrence. The same matrix explains why seam positions within cores do not affect the result, whereas permuting seam lengths may change it.
 
-The graph construction and shared-edge rules are specified in [[en/Graph Transformations and Gluing/Chains of cores/Cores, Seams, and Admissible Chains|Cores, Seams, and Admissible Chains]]. The common dual multigraph and invariance of the cycle matroid for fixed ordered sizes are established in [[en/Graph Transformations and Gluing/Chains of cores/Why Chain Configuration Preserves Matroid Parameters|Why Chain Configuration Preserves Matroid Parameters]]. Here we apply that construction to spanning-tree counts and relate the resulting polynomials to continuants and Chebyshev polynomials.
+The graph construction and shared-edge rules are specified in [[en/Graph Transformations and Gluing/Chains of cores/Cores, Seams, and Admissible Chains|Cores, Seams, and Admissible Chains]]. The common dual multigraph and invariance of the cycle matroid for fixed ordered sizes are established in [[en/Graph Transformations and Gluing/Chains of cores/Why Chain Configuration Preserves Matroid Parameters|Why Chain Configuration Preserves Matroid Parameters]]. Here we apply that construction to spanning-tree counts and relate the resulting polynomials to continuants and Chebyshev polynomials. [[Weaving Graphs - Plug Socket and Recurrence|Weaving Graphs]] gives a complementary derivation using a fixed runner and two spanning states. It also applies to runners other than paths.
 
 > [!note] Origins of the results
 > The recurrence for polygon chains with one shared edge between adjacent cycles is given by [Chen–Mohar, §3, Lemma 3.1](https://arxiv.org/html/1907.08450v1#S3). The treatment of an arbitrary connected seam below follows from dual-edge multiplicities and the matrix-tree theorem. The continuant expansion and passage to Chebyshev polynomials are standard algebraic constructions; we use the recurrence in [DLMF, §18.9(i), Table 18.9.1](https://dlmf.nist.gov/18.9.i). Examples and normalizations are checked separately. No priority is claimed for these families.

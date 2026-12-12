@@ -1,8 +1,8 @@
 ---
 title: "From the Forest Passport to Spectral Boundary Data"
 date: 2026-10-30
-updated: 2026-11-11
-revision: 5
+updated: 2026-12-12
+revision: 6
 translated_revision: 8
 status: draft
 text_prepared_by: ChatGPT
@@ -327,7 +327,7 @@ Before calculation, specify the vertex order in both pairs, any overlap between 
 
 Formulas (12) and (15) retain the previous active pair $(a,b)$. Moving the boundary to other vertices is a separate operation: it requires the locations of the input and output in the attached core and a corresponding transformation of minors. It cannot be obtained merely by renaming the old $B,C$.
 
-For a specified family of cores, this setting prepares a transfer method. This note establishes passport sufficiency for gluing at a fixed two-point boundary. A separate [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Transfer to a New Boundary|Spectral Transfer to a New Boundary]] proves closure on five coordinates for the specified two-vertex attachment. Classification of open SLR chains and decoding of their full marked state are developed in [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers: Results and Open Questions]]; injectivity of one polynomial or one scalar value remains open for arbitrary length.
+For a fixed family of cores, this construction leads to a transfer method. The passport suffices for gluing along a fixed pair. [[Spectral Transfer to a New Boundary]] proves closure of the five coordinates when the old fragment and the core meet only at the input pair and the new pair lies in the core. It gives three explicit transitions for a unit hexagon. [[SLR Codes of Hexagonal Chains]] classifies open hexagonal chains, and [[Rooted Forests and Decoding the Boundary State]] reconstructs them from the full marked state. Whether one polynomial or one scalar distinguishes all such chains remains open in [[Spectral Distinguishability of SLR Chains]].
 
 ## Status of the results and checks
 

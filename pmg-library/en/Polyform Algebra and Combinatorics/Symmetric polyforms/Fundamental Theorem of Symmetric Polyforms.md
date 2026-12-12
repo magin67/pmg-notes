@@ -1,9 +1,9 @@
 ---
 title: "Fundamental Theorem of Symmetric Polyforms"
 date: 2026-10-19
-updated: 2026-11-10
-revision: 7
-source_revision: 11
+updated: 2026-12-12
+revision: 8
+translated_revision: 12
 status: draft
 text_prepared_by: ChatGPT
 translation_key: fundamental-theorem-of-symmetric-polyforms
@@ -330,7 +330,7 @@ $$
 
 The number of omitted zeros in these two formulas is determined by $n$, according to the [[Symmetric Polyforms - Types and Normalizations#When zeros may be omitted|convention for omitting zero components]].
 
-### Five vertices: type $[2,1]$
+### A triple and a pair on five vertices
 
 On the set $\{a,b,c,d,e\}$, the equality $E_5[2,1]=3E_5[3,0]$ expands as follows:
 
@@ -374,7 +374,7 @@ The left-hand side contains all $15$ partitions into three unordered pairs. To e
 
 The right-hand side contains all $15$ four-vertex boundaries with coefficient $2$; the two remaining vertices form separate singleton blocks. Thus the equality relates expressions with coefficient sums $15$ and $30$.
 
-### Six vertices: type $[2,2]$
+### Two triples on six vertices
 
 On the same vertex set, the equality $E_6[2,2]=3E_6[4,0]$ expands to
 

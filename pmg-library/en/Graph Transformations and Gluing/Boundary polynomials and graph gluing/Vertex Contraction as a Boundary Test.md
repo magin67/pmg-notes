@@ -1,9 +1,9 @@
 ---
 title: "Vertex Contraction as a Boundary Test"
 date: 2026-10-30
-updated: 2026-11-11
-revision: 3
-translated_revision: 9
+updated: 2026-12-12
+revision: 4
+translated_revision: 10
 status: draft
 text_prepared_by: ChatGPT
 lang: en

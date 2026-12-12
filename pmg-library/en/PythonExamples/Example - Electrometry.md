@@ -1,9 +1,9 @@
 ---
 title: "Example: Electrometry"
 date: 2026-11-13
-updated: 2026-11-15
-revision: 2
-translated_revision: 2
+updated: 2026-12-12
+revision: 3
+translated_revision: 3
 status: draft
 text_prepared_by: ChatGPT
 translation_key: python-electrometry
@@ -469,7 +469,7 @@ Residuals are relative to the corresponding input data, with each pair divided b
 
 ## Additional experiment - controlled shunting
 
-[[en/Resistance Geometry and Duality/Electrometry/Controlled Shunting and Resistance Reconstruction|Controlled Shunting and Resistance Reconstruction]] includes a separate [verification script](<../Resistance Geometry and Duality/Electrometry/data/Verify shunting.py>) with the same pinned revision of `polyform_algebra`. It runs as an ordinary Python program and supplements the four notebook calculations.
+[[en/Resistance Geometry and Duality/Electrometry/Controlled Shunting and Resistance Reconstruction|Controlled Shunting and Resistance Reconstruction]] includes a separate [[en/Resistance Geometry and Duality/Electrometry/data/Verify shunting.py|verification script]] with the same pinned revision of `polyform_algebra`. It runs as an ordinary Python program and supplements the four notebook calculations.
 
 The script checks the exact single-shunt formula and interactions among multiple shunts by directly inverting the modified Laplacian. In a network with two internal nodes, it reconstructs resistances of 3 and 2 ohms; adding series contacts to the current pair gives 3.5 ohms. Separate checks cover the invisibility of symmetric shunting of a star and the dependence of error on shunt conductance. The generated figures and results table are stored alongside the theoretical note.
 

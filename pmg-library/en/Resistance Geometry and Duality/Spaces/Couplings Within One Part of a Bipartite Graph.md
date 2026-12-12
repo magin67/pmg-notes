@@ -1,8 +1,8 @@
 ---
 title: Couplings Within One Part of a Bipartite Graph
 date: 2026-10-14
-updated: 2026-11-10
-revision: 8
+updated: 2026-12-12
+revision: 9
 translated_revision: 9
 status: draft
 text_prepared_by: ChatGPT
@@ -257,7 +257,7 @@ The first part of the Laplacian describes the selected subspace. Each remaining 
 >
 > In polyform algebra, the exponential of a sum equals the product of exponentials. For the form of a single vector, $([r_x]^2)^2=0$, since $r_x\wedge r_x=0$. Hence $\exp(d_x[r_x]^2)=e+d_x[r_x]^2$, which together with the first equality in (5) proves the second. $\square$
 
-In the main example, the squared lengths of the residuals are $1/2,1/3,1/2,1$. Write $r_i=r_i$ for brevity. Then
+In the main example, the squared lengths of the residuals are $1/2,1/3,1/2,1$. Then
 
 $$
 M=M_P

@@ -1,9 +1,9 @@
 ---
 title: "Symmetric Polyforms of the Complete Graph"
 date: 2026-10-19
-updated: 2026-11-10
-revision: 6
-source_revision: 7
+updated: 2026-12-12
+revision: 7
+translated_revision: 8
 status: draft
 text_prepared_by: ChatGPT
 translation_key: symmetric-polyforms-of-the-complete-graph

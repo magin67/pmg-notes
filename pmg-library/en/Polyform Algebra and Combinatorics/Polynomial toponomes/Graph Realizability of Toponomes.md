@@ -1,9 +1,9 @@
 ---
 title: Graph Realizability of Toponomes
 date: 2026-10-23
-updated: 2026-11-18
-revision: 4
-source_revision: 4
+updated: 2026-12-12
+revision: 5
+translated_revision: 5
 status: draft
 text_prepared_by: ChatGPT
 translation_key: graph-realizability-of-toponomes

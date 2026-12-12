@@ -1,9 +1,9 @@
 ---
 title: Density, Compactness, and Tree Invariance
 date: 2026-10-17
-updated: 2026-11-18
-revision: 8
-translated_revision: 8
+updated: 2026-12-12
+revision: 9
+translated_revision: 9
 status: draft
 text_prepared_by: ChatGPT
 lang: en

@@ -1,8 +1,8 @@
 ---
 title: Metric Parameters of Graphs
 date: 2026-10-18
-updated: 2026-11-11
-revision: 8
+updated: 2026-12-12
+revision: 9
 translated_revision: 11
 status: draft
 text_prepared_by: ChatGPT
@@ -75,7 +75,7 @@ General definitions and notation are given in the [[Core specification|Core Spec
 
 **Degree potential as a centrality:** after the geometric definition of the center, read [[Degree Potential and Centralities]]. Agreement with established rankings depends on the graph class; positive normalization does not remove nonmonotonicity.
 
-**Comparing vertex groups:** read [[Norms of Subgraph Laplacians]]. Keep the metric of the whole graph fixed; distinguish internal connectivity in a random spanning tree from density and criticality under vertex deletion.
+**Comparing vertex groups:** read [[Norms of Subgraph Laplacians]]. Keep the metric of the whole graph fixed; distinguish internal connectivity in a random spanning tree from density and criticality under vertex deletion. See [[Edge Resistances and Random Spanning Trees|Kirchhoff’s edge formula]] for the spanning-tree interpretation and [[en/Resistance Geometry and Duality/Spaces/Vertex Elimination and Induced Couplings|metric-preserving reduction]] for partial observations.
 
 ## Guide to results
 

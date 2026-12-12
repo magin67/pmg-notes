@@ -1,8 +1,9 @@
 ---
 title: Invariants, Decompositions, and Spectra
 date: 2026-11-01
-updated: 2026-11-11
-revision: 10
+updated: 2026-12-12
+revision: 11
+translated_revision: 16
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -32,7 +33,7 @@ The prerequisite is [[en/Getting Started and Foundations/Introduction/PMG Introd
 - [[en/Invariants, Decompositions, and Spectra/KVP decomposition/KVP Decomposition and Oriented Extensions|KVP Decomposition and Oriented Extensions]] - how to decompose a chosen table of pair characteristics; the initial route requires linear algebra, without the whole matroid series.
 - [[en/Invariants, Decompositions, and Spectra/Spectra and diagonalization in polyform algebra/Spectra and Diagonalization in Polyform Algebra|Spectra and Diagonalization in Polyform Algebra]] - eigenvalues together with eigenspaces, operator reconstruction, and information lost under projection.
 
-**Route towards spectra of isomers:** [[en/Invariants, Decompositions, and Spectra/Matroid parameters and forest characteristics of graphs/Matroid Parameters and Forest Characteristics of Graphs|Matroid Parameters and Forest Characteristics of Graphs]] → [[en/Graph Transformations and Gluing/Chains of cores/Chains of Cores|Chains of Cores]] → [[en/Graph Transformations and Gluing/Spectra of Isomers/Two Isomers of Three Hexagons|Two Isomers of Three Hexagons]] → [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Transfer to a New Boundary|Spectral Transfer to a New Boundary]] → [[en/Graph Transformations and Gluing/Spectra of Isomers/SLR Codes of Hexagonal Chains|SLR Codes of Hexagonal Chains]] → [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Differences of SLR Chains|Spectral Differences of SLR Chains]]. The supporting material is the general theory in [[en/Invariants, Decompositions, and Spectra/Spectra and diagonalization in polyform algebra/Spectra and Diagonalization in Polyform Algebra|Spectra and Diagonalization in Polyform Algebra]] and [[From the Forest Passport to Spectral Boundary Data]].
+**Route towards spectra of isomers:** [[en/Invariants, Decompositions, and Spectra/Matroid parameters and forest characteristics of graphs/Matroid Parameters and Forest Characteristics of Graphs|Matroid Parameters and Forest Characteristics of Graphs]] → [[en/Graph Transformations and Gluing/Chains of cores/Chains of Cores|Chains of Cores]] → [[en/Graph Transformations and Gluing/Spectra of Isomers/Two Isomers of Three Hexagons|Two Isomers of Three Hexagons]] → [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Transfer to a New Boundary|Spectral Transfer to a New Boundary]] → [[en/Graph Transformations and Gluing/Spectra of Isomers/SLR Codes of Hexagonal Chains|SLR Codes of Hexagonal Chains]] → [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Differences of SLR Chains|Spectral Differences of SLR Chains]]. See [[Spectra of Isomers - Results and Open Questions|the series guide]] for reconstruction and periodic constructions. The supporting material is the general theory in [[en/Invariants, Decompositions, and Spectra/Spectra and diagonalization in polyform algebra/Spectra and Diagonalization in Polyform Algebra|Spectra and Diagonalization in Polyform Algebra]] and [[From the Forest Passport to Spectral Boundary Data]].
 
 ## Connections to other series
 

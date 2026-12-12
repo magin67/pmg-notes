@@ -1,9 +1,9 @@
 ---
 title: Core Specification
 date: 2026-10-09
-updated: 2026-11-21
-revision: 30
-translated_revision: 30
+updated: 2026-12-12
+revision: 31
+translated_revision: 31
 status: draft
 text_prepared_by: ChatGPT
 translation_key: pmg-core-specification
@@ -1427,7 +1427,7 @@ The series [[en/Graph Transformations and Gluing/Chains of cores/Chains of Cores
 > Configuration describes seam positions and vertex correspondences with the ordered data $m_i,s_i$ fixed. Reordering these data or changing the assembly scheme is a separate change of construction.
 
 > [!info] Invariance and the spanning-tree polynomial
-> With ordered $m_i,s_i$ fixed, admissible open chains have a common dual multigraph and isomorphic cycle matroids. Consequently, the ordinary forest polynomial $F_G(t)$, spanning-tree count $\tau$, and resistance radius $\rho$ agree. Rooted forest coefficients and the spectrum need not agree.
+> Assume unit conductances and count each shared edge once. With ordered $m_i,s_i$ fixed, admissible open chains have a common dual multigraph and isomorphic cycle matroids. Consequently, the ordinary forest polynomial $F_G(t)$, spanning-tree count $\tau$, and resistance radius $\rho$ agree. Rooted forest coefficients and the spectrum need not agree.
 >
 > The spanning-tree polynomial of the construction is the determinant $\mathcal T_N=\det\mathbf M_N$, where $\mathbf M_N$ is tridiagonal with diagonal $m_1,\ldots,m_N$ and neighboring entries $-\ell_1,\ldots,-\ell_{N-1}$. On admissible integer data,
 >

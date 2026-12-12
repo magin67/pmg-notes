@@ -1,9 +1,9 @@
 ---
 title: Digraph Polyforms
 date: 2026-11-21
-updated: 2026-11-21
-revision: 2
-translated_revision: 11
+updated: 2026-12-12
+revision: 3
+translated_revision: 12
 status: published
 text_prepared_by: ChatGPT
 lang: en
@@ -17,6 +17,8 @@ tags:
 ---
 
 For an undirected edge, the same quadratic form contributes to the Laplacian and measures resistance. What changes when each arc has its own direction and weight? We build the polyform from the arcs, then use it to measure an ordered pair, two vectors and finally a boundary of any grade.
+
+Three conventions run through the series. Vertex $i$ in $i\to j$ specifies a Laplacian row. Tree arcs point toward the root. An arc form changes the graph, and the measurement form of an ordered pair evaluates a quantity on the graph already given.
 
 ## From an arc to a boundary measurement
 
@@ -46,8 +48,6 @@ For an undirected edge, the same quadratic form contributes to the Laplacian and
 | 7–8 | Exterior algebra and a determinant coefficient | The full boundary norm in any grade and each starting-vertex contribution |
 
 The notes prove these results for the stated normalization. Historical priority has not been assessed. It remains open how to distinguish the two orientations of a boundary of grade $k\ge2$ independently of its starting vertex.
-
-Three conventions run through the series. Vertex $i$ in $i\to j$ specifies a Laplacian row. Tree arcs point toward the root. An arc form changes the graph, and the measurement form of an ordered pair evaluates a quantity on the graph already given.
 
 For notation and the connected balanced case, see the [[en/Getting Started and Foundations/Foundations/Core specification#Polyforms of general digraphs|Polyforms of general digraphs]] and [[en/Directed Graphs/Balanced graphs/Balanced Graphs|Balanced Graphs]].
 

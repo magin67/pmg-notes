@@ -1,9 +1,9 @@
 ---
 title: Balanced Graphs
 date: 2026-10-24
-updated: 2026-11-11
-revision: 5
-source_revision: 4
+updated: 2026-12-12
+revision: 6
+translated_revision: 5
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -106,6 +106,6 @@ For $i\to j$, the first index denotes the source and the second the receiver. Th
 
 Circulation forms are defined beyond Laplacians with nonnegative weights. A toponome refers to a chosen forest representation, not an arbitrary polyform expression. Triangulating circulation does not imply a positive decomposition into directed 3-cycles.
 
-The general algebra of marked types, component probabilities in regular balanced graphs, resistance symmetrization, and connections between circulation, electrodynamics, and holonomy remain research topics. Their questions and sources are recorded in the [project map (in Russian)](https://github.com/magin67/pmg-notes/blob/v5/pmg-library/ru/%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%B1%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA%D0%B8%20PMG.md).
+The general algebra of marked types, component probabilities in regular balanced graphs, resistance symmetrization, and connections between circulation, electrodynamics, and holonomy remain research topics. Their questions and sources are recorded in the [[en/Getting Started and Foundations/Navigation/Library Map|library map]].
 
 Proofs appear in the individual notes; computations supplement them. References to established results accompany the corresponding constructions. General definitions and terminology are in [[Core specification]] and [[PMG terminology]]; the core's main graph model remains symmetric.

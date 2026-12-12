@@ -1,8 +1,8 @@
 ---
 title: Terminology
 date: 2026-10-09
-updated: 2026-11-21
-revision: 32
+updated: 2026-12-12
+revision: 33
 translated_revision: 32
 status: draft
 text_prepared_by: ChatGPT
@@ -245,7 +245,7 @@ Reversal of dual grade order means taking complementary sets of eigendirections,
 | Gram matrix | Матрица Грама; грамиан | Qualified | The matrix $\mathbf G=(g_{ij})$ of pairings of selected elements: $g_{ij}=a_i\cdot a_j$. The balanced model uses role order $a_i^{\mathrm{out}}\cdot a_j^{\mathrm{in}}$. For local vertices, $\mathbf G=-\mathbf R/2$ in the symmetric case; in general, $(\mathbf G+\mathbf G^{\mathsf T})/2=-\mathbf R/2$. |
 | Mixed Gram determinant | Смешанный определитель Грама | Standard | The determinant of $(u_r\cdot v_s)$ for two ordered collections of equal size. |
 | Induced inner product | Индуцированное скалярное произведение | Standard | The extension of the metric to $\Lambda^kW$ through mixed Gram determinants and bilinearity. |
-| Norm of an exterior element; quadratic norm | Норма внешнего объекта; квадратичная норма | PMG | The number $X^2=X\cdot X$. In the resistance metric it is also called the resistance norm. For a decomposable boundary object in a symmetric metric, it is the squared volume of a parallelotope; in the balanced model the full potential may contain a circulation contribution. |
+| Norm of an exterior structure; quadratic norm | Норма внешней структуры; квадратичная норма | PMG | The number $X^2=X\cdot X$. In the resistance metric it is also called the resistance norm. For a decomposable boundary object in a symmetric metric, it is the squared volume of a parallelotope; in the balanced model the full potential may contain a circulation contribution. |
 | Linear norm | Линейная норма | PMG | The quantity $\|X\|=\sqrt{X^2}$ for $X^2\ge0$. On a positive definite space, it agrees with the usual Euclidean norm. |
 | Metric evaluation of a form | Численная метрическая оценка формы | PMG | The linear evaluation $[X,Y]\mapsto X\cdot Y$ on forms on boundaries of a fixed grade. |
 
@@ -284,8 +284,8 @@ Measured quantities are defined in [[What Electrometry Measures]]. Geometric mod
 | Edge form; pair form | Форма связи | PMG | The quadratic form $[a_{ij}]^2$. Its weighted contribution to the Laplacian is $c_{ij}[a_{ij}]^2$. |
 | Edge factor | Фактор-форма связи | PMG | The multiplier $e+c_{ij}[a_{ij}]^2$ in the factorization of $M_G$. “Фактор-форма” is the shortened Russian name. |
 | Spanning tree | Остовное дерево | Standard | A connected acyclic subgraph containing every vertex of the original graph. |
-| Spanning forest | Остовный лес | Qualified | In this series, any acyclic subgraph containing every vertex, including isolated ones. Maximality of the edge set is not required. |
-| Spanning 2-forest | Остовный 2-лес | Standard | A spanning forest with exactly two components. |
+| Spanning forest | Остовной лес | Qualified | In this series, any acyclic subgraph containing every vertex, including isolated ones. Maximality of the edge set is not required. |
+| Spanning 2-forest | Остовной 2-лес | Standard | A spanning forest with exactly two components. |
 | Separating spanning 2-forest | Разделяющий остовной 2-лес | Qualified | A spanning 2-forest in which two specified vertices lie in different components. |
 | Forest weight; tree weight | Вес леса или дерева | Standard | The product of the conductances of the selected edges. The empty product is $1$. |
 | Forest expansion | Лесное разложение | Qualified | An expression for $M_k$ as a sum of weighted forms of forests with $k$ edges. Each such forest has $n-k$ components. |

@@ -15,9 +15,24 @@ def header(text, name):
 
 
 def formulas(text):
-    body=text.split('---',2)[2]
-    body=re.sub(r'^> ?', '', body, flags=re.M)
-    return [a or b for a,b in re.findall(r'\$\$(.*?)\$\$|\$([^\n$]+)\$',body,re.S)]
+    """Preserve display order. Inline expressions may move within a line of prose."""
+    body = re.sub(r'^> ?', '', text.split('---', 2)[2], flags=re.M)
+    for i, part in enumerate(re.split(r'\$\$(.*?)\$\$', body, flags=re.S)):
+        if i % 2:
+            yield 'display', (part,)
+        else:
+            for line in part.splitlines():
+                inline = re.findall(r'\$([^$]+)\$', line)
+                if inline:
+                    yield 'inline', tuple(sorted(inline))
+
+
+def compare_math(russian, english, name):
+    ru, en = list(formulas(russian)), list(formulas(english))
+    for group, (left, right) in enumerate(zip(ru, en), 1):
+        assert left == right, (name, group, left, right)
+    assert len(ru) == len(en), (name, len(ru), len(en))
+    return sum(len(items) for kind, items in ru)
 
 
 def main():
@@ -34,8 +49,7 @@ def main():
         assert header(english,'lang')=='en'
         assert header(english,'translated_revision')==header(russian,'revision')
         assert header(english,'order')==header(russian,'order')
-        assert formulas(english)==formulas(russian),ep.name
-        count+=len(formulas(english))
+        count += compare_math(russian, english, ep.name)
         assert len(re.findall(r'^> \[!',english,re.M))==len(re.findall(r'^> \[!',russian,re.M))
         assert len(re.findall(r'^#{2,6} ',english,re.M))==len(re.findall(r'^#{2,6} ',russian,re.M))
         for line in english.splitlines():
@@ -64,7 +78,7 @@ def main():
                 assert re.findall(r'-?\d+(?:[./]\d+)*',a.text)==re.findall(r'-?\d+(?:[./]\d+)*',b.text),(old,a.text)
             else:
                 assert a.text==b.text,(old,a.text)
-    print(f'Passed: 5 bilingual page pairs, {count} identical math expressions, '
+    print(f'Passed: 5 bilingual page pairs, {count} matched math expressions, '
           'matching callouts and headings, resolved links, 12 SVGs with unchanged geometry and numbers.')
 
 

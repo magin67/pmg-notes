@@ -1,12 +1,12 @@
 ---
 title: Metric Distribution in Higher Grades
 date: 2026-11-03
-updated: 2026-11-15
-revision: 4
+updated: 2026-12-12
+revision: 5
 status: draft
 text_prepared_by: ChatGPT
 lang: en
-translated_revision: 6
+translated_revision: 7
 translation_key: metric-distributions-higher-grades
 order: 4
 description: "The norm of a triangle boundary, distribution over edge pairs, and recovery of individual-edge influence; extending D to every grade."

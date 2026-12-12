@@ -1,9 +1,9 @@
 ---
 title: "Chebyshev Transformations of the Laplacian: From Path to Cycle"
 date: 2026-10-30
-updated: 2026-11-18
-revision: 4
-translated_revision: 8
+updated: 2026-12-12
+revision: 5
+translated_revision: 9
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -145,7 +145,7 @@ See [[en/PythonExamples/Example - Spectra and Diagonalization in Polyform Algebr
 For $n=6$, the traversal is
 
 $$
-a_1\longrightarrowa_2\longrightarrowa_4\longrightarrowa_6\longrightarrowa_5\longrightarrowa_3\longrightarrowa_1
+a_1\longrightarrow a_2\longrightarrow a_4\longrightarrow a_6\longrightarrow a_5\longrightarrow a_3\longrightarrow a_1
 $$
 
 If the columns of the permutation matrix $\mathbf P$ list the vertices in this order, then $\mathbf P^{\mathsf T}\mathbf L^{(2)}\mathbf P=\mathbf L_{C_6}$ for standard cyclic labeling. Thus the statement concerns the matrix itself, not merely its spectrum.

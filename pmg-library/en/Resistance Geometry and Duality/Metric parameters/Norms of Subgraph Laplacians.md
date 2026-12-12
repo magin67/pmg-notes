@@ -1,9 +1,9 @@
 ---
 title: Norms of Subgraph Laplacians
 date: 2026-11-04
-updated: 2026-11-18
-revision: 4
-translated_revision: 4
+updated: 2026-12-12
+revision: 5
+translated_revision: 5
 status: draft
 text_prepared_by: ChatGPT
 translation_key: norms-of-subgraph-laplacians

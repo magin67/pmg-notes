@@ -1,15 +1,15 @@
 ---
 title: The Gram Matrix and Directional Coordinates of a Balanced Graph
 date: 2026-10-24
-updated: 2026-11-11
-revision: 3
+updated: 2026-12-12
+revision: 4
+translated_revision: 5
 status: draft
 text_prepared_by: ChatGPT
 lang: en
 translation_key: gram-matrix-and-directional-coordinates-of-balanced-graphs
 order: 8
 description: The canonical vertex Gram matrix, source and receiver roles, and directional bi-coordinates and di-coordinates for a balanced graph.
-source_revision: 4
 aliases:
   - "en/Balanced graphs/The Gram Matrix and Directional Coordinates of a Balanced Graph"
   - "en/Directed Graphs and Extensions/Balanced graphs/The Gram Matrix and Directional Coordinates of a Balanced Graph"
@@ -128,7 +128,7 @@ $$
 g_{ij}=-\frac{R_{ij}}2+\gamma(x_i,x_j)
 $$
 
-In [[The Circulation Form|circulation-form notation]], the second term is $P_M(w(h,a_i,a_j))/2$. The centroid is allowed because the form's arguments are point differences.
+In [[The Circulation Form|circulation-form notation]], the second term is $P_M(w(h,a_i,a_j))/2$. The elements $h,a_i,a_j$ have affine weight $1$. Hence $a_i-h$ and $a_j-h$ belong to $W$, so the potential is defined even when $h^2\ne 0$.
 
 > [!info] Resistance, circulation, and the symmetric case
 > **Corollary.** For this canonical Gram matrix,

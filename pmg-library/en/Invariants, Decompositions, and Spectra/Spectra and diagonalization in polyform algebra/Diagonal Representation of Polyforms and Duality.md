@@ -1,9 +1,9 @@
 ---
 title: "Diagonal Representation of Polyforms and Duality"
 date: 2026-10-30
-updated: 2026-11-18
-revision: 4
-translated_revision: 8
+updated: 2026-12-12
+revision: 5
+translated_revision: 9
 status: draft
 text_prepared_by: ChatGPT
 lang: en

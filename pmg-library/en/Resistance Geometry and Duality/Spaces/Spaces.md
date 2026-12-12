@@ -1,9 +1,9 @@
 ---
 title: Spaces
 date: 2026-10-14
-updated: 2026-11-11
-revision: 10
-translated_revision: 10
+updated: 2026-12-12
+revision: 11
+translated_revision: 11
 status: draft
 text_prepared_by: ChatGPT
 translation_key: spaces-subspaces-series-navigation
