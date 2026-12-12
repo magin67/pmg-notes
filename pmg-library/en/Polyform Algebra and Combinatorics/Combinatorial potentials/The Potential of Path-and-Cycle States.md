@@ -1,9 +1,9 @@
 ---
 title: The Potential of Path-and-Cycle States
 date: 2026-10-25
-updated: 2026-11-21
-revision: 4
-source_revision: 4
+updated: 2026-12-12
+revision: 5
+translated_revision: 5
 status: draft
 text_prepared_by: ChatGPT
 translation_key: path-and-cycle-state-potential
@@ -15,6 +15,8 @@ aliases:
 ---
 
 Along a directed path of two arcs, the arc labels can occur in order $1,2$ or $2,1$. On a directed 2-cycle, these written sequences differ only in the starting position and specify one cyclic order. How can we count the possibilities for a state containing both paths and cycles?
+
+[[ru/Алгебра и комбинаторика полиформ/Комбинаторные потенциалы/Потенциал состояний из путей и циклов|Русский]]
 
 The [[Cyclic Partitions and the Combinatorial Potential of the First Kind|first-kind potential]] answers this question for cycles alone. Here it is extended to open paths. The potential $u$ counts structures with distinguishable arcs and no individual vertex labels. After labelling the vertices, we separately obtain the graph count $N_n$ and the number $H_n$ of construction orders.
 

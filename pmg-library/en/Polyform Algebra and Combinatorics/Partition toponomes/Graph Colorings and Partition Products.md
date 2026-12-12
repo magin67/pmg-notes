@@ -1,13 +1,13 @@
 ---
 title: Graph Colorings and Partition Products
 date: 2026-10-22
-updated: 2026-11-11
-revision: 3
+updated: 2026-12-12
+revision: 4
+translated_revision: 5
 status: draft
 text_prepared_by: ChatGPT
 translation_key: graph-colorings-and-partition-products
 lang: en
-source_revision: 4
 description: "A graph model of the second-kind algebra: color classes, vertex-weighted complete graphs, disjoint union, and chromatic symmetric functions."
 order: 4
 aliases:
@@ -15,6 +15,8 @@ aliases:
 ---
 
 In [[The Second-Kind Algebra on Partitions|the second-kind algebra]], multiplication enumerates partial matchings between the parts of two partitions. Graph colorings provide a model for this operation: parts are represented by weighted vertices, and shared colors match parts from different factors. This connects the algebra introduced for working with toponomes to the classical coloring problem and to chromatic symmetric functions.
+
+[[ru/Алгебра и комбинаторика полиформ/Топономы разбиений/Раскраски графов и произведение разбиений|Русский]]
 
 The main correspondence is as follows: disjoint union of graphs becomes multiplication of the sums of their color-class types. We first define these sums, then examine examples and establish the connection with the [[The Second-Kind Algebra on Partitions#Realization by ordinary multiplication of symmetric functions|symmetric-function basis]].
 

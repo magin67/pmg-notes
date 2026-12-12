@@ -3,6 +3,7 @@ title: "Edge Resistances and Random Spanning Trees"
 date: 2026-10-28
 updated: 2026-11-11
 revision: 4
+translated_revision: 8
 status: draft
 text_prepared_by: ChatGPT
 translation_key: edge-resistances-and-random-spanning-trees

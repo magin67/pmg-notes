@@ -1,9 +1,9 @@
 ---
 title: Greenian Exponentials of Standard Graphs
 date: 2026-10-28
-updated: 2026-11-18
-revision: 5
-translated_revision: 9
+updated: 2026-12-12
+revision: 6
+translated_revision: 10
 status: draft
 text_prepared_by: ChatGPT
 translation_key: dual-exponentials-of-standard-graphs
@@ -202,6 +202,7 @@ This uses [[Cayley's Theorem and Joining Prescribed Components|Cayley's formula]
 ### All grades of the unit K4
 
 > [!example]- Full calculation
+>
 > $$
 > Q_1=\frac1{16}\sum_{i<j}[a_{ij}]^2
 > $$
@@ -267,6 +268,7 @@ At $r=n-1$, we have $p+rq=1$, so $\tau_\gamma=p=1/n^2$, in agreement with $\tau=
 ### All grades of the star on four vertices
 
 > [!example]- Full calculation
+>
 > $$
 > Q_1=\frac1{16}
 > \left([(ab)]^2+[(ac)]^2+[(ad)]^2

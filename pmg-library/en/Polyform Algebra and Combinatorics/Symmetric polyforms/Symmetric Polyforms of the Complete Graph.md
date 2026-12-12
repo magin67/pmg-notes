@@ -2,8 +2,8 @@
 title: "Symmetric Polyforms of the Complete Graph"
 date: 2026-10-19
 updated: 2026-12-12
-revision: 7
-translated_revision: 8
+revision: 8
+translated_revision: 9
 status: draft
 text_prepared_by: ChatGPT
 translation_key: symmetric-polyforms-of-the-complete-graph
@@ -15,6 +15,8 @@ aliases:
 ---
 
 Symmetric polyforms (SPFs) give a compact representation of the exponential of the complete graph. With unit conductances, its Laplacian is the principal symmetric polyform (principal SPF) of grade one. The rules in [[Products and Powers of Symmetric Polyforms]] therefore immediately determine all grades of its exponential.
+
+[[ru/Алгебра и комбинаторика полиформ/Симметрические полиформы/Симметрические полиформы полного графа|Русский]]
 
 This exponential has two useful representations: in terms of principal SPFs and in terms of sums of partition forms of different types. The first gives a compact expression and the formula for the number of spanning trees. The second retains information about the sizes of forest components. Comparing them yields a numerical identity for the coefficients of the fundamental theorem.
 

@@ -2,8 +2,8 @@
 title: "Fundamental Theorem of Symmetric Polyforms"
 date: 2026-10-19
 updated: 2026-12-12
-revision: 8
-translated_revision: 12
+revision: 9
+translated_revision: 13
 status: draft
 text_prepared_by: ChatGPT
 translation_key: fundamental-theorem-of-symmetric-polyforms
@@ -15,6 +15,8 @@ aliases:
 ---
 
 At a fixed positive grade, all symmetric sums of partition forms are proportional to a single principal symmetric polyform (principal SPF). The coefficient depends on the number of vertices, the grades of the components, and their multiplicities. We will call this statement the **fundamental theorem of symmetric polyforms (SPFs)**.
+
+[[ru/Алгебра и комбинаторика полиформ/Симметрические полиформы/Фундаментальная теорема симметрических полиформ|Русский]]
 
 The theorem is stated below in the normalization $E_n[\lambda]$, where each partition into unordered blocks is counted once. The idea of the main proof is due to Dmitry Malugin; the exposition was prepared by ChatGPT. An independent explanation using classical representation theory is given at the end.
 

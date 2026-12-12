@@ -1,21 +1,23 @@
 ---
 title: The Isotropic Space and Sphere of a Balanced Graph
 date: 2026-10-24
-updated: 2026-11-11
-revision: 3
+updated: 2026-12-12
+revision: 4
+translated_revision: 6
 status: draft
 text_prepared_by: ChatGPT
 lang: en
 translation_key: isotropic-space-and-sphere-of-balanced-graphs
 order: 9
 description: The bordered isotropic Gram matrix, recovery of the Laplacian, two directional sphere representatives, one resistance radius, and spanning-tree degree formulas.
-source_revision: 5
 aliases:
   - "en/Balanced graphs/The Isotropic Space and Sphere of a Balanced Graph"
   - "en/Directed Graphs and Extensions/Balanced graphs/The Isotropic Space and Sphere of a Balanced Graph"
 ---
 
 Extending a balanced graph's Gram matrix by a null vector preserves the main undirected construction. Inversion recovers the original Laplacian, two sets of sphere coordinates, and one resistance radius. Incoming and outgoing coordinates are expressed through mean vertex degrees in two families of directed spanning trees.
+
+[[ru/Направленные графы/Балансовые графы/Изотропное пространство и сфера балграфа|Русский]]
 
 Consider a connected loopless balanced graph on $n\ge2$ vertices with nonnegative arc weights. Use the canonical Gram matrix from [[The Gram Matrix and Directional Coordinates of a Balanced Graph]]:
 

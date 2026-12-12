@@ -1,21 +1,23 @@
 ---
 title: Balanced Variations
 date: 2026-10-24
-updated: 2026-11-11
-revision: 4
+updated: 2026-12-12
+revision: 5
+translated_revision: 6
 status: draft
 text_prepared_by: ChatGPT
 translation_key: balanced-graph-variations
 lang: en
 description: 'Exact balanced variations: rank-one bilinear updates, exchanging recipients, adding a directed cycle, and inserting a vertex into an arc; rooted potentials after a one-arc addition.'
 order: 5
-source_revision: 5
 aliases:
   - "en/Balanced graphs/Balanced Variations"
   - "en/Directed Graphs and Extensions/Balanced graphs/Balanced Variations"
 ---
 
 A balanced variation preserves equality of incoming and outgoing weights at every vertex. Changing one directed arc breaks balance; coordinated changes to several arcs can have a particularly simple polyform expression.
+
+[[ru/Направленные графы/Балансовые графы/Балансовые вариации|Русский]]
 
 Our basic tool is a variation $t[u,v]$ with affine vectors $u,v$. Its square vanishes, so the entire exponential changes by one multiplication by $e+t[u,v]$. Exchanging two recipients and inserting a vertex into an arc provide graph applications. Adding a directed cycle is another important balance-preserving operation. The concluding section separately considers loss of balance through one arc and its relation to directional projections.
 

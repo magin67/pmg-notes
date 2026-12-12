@@ -3,6 +3,7 @@ title: "Forest Coefficients: Grade, Components, and Corank"
 date: 2026-10-28
 updated: 2026-11-11
 revision: 3
+translated_revision: 7
 status: draft
 text_prepared_by: ChatGPT
 translation_key: forest-coefficients-grade-components-and-corank

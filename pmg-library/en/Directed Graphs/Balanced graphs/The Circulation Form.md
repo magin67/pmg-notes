@@ -1,21 +1,23 @@
 ---
 title: The Circulation Form
 date: 2026-10-24
-updated: 2026-11-11
-revision: 3
+updated: 2026-12-12
+revision: 4
+translated_revision: 4
 status: draft
 text_prepared_by: ChatGPT
 translation_key: circulation-form
 lang: en
 description: 'Circulation as an independent skew-symmetric PMG form: orientation, triangular decompositions, pure circulation polyforms, and their products.'
 order: 4
-source_revision: 3
 aliases:
   - "en/Balanced graphs/The Circulation Form"
   - "en/Directed Graphs and Extensions/Balanced graphs/The Circulation Form"
 ---
 
 The Laplacian of a directed 3-cycle has a skew-symmetric part that changes sign when every arc is reversed. It leads to an independent PMG object, the **circulation form**. Its definition needs only bilinear forms on the boundary space, without a graph, positive weights, or a metric.
+
+[[ru/Направленные графы/Балансовые графы/Форма циркуляции|Русский]]
 
 [[The Bilinear Laplacian of a Balanced Graph]] and [[The Laplacian Exponential of a Balanced Graph]] give the general algebraic representation of the Laplacian and its exponential. Here we isolate circulation, establish its basic properties, and define polyforms composed solely of such forms. Their detailed study remains a separate task.
 

@@ -3,6 +3,7 @@ title: Graph Transformations and Gluing
 date: 2026-11-01
 updated: 2026-11-11
 revision: 14
+translated_revision: 14
 status: draft
 text_prepared_by: ChatGPT
 lang: en

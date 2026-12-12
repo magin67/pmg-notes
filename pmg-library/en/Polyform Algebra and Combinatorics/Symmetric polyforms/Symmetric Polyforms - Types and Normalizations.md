@@ -1,9 +1,9 @@
 ---
 title: "Symmetric Polyforms: Types and Normalizations"
 date: 2026-10-19
-updated: 2026-11-10
-revision: 8
-source_revision: 7
+updated: 2026-12-12
+revision: 9
+translated_revision: 8
 status: draft
 text_prepared_by: ChatGPT
 translation_key: symmetric-polyforms-types-and-normalizations
@@ -15,6 +15,8 @@ aliases:
 ---
 
 The sum of all partition forms of one type is invariant under every permutation of the basis vertices. Such sums provide natural examples of symmetric polyforms (SPFs). Sums of different types can nevertheless represent the same polyform: the familiar tetrahedron identity reads $E_4[1,1]=E_4[2,0]$.
+
+[[ru/Алгебра и комбинаторика полиформ/Симметрические полиформы/Симметрические полиформы - типы и нормировки|Русский]]
 
 This note defines symmetry, specifies the types and normalization of the sums $E_n[\lambda]$, and introduces principal symmetric polyforms (principal SPFs), whose terms have one nontrivial component. The main question for the continuation of the series is how to express a symmetric sum of an arbitrary type in terms of the principal polyform of the same grade.
 

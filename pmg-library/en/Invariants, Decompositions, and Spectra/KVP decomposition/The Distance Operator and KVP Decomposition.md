@@ -1,9 +1,9 @@
 ---
 title: The Distance Operator and KVP Decomposition
 date: 2026-10-26
-updated: 2026-11-11
-revision: 3
-translated_revision: 5
+updated: 2026-12-12
+revision: 4
+translated_revision: 6
 status: draft
 text_prepared_by: ChatGPT
 translation_key: distance-operator-kvp-decomposition
@@ -15,6 +15,8 @@ aliases:
 ---
 
 The distance operator is already defined in [[Laplacian, Green Matrix, and Effective Resistance Matrix#From the Green matrix to resistances|the introductory note on matrix transformations]]. Here that definition is connected with KVP decomposition, extended to oriented tables, and used to compare components before and after the transformation.
+
+[[ru/Инварианты, разложения и спектры/KVP-разложение/Дистанционный оператор и KVP-разложение|Русский]]
 
 The main distinction concerns the objects being compared. The distance operator itself takes a matrix with a diagonal to a pair table with zero diagonal. The multipliers $2n,n,2,2$ arise for the composition that first builds a Laplacian from pair coefficients and then applies the distance operator.
 

@@ -1,21 +1,23 @@
 ---
 title: The Bilinear Laplacian of a Balanced Graph
 date: 2026-10-24
-updated: 2026-11-11
-revision: 3
+updated: 2026-12-12
+revision: 4
+translated_revision: 6
 status: draft
 text_prepared_by: ChatGPT
 translation_key: balanced-graph-bilinear-laplacian
 lang: en
 description: The canonical centered Laplacian, arc and vertex representations, and multiplication of boundaries involving arbitrary affine elements.
 order: 2
-source_revision: 5
 aliases:
   - "en/Balanced graphs/The Bilinear Laplacian of a Balanced Graph"
   - "en/Directed Graphs and Extensions/Balanced graphs/The Bilinear Laplacian of a Balanced Graph"
 ---
 
 [[Balanced Graphs and Spanning-Tree Potentials]] establishes that a balanced Laplacian has zero row and column sums. It can therefore be represented by bilinear forms whose arguments are affine vectors. Here we choose a canonical centered representation, compare arc and vertex expansions, and verify multiplication rules involving auxiliary elements, particularly the centroid.
+
+[[ru/Направленные графы/Балансовые графы/Билинейный лапласиан балграфа|Русский]]
 
 The arc representation retains each coupling and its weight. Grouping by vertices reduces the number of forms. Both use the same bilinear algebra; neither requires first splitting the Laplacian into symmetric and skew-symmetric parts.
 

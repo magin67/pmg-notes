@@ -1,9 +1,9 @@
 ---
 title: The Second-Order Symmetric Potential and KVP Decomposition
 date: 2026-10-26
-updated: 2026-11-11
-revision: 3
-translated_revision: 5
+updated: 2026-12-12
+revision: 4
+translated_revision: 6
 status: draft
 text_prepared_by: ChatGPT
 translation_key: second-order-symmetric-potential-and-kvp
@@ -15,6 +15,8 @@ aliases:
 ---
 
 The second-order symmetric potential is obtained by summing the potentials of the boundaries of all vertex triples. In a symmetric resistance metric, its normalized value is the sum of the norms of those boundaries, or four times the sum of squared triangle areas. As a function of pair resistances, it is a quadratic form whose eigenspaces are the K-, V-, and P-sectors.
+
+[[ru/Инварианты, разложения и спектры/KVP-разложение/Симметрический потенциал второго порядка и KVP-разложение|Русский]]
 
 Studying this quadratic form originally led to KVP decomposition within PMG. Here the reverse exposition derives a formula for any number of vertices from the already defined projectors. On four vertices, there is another derivation through [[Partition Forms and the Tetrahedron Identity|the tetrahedron identity]], which relates triangle boundaries to products of opposite edges.
 

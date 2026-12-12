@@ -1,9 +1,9 @@
 ---
 title: The Second-Kind Algebra on Partitions
 date: 2026-10-22
-updated: 2026-11-11
-revision: 4
-source_revision: 7
+updated: 2026-12-12
+revision: 5
+translated_revision: 8
 status: draft
 text_prepared_by: ChatGPT
 translation_key: second-kind-algebra-on-partitions
@@ -15,6 +15,8 @@ aliases:
 ---
 
 The toponome in the [[From Polyforms to Partitions|note on polyform reduction]] is a linear combination of integer partitions. To multiply such combinations, we need to define the product of basis types and explain its coefficients.
+
+[[ru/Алгебра и комбинаторика полиформ/Топономы разбиений/Алгебра второго рода на разбиениях|Русский]]
 
 This note introduces **the second-kind algebra on partitions**. Its product enumerates partial matchings between the components of two factors: matched components merge by adding their weights, while unmatched components remain unchanged. The designation “second-kind” refers to the algebra. It reflects the fact that the coefficients in the expansion of $(1)^k$ are [[Partitions and the Combinatorial Potential of the Second Kind|combinatorial potentials of the second kind]]; grouping them by the number of parts gives Stirling numbers of the second kind.
 

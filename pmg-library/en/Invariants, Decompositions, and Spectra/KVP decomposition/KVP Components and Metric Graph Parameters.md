@@ -2,8 +2,8 @@
 title: KVP Components and Metric Graph Parameters
 date: 2026-10-26
 updated: 2026-12-12
-revision: 4
-translated_revision: 7
+revision: 5
+translated_revision: 8
 status: draft
 text_prepared_by: ChatGPT
 translation_key: kvp-components-and-graph-metric-parameters
@@ -15,6 +15,8 @@ aliases:
 ---
 
 Resistance radius, the Kirchhoff index, centralities, and the spanning-tree coefficient are already defined in [[en/Resistance Geometry and Duality/Metric parameters/Metric Parameters of Graphs|Metric Parameters of Graphs]]. Here KVP is used to study which parts of pair data these parameters retain, which differences between graphs they miss, and how they depend on components acting together.
+
+[[ru/Инварианты, разложения и спектры/KVP-разложение/KVP-компоненты и метрические показатели графа|Русский]]
 
 The main results concern three questions. The Kirchhoff index and centroid centralities use only part of the KVP resistance data. The radius additionally depends on the position of the sphere center, and P can change it while K and V remain fixed. The spanning-tree coefficient connects conductance components with resistance components through derivatives and Foster's identity.
 

@@ -3,6 +3,7 @@ title: Getting Started
 date: 2026-11-01
 updated: 2026-11-13
 revision: 4
+translated_revision: 4
 status: draft
 text_prepared_by: ChatGPT
 lang: en

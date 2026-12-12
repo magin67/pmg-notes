@@ -1,9 +1,9 @@
 ---
 title: Combinatorial Potentials
 date: 2026-10-20
-updated: 2026-11-11
-revision: 7
-source_revision: 8
+updated: 2026-12-12
+revision: 8
+translated_revision: 10
 status: draft
 text_prepared_by: ChatGPT
 translation_key: combinatorial-potentials-series-navigation
@@ -19,6 +19,8 @@ aliases:
 ---
 
 How many concrete objects have a prescribed component type? This series starts with set partitions, then branches towards trees, cycles, or symmetric polyforms. Each count specifies what is labelled, what has already been chosen, and which rearrangements describe the same object.
+
+[[ru/Алгебра и комбинаторика полиформ/Комбинаторные потенциалы/Комбинаторные потенциалы|Русский]]
 
 ## Place in the library
 

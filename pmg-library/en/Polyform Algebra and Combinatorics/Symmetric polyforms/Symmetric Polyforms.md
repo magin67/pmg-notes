@@ -1,9 +1,9 @@
 ---
 title: Symmetric Polyforms
 date: 2026-10-20
-updated: 2026-11-11
-revision: 6
-source_revision: 7
+updated: 2026-12-12
+revision: 7
+translated_revision: 9
 status: draft
 text_prepared_by: ChatGPT
 translation_key: symmetric-polyforms-series-navigation
@@ -19,6 +19,8 @@ aliases:
 ---
 
 What happens to a sum of forms when all vertices are relabelled? This series studies sums preserved by every permutation. Its main theorem replaces a symmetric sum of any admissible type by a numerical multiple of the principal polyform of the same grade. This simplifies multiplication and the counting of forest contributions.
+
+[[ru/Алгебра и комбинаторика полиформ/Симметрические полиформы/Симметрические полиформы|Русский]]
 
 ## Place in the library
 

@@ -1,21 +1,23 @@
 ---
 title: Toponomes of Balanced Graphs and Directed Forests
 date: 2026-10-24
-updated: 2026-11-11
-revision: 3
+updated: 2026-12-12
+revision: 4
+translated_revision: 4
 status: draft
 text_prepared_by: ChatGPT
 lang: en
 translation_key: balanced-graph-toponomes-and-directed-forests
 order: 11
 description: Directed rooted-forest toponomes, vertex and vector normalizations, the symmetric limit, the Laplacian polynomial, and the limitations of multiplication on types.
-source_revision: 3
 aliases:
   - "en/Balanced graphs/Toponomes of Balanced Graphs and Directed Forests"
   - "en/Directed Graphs and Extensions/Balanced graphs/Toponomes of Balanced Graphs and Directed Forests"
 ---
 
 The forest expansion of a balanced graph's exponential yields a partition toponome by assigning each directed forest its component-size type. Vertex normalization is the natural starting point because arc directions already determine tree roots. In the symmetric case, the construction agrees with undirected graph toponomes.
+
+[[ru/Направленные графы/Балансовые графы/Топономы балграфов и направленные леса|Русский]]
 
 This continues [[From Polyforms to Partitions]] and [[Vector and Vertex Normalizations of Toponomes]]. The main results reconcile both normalizations with the symmetric case and identify the vertex polynomial with $\det(\mathbf I+t\mathbf L)$. A fixed forest expansion's toponome differs from a universal reduction of arbitrary bilinear-polyform expressions; no such universal reduction or multiplication rule is assumed here.
 

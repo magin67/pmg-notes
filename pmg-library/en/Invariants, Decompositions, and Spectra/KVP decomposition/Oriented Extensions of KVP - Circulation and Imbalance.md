@@ -1,9 +1,9 @@
 ---
 title: Oriented Extensions of KVP - Circulation and Imbalance
 date: 2026-10-26
-updated: 2026-11-11
-revision: 3
-translated_revision: 5
+updated: 2026-12-12
+revision: 4
+translated_revision: 6
 status: draft
 text_prepared_by: ChatGPT
 translation_key: kvp-oriented-extensions-circulation-imbalance
@@ -15,6 +15,8 @@ aliases:
 ---
 
 A symmetric pair characteristic has a KVP decomposition into an overall level, vertex heterogeneity, and residual pair structure. Oriented data introduce two further components: **O, the circulation part**, and **U, directional imbalance**. This note defines them mathematically, derives their projectors, and explains why balance eliminates U while allowing nonzero V.
+
+[[ru/Инварианты, разложения и спектры/KVP-разложение/Ориентированные расширения KVP - циркуляция и дисбаланс|Русский]]
 
 The symmetric part relies on [[KVP Decomposition of Pair Characteristics]]. Balanced graphs and their connection with spanning-tree potentials are defined in [[Balanced Graphs and Spanning-Tree Potentials]]. Here the object being decomposed is the chosen pair table; passage to the Laplacian is specified separately.
 

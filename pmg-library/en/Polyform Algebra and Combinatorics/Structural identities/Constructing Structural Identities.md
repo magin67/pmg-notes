@@ -1,9 +1,9 @@
 ---
 title: Constructing Structural Identities
 date: 2026-10-18
-updated: 2026-11-10
-revision: 5
-source_revision: 6
+updated: 2026-12-12
+revision: 6
+translated_revision: 8
 status: draft
 text_prepared_by: ChatGPT
 translation_key: constructing-structural-identities
@@ -15,6 +15,8 @@ aliases:
 ---
 
 An existing structural identity can yield others: relabel the vertices, add singleton vertices, multiply both sides by the same form, or add the resulting equalities. This note extends the tetrahedron identity from four vertices to four disjoint blocks. Examples on five and six vertices show how these operations change the types of the terms and how coefficients arise when identities are summed.
+
+[[ru/Алгебра и комбинаторика полиформ/Структурные тождества/Как получать новые структурные тождества|Русский]]
 
 We use [[Partition Forms and the Tetrahedron Identity|partition forms and the tetrahedron identity]], together with the [[Basic Objects and Operations of Polyform Algebra#Polyforms and the product of forms|product of forms]]. All equalities hold in the formal algebra of PMG. Their proofs require neither a metric nor numerical norms.
 

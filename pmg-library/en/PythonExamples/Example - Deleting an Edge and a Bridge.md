@@ -1,9 +1,9 @@
 ---
 title: "Example: Deleting an Edge and a Bridge"
 date: 2026-10-29
-updated: 2026-11-10
-revision: 4
-translated_revision: 4
+updated: 2026-12-12
+revision: 5
+translated_revision: 5
 status: draft
 text_prepared_by: ChatGPT
 translation_key: python-edge-deletion
@@ -31,6 +31,7 @@ $$
 p=[a_j-a_i]^2,\qquad M' = M(e-c_{ij}p),\qquad
 \tau(M')=\tau(M)(1-c_{ij}R_{ij})
 $$
+
 In the tree-coefficient formula, $R_{ij}$ refers to the original connected network. The negative coefficient in the deletion factor is valid in the algebra; the final edge conductance is zero. This does not add an edge of negative conductance.
 
 Since $p^2=0$, we have $(e+cp)(e-cp)=e$. Adding the removed conductance back therefore restores the original exponential, even after bridge deletion.
@@ -92,6 +93,7 @@ $$
 $$
 \tau(M')=0,\qquad u_{M'}(f_{ac})=1
 $$
+
 Before deletion, $\tau=2$ and $R_{bc}=1/2$, so $\tau'=2(1-2\cdot1/2)=0$. The highest nonzero grade falls from 2 to 1. The coefficient 1 of the remaining form $f_{ab}$ is not the spanning-tree coefficient on three vertices: that coefficient is still extracted at $T_3=[(abc)]^2$ and is zero.
 
 The potential $u_{M'}(f_{ac})=1$ remains meaningful: the added form connects the components into a spanning tree. Normalization by $\tau(M')=0$ is impossible. The `norm` method raises `ValueError` rather than returning zero or a finite resistance between components. In the full program's output, `None` means the normalized value is not computed.

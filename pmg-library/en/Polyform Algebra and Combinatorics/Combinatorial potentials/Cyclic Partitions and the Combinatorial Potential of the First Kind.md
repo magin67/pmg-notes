@@ -1,20 +1,22 @@
 ---
 title: Cyclic Partitions and the Combinatorial Potential of the First Kind
 date: 2026-10-24
-updated: 2026-11-11
-revision: 4
+updated: 2026-12-12
+revision: 5
+translated_revision: 5
 status: draft
 text_prepared_by: ChatGPT
 translation_key: cyclic-partitions-and-first-kind-combinatorial-potential
 lang: en
 description: Cyclic orders within partition blocks, the first-kind combinatorial potential, Stirling numbers, and the exclusion of fixed points.
 order: 5
-source_revision: 4
 aliases:
   - "en/Combinatorial potentials/Cyclic Partitions and the Combinatorial Potential of the First Kind"
 ---
 
 The [[Partitions and the Combinatorial Potential of the Second Kind|potential of the second kind]] counts set partitions with prescribed block sizes. Giving each block a cyclic order produces a **cyclic partition**, or a permutation written as disjoint cycles. We call the count of such objects of a specified type the combinatorial potential of the first kind. It connects partitions with [[Permutation Digraphs and Cycle Combinatorics|permutation digraphs]].
+
+[[ru/Алгебра и комбинаторика полиформ/Комбинаторные потенциалы/Циклические разбиения и комбинаторный потенциал первого рода|Русский]]
 
 ## From a block to a cycle
 

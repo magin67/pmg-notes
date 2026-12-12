@@ -2,8 +2,8 @@
 title: Balancing a Directed Graph by Spanning-Tree Potentials
 date: 2026-10-24
 updated: 2026-12-12
-revision: 4
-translated_revision: 4
+revision: 5
+translated_revision: 5
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -16,6 +16,8 @@ aliases:
 ---
 
 In a general digraph, a vertex's incoming and outgoing weights can differ. Can this imbalance be removed while preserving existing arcs and each source's allocation proportions? For a strongly connected digraph, yes: multiply all outgoing couplings of each vertex by its spanning-tree potential. Once the overall scale is fixed, this method is unique.
+
+[[ru/Направленные графы/Балансовые графы/Балансировка орграфа через остовные потенциалы|Русский]]
 
 This gives the potentials from [[Balanced Graphs and Spanning-Tree Potentials]] an applied meaning and converts a digraph into a balanced graph with a PMG bilinear metric. Balancing changes weights; it does not merely rewrite the original Laplacian.
 

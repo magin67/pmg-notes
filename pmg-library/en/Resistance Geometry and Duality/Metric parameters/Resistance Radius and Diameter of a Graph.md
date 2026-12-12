@@ -1,9 +1,9 @@
 ---
 title: Resistance Radius and Diameter of a Graph
 date: 2026-10-15
-updated: 2026-11-10
-revision: 7
-translated_revision: 7
+updated: 2026-12-12
+revision: 8
+translated_revision: 8
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -15,6 +15,8 @@ aliases:
 ---
 
 Resistances $R_{ij}$ characterize pairs of vertices. To obtain a metric characteristic of the entire graph, consider the sphere passing through every vertex of its resistance simplex. Its radius provides a parameter with the same physical dimension for graphs with different numbers of vertices. However, the size of the circumsphere determines neither all pairwise distances nor the network's robustness to edge deletion.
+
+[[ru/Резистивная геометрия и дуальность/Метрические параметры/Резистивный радиус и диаметр графа|Русский]]
 
 This note opens the series "Metric Parameters of Graphs". The geometry of a sphere and its center is developed in [[Nonlocal Elements, Spheres, and Their Centers]], and additivity of the radius under gluing is established in [[Vertex Contraction and Graph Gluing]]. Here we align the normalizations, derive matrix and polyform representations for computing the radius, and check them on simple graphs.
 

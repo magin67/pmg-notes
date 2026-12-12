@@ -1,9 +1,9 @@
 ---
 title: KVP Decomposition of the Green Matrix and Resistances
 date: 2026-10-26
-updated: 2026-11-11
-revision: 3
-translated_revision: 6
+updated: 2026-12-12
+revision: 4
+translated_revision: 7
 status: draft
 text_prepared_by: ChatGPT
 translation_key: kvp-decomposition-green-matrix-and-resistances
@@ -15,6 +15,8 @@ aliases:
 ---
 
 KVP decomposition can be applied to both the coupling table and the resistance table of a graph. The components have different meanings in these tables: the former describes direct couplings, the latter the metric determined by the whole graph. Between them lies Laplacian inversion, which generally mixes components.
+
+[[ru/Инварианты, разложения и спектры/KVP-разложение/KVP-разложение матрицы Грина и резистенсов|Русский]]
 
 We first define a decomposition of the Green matrix itself, then establish exact formulas for resistances. For an undirected graph, the symmetric resistance table has a KVP decomposition. For a balanced graph, we must additionally distinguish symmetric pair resistances, one-way resistances, and the balanced table obtained using the distance operator.
 

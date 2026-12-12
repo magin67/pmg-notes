@@ -1,9 +1,9 @@
 ---
 title: Reducibility of Toponomes
 date: 2026-10-23
-updated: 2026-11-11
-revision: 3
-source_revision: 6
+updated: 2026-12-12
+revision: 4
+translated_revision: 7
 status: draft
 text_prepared_by: ChatGPT
 translation_key: reducibility-of-toponomes
@@ -15,6 +15,8 @@ aliases:
 ---
 
 The Laplacian exponential has a factor representation in the polyform algebra. The one-variable vertex toponome also factors, with factors related to the eigenvalues of the Laplacian matrix. Between these constructions lie the full partition toponome and its coefficient triangle. How does factorization behave at these levels?
+
+[[ru/Алгебра и комбинаторика полиформ/Полиномиальные топономы/Приводимость топономов|Русский]]
 
 **Under ordinary multiplication, the full and two-variable toponomes of a connected graph are irreducible. For an arbitrary graph, their irreducible factors correspond to components with edges. Under the second-kind product, the forest toponome of any graph with edges is irreducible both at the positive-type level and after grouping into a coefficient table; connectivity is not required.** Passing to one variable can create new factors. These statements are proved below for positive conductances and compared in simple examples.
 

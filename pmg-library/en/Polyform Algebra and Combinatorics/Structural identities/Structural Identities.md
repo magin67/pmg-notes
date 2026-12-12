@@ -1,9 +1,9 @@
 ---
 title: Structural Identities
 date: 2026-10-18
-updated: 2026-11-11
-revision: 5
-source_revision: 4
+updated: 2026-12-12
+revision: 6
+translated_revision: 7
 status: draft
 text_prepared_by: ChatGPT
 translation_key: structural-identities-series-navigation
@@ -20,6 +20,8 @@ aliases:
 ---
 
 This series determines which partition forms are independent, how to express the remaining forms in terms of them, and how many independent identities relate the original forms. The motivating application is gluing graphs along several vertices: forests in each piece induce partitions of the shared vertices, and structural identities reduce the number of coordinates needed to compute the spanning-tree coefficient.
+
+[[ru/Алгебра и комбинаторика полиформ/Структурные тождества/Структурные тождества|Русский]]
 
 The starting example is the **tetrahedron identity**. It is an equality of forms before a metric is chosen. Relations between areas follow from metric evaluation and are equalities of numbers. In PMG, the norm is quadratic: $X^2=X\cdot X$; the form $[X]^2$ must be distinguished from its numerical evaluation.
 

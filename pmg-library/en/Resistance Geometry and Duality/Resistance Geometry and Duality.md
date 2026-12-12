@@ -3,6 +3,7 @@ title: Resistance Geometry and Duality
 date: 2026-11-01
 updated: 2026-11-13
 revision: 10
+translated_revision: 10
 status: draft
 text_prepared_by: ChatGPT
 lang: en

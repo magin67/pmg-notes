@@ -3,6 +3,7 @@ title: "The Normalized Forest Polynomial and Power-Sum Parameters"
 date: 2026-10-28
 updated: 2026-11-11
 revision: 3
+translated_revision: 7
 status: draft
 text_prepared_by: ChatGPT
 translation_key: normalized-forest-polynomial-and-power-sum-parameters

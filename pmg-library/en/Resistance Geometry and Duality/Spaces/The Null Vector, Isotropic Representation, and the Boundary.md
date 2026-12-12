@@ -1,9 +1,9 @@
 ---
 title: The Null Vector, Isotropic Representation, and the Boundary
 date: 2026-10-12
-updated: 2026-11-10
-revision: 10
-translated_revision: 10
+updated: 2026-12-12
+revision: 11
+translated_revision: 11
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -15,6 +15,8 @@ aliases:
 ---
 
 Effective resistances specify squared distances between vertices, but do not determine the norms of the vertices themselves. We construct a model in which vertices are points of zero norm while their distances remain unchanged. In this model, affine weight and the boundary operator can be expressed through an inner product.
+
+[[ru/Резистивная геометрия и дуальность/Пространства/Нуль-вектор, изотропное представление и граница|Русский]]
 
 An object of weight $1$ is an element; an object of weight $0$ is a vector. A point is an element of zero norm. An affine combination of points is an element but need not be a point; its local center is obtained by a correction along the distinguished null vector $z$.
 

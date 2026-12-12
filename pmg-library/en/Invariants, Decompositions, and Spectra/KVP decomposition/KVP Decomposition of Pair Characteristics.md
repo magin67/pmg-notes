@@ -1,9 +1,9 @@
 ---
 title: KVP Decomposition of Pair Characteristics
 date: 2026-10-26
-updated: 2026-11-11
-revision: 3
-translated_revision: 6
+updated: 2026-12-12
+revision: 4
+translated_revision: 7
 status: draft
 text_prepared_by: ChatGPT
 translation_key: kvp-decomposition-pair-characteristics
@@ -15,6 +15,8 @@ aliases:
 ---
 
 KVP decomposition separates a symmetric pair characteristic into an overall level, vertex heterogeneity, and residual pair structure. This note defines the components and explains why their formulas take this particular form. For a coupling table, the decomposition separates the mean pair weight, deviations of vertex degrees, and the structure remaining after these have been accounted for.
+
+[[ru/Инварианты, разложения и спектры/KVP-разложение/KVP-разложение парных характеристик|Русский]]
 
 The decomposition also applies to resistances and other symmetric pair data. In each case, however, it is the chosen table that is decomposed: the coupling components and resistance components of the same graph generally differ. Detailed calculations for undirected graphs appear in [[KVP on Simple and Weighted Graphs]].
 

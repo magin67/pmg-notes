@@ -2,8 +2,8 @@
 title: Resistance Geometry and Circulation
 date: 2026-10-24
 updated: 2026-12-12
-revision: 6
-translated_revision: 9
+revision: 7
+translated_revision: 10
 status: draft
 text_prepared_by: ChatGPT
 translation_key: resistance-geometry-and-circulation
@@ -16,6 +16,8 @@ aliases:
 ---
 
 Pair resistance in a balanced graph retains the geometric meaning of squared distance. These distances describe only the symmetric part of its bilinear response. A circulation form's normalized potential supplies an additional oriented quantity. In a Markov model it compares traversal times; electrically it compares responses after exchanging excitation and measurement. On three vertices, both contributions enter a formula extending the expression for area in terms of side lengths.
+
+[[ru/Направленные графы/Балансовые графы/Резистивная геометрия и циркуляция|Русский]]
 
 Use the definitions from [[One-Way Resistance and Hitting Times]]: $M=\exp L$, $P_M(F)=\tau(MF)/\tau(M)$, and $r_{ij}=P_M([a_j-h,a_j-a_i])$, where $h=n^{-1}\sum_i a_i$. The graph is connected, balanced, loopless, and nonnegatively weighted. These are algebraic definitions; geometric, Markov, and electrical interpretations follow.
 

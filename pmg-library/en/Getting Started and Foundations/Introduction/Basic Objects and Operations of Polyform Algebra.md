@@ -1,10 +1,9 @@
 ---
 title: Basic Objects and Operations of Polyform Algebra
 date: 2026-10-06
-updated: 2026-11-13
-revision: 14
-translated_revision: 17
-source_revision: 17
+updated: 2026-12-12
+revision: 15
+translated_revision: 18
 status: draft
 text_prepared_by: ChatGPT
 translation_key: polyform-algebra-basics
@@ -16,6 +15,8 @@ aliases:
 ---
 
 In [[Varying several couplings together|joint variations of couplings]], mixed coefficients are expressed by Gram determinants of several affine vectors. Polyform algebra associates a single formal object with such a system of vectors and allows operations on it before a numerical metric is specified.
+
+[[ru/Начало работы и основания/Введение/Основные объекты и операции алгебры полиформ|Русский]]
 
 The construction is based on exterior algebra. Forms and their product are introduced by separate definitions, which require no inner product. The connection with the resistance metric is discussed at the end of this note and developed in [[Metric of Higher-Grade Objects]].
 

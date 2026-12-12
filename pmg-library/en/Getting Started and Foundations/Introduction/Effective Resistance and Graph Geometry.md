@@ -1,10 +1,9 @@
 ---
 title: Effective Resistance and Graph Geometry
 date: 2026-10-03
-updated: 2026-11-18
-revision: 13
-translated_revision: 15
-source_revision: 15
+updated: 2026-12-12
+revision: 14
+translated_revision: 16
 status: draft
 text_prepared_by: ChatGPT
 translation_key: effective-resistance-graph-geometry
@@ -16,6 +15,8 @@ aliases:
 ---
 
 In the Euclidean geometry of a graph, effective resistance is interpreted as the squared distance between vertices. The distance itself is the square root of the resistance. Effective resistance was introduced in [[Laplacian - graph, electrical network and quadratic form|Laplacian: graph, electrical network and quadratic form]]; here we examine its geometric meaning.
+
+[[ru/Начало работы и основания/Введение/Эффективное сопротивление и геометрия графа|Русский]]
 
 Resistances can be calculated from the Laplacian through the Green matrix. We first obtain this matrix by taking the pseudoinverse of the Laplacian, then apply the distance operator. We then define inner products of graph vectors and show why resistances equal squared lengths.
 

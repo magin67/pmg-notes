@@ -2,8 +2,8 @@
 title: "Products and Powers of Symmetric Polyforms"
 date: 2026-10-19
 updated: 2026-12-12
-revision: 7
-translated_revision: 8
+revision: 8
+translated_revision: 9
 status: draft
 text_prepared_by: ChatGPT
 translation_key: products-and-powers-of-symmetric-polyforms
@@ -15,6 +15,8 @@ aliases:
 ---
 
 The fundamental theorem of symmetric polyforms (SPFs) expresses sums of different types through principal symmetric polyforms (principal SPFs) of the same grade. To compute products of SPFs, it therefore suffices to establish a multiplication rule for principal SPFs. The rule is particularly simple: the product is proportional to the principal polyform of the total grade, provided that this grade does not exceed $n-1$.
+
+[[ru/Алгебра и комбинаторика полиформ/Симметрические полиформы/Произведения и степени симметрических полиформ|Русский]]
 
 We derive the rule by counting block intersections and applying the [[Fundamental Theorem of Symmetric Polyforms|fundamental theorem]]. It then yields formulas for powers and an expression for all SPFs on boundaries in terms of a single generator $E_n[1]$.
 

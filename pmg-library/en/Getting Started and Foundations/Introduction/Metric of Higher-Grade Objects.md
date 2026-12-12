@@ -1,10 +1,9 @@
 ---
 title: Metric of Higher-Grade Objects
 date: 2026-10-06
-updated: 2026-11-21
-revision: 11
-translated_revision: 13
-source_revision: 13
+updated: 2026-12-12
+revision: 12
+translated_revision: 14
 status: draft
 text_prepared_by: ChatGPT
 translation_key: higher-grade-object-metric
@@ -16,6 +15,8 @@ aliases:
 ---
 
 Vector inner products compare directions. How can we compare two oriented triangles, for example triangles sharing a side? Their boundaries are products of two vectors. We define an inner product of these objects through the inner products of their constituent vectors, then extend the rule to every grade.
+
+[[ru/Начало работы и основания/Введение/Метрика объектов высших грейдов|Русский]]
 
 In [[Basic Objects and Operations of Polyform Algebra]], boundaries of grade $k$ form $\Lambda^kW$, where $W$ is the space of affine vectors. We compare structures within one grade; no inner product between different grades is introduced here.
 

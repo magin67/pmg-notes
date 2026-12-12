@@ -1,9 +1,9 @@
 ---
 title: Resistance Variations in Graphs and Continuous Media
 date: 2026-11-13
-updated: 2026-11-15
-revision: 3
-translated_revision: 4
+updated: 2026-12-12
+revision: 4
+translated_revision: 5
 status: draft
 text_prepared_by: ChatGPT
 translation_key: electrometry-variations-in-graphs-and-continuous-media
@@ -13,6 +13,8 @@ description: "Connecting PMG variation formulas with continuum sensitivity: pote
 ---
 
 In a graph, changing one coupling affects resistances through squared inner products. In a continuous medium, the effect of a local conductivity change is expressed through electric fields. How are these formulas related? Can the inverse PMG formula, quadric connectivity, be used to recover changes within the medium?
+
+[[ru/Резистивная геометрия и дуальность/Электрометрия/Вариации резистенсов в графе и сплошной среде|Русский]]
 
 Graph sensitivity is determined by the potential drop on the changing coupling; continuum sensitivity is determined by the field in the changing volume. Both formulas follow from the same rule for differentiating an inverse operator. Given the complete effective-resistance table between electrodes, the inverse formula determines an equivalent network on those electrodes. Recovering internal couplings additionally requires specifying the structure of the medium.
 

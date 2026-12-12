@@ -2,8 +2,8 @@
 title: Structural Identities and Graph Gluing
 date: 2026-10-18
 updated: 2026-12-12
-revision: 5
-translated_revision: 5
+revision: 6
+translated_revision: 6
 status: draft
 text_prepared_by: ChatGPT
 translation_key: structural-identities-and-graph-gluing
@@ -15,6 +15,8 @@ aliases:
 ---
 
 When two graphs are glued along several vertices, we need to account for how forests within each piece connect those vertices. Different forests may induce the same partition of the shared set, and forms of different partitions may be linearly dependent. Structural identities reduce the number of coordinates while preserving the data needed to compute the spanning-tree coefficient after gluing.
+
+[[ru/Алгебра и комбинаторика полиформ/Структурные тождества/Структурные тождества и сочленение графов|Русский]]
 
 We use [[Partition Forms and the Tetrahedron Identity|partition forms]], the [[Basis and Dimension of the Space of Partition Forms#The top coefficient and the partition pairing|pairing through the top coefficient]], and the [[Basis and Dimension of the Space of Partition Forms#Noncrossing partitions and the basis|noncrossing partition basis]]. Gluing along one or two vertices has already been considered in the [[Vertex Contraction and Graph Gluing|series on spaces]]. Here the main objects are polyforms on the shared vertex set.
 

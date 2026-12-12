@@ -1,10 +1,9 @@
 ---
 title: "Laplacian: graph, electrical network and quadratic form"
 date: 2026-10-03
-updated: 2026-11-18
-revision: 10
-translated_revision: 14
-source_revision: 14
+updated: 2026-12-12
+revision: 11
+translated_revision: 15
 status: draft
 text_prepared_by: ChatGPT
 translation_key: laplacian-graph-network-quadratic-form
@@ -16,6 +15,8 @@ aliases:
 ---
 
 In these notes, a graph is specified by the strengths of the couplings between its vertices. The Laplacian collects these strengths into a matrix: its action on vertex values is expressed through differences across edges. This matrix is used to construct graph geometry, describe Markov chains, and calculate electrical networks.
+
+[[ru/Начало работы и основания/Введение/Лапласиан - граф, электрическая сеть и квадратичная форма|Русский]]
 
 Here we define the Laplacian matrix and examine its action. An electrical network serves as an example: coupling strengths are interpreted as conductances, and vertex values as potentials. This example explains the electrical meaning of effective resistance and of the quadratic function associated with the Laplacian matrix.
 

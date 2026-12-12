@@ -2,8 +2,8 @@
 title: Balanced Graphs
 date: 2026-10-24
 updated: 2026-12-12
-revision: 7
-translated_revision: 6
+revision: 8
+translated_revision: 7
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -22,6 +22,8 @@ aliases:
 ---
 
 This series extends PMG to **balanced graphs**: the total incoming weight equals the outgoing weight at every vertex. Undirected graphs form the symmetric special case. Balance retains boundary forms, a finite Laplacian exponential, and one common spanning-tree coefficient. Asymmetry adds a directional bilinear pairing and circulation.
+
+[[ru/Направленные графы/Балансовые графы/Балансовые графы|Русский]]
 
 The first twelve notes form an introductory route. Note 13 continues the geometric part of the series and builds on notes 6 and 7. Algebraic definitions precede interpretations: one-way resistances are defined by form potentials and subsequently interpreted as hitting times. Electrical and geometric explanations state their applicability conditions.
 

@@ -1,21 +1,23 @@
 ---
 title: Permutation Digraphs and Cycle Combinatorics
 date: 2026-10-24
-updated: 2026-11-11
-revision: 4
+updated: 2026-12-12
+revision: 5
+translated_revision: 7
 status: draft
 text_prepared_by: ChatGPT
 translation_key: permutation-digraphs-and-cycle-combinatorics
 lang: en
 description: Permutation digraphs, cycle-type probabilities and mean cycle counts, marked open paths, and decomposition of regular balanced digraphs into directed 1-factors.
 order: 12
-source_revision: 6
 aliases:
   - "en/Balanced graphs/Permutation Digraphs and Cycle Combinatorics"
   - "en/Directed Graphs and Extensions/Balanced graphs/Permutation Digraphs and Cycle Combinatorics"
 ---
 
 Degree-one balanced graphs connect directed graph theory with permutations: their components are disjoint directed cycles. Component sizes define the cycle type, and the [[Cyclic Partitions and the Combinatorial Potential of the First Kind|potential of the first kind]] counts graphs of that type on specified vertices. This also answers a probability question: how many cycles of each length occur on average?
+
+[[ru/Направленные графы/Балансовые графы/Графы перестановок и комбинаторика орциклов|Русский]]
 
 Consider finite graphs on $n\geqslant2$ distinguishable vertices, without loops, and with unit arc weights. We also briefly describe intermediate states with open paths, a starting point for an algebra of marked partitions.
 

@@ -1,10 +1,9 @@
 ---
 title: From Lengths to Areas and Volumes
 date: 2026-10-04
-updated: 2026-11-18
-revision: 9
-translated_revision: 9
-source_revision: 9
+updated: 2026-12-12
+revision: 10
+translated_revision: 10
 status: draft
 text_prepared_by: ChatGPT
 translation_key: lengths-areas-volumes
@@ -16,6 +15,8 @@ aliases:
 ---
 
 Inner products determine lengths and angles as well as areas, volumes, and their higher-dimensional analogues. The squares of these quantities are expressed by Gram determinants. In the resistance representation of a graph, Gram matrix entries are computed from effective resistances, and Gram determinants are related to spanning trees.
+
+[[ru/Начало работы и основания/Введение/От длин к площадям и объёмам|Русский]]
 
 We consider a finite connected undirected graph without loops on $n\ge2$ vertices, with positive edge conductances. We retain the notation $a_{ij}=a_j-a_i$ for vertex-pair vectors and $\mathrm{Gr}=L^+$ for the Green matrix. By the [[Inner Product of Graph Vectors|resistance inner-product formulas]],
 

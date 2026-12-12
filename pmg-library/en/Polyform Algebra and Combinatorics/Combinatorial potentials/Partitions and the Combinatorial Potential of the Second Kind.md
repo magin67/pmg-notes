@@ -1,9 +1,9 @@
 ---
 title: Partitions and the Combinatorial Potential of the Second Kind
 date: 2026-10-20
-updated: 2026-11-11
-revision: 4
-source_revision: 5
+updated: 2026-12-12
+revision: 5
+translated_revision: 6
 status: draft
 text_prepared_by: ChatGPT
 translation_key: partitions-and-second-kind-combinatorial-potential
@@ -15,6 +15,8 @@ aliases:
 ---
 
 The numerical type of a partition specifies the sizes of its components, but does not say which elements belong to each component. The combinatorial potential of the second kind counts the ways to fill this structure with distinguishable elements. To derive its formula, we first examine the partitions themselves, then identify the repetitions that arise when enumerating them.
+
+[[ru/Алгебра и комбинаторика полиформ/Комбинаторные потенциалы/Разбиения и комбинаторный потенциал второго рода|Русский]]
 
 ## One type and three partitions
 

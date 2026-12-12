@@ -1,9 +1,9 @@
 ---
 title: Coefficient Tables of Toponomes
 date: 2026-10-22
-updated: 2026-11-11
-revision: 6
-source_revision: 11
+updated: 2026-12-12
+revision: 7
+translated_revision: 13
 status: draft
 text_prepared_by: ChatGPT
 translation_key: coefficient-tables-of-toponomes
@@ -15,6 +15,8 @@ aliases:
 ---
 
 In a [[From Polyforms to Partitions|partition toponome]], each type has its own coefficient. A further reduction groups types of equal weight with the same number of positive parts. The result is conveniently stored in a table with two indices.
+
+[[ru/Алгебра и комбинаторика полиформ/Топономы разбиений/Коэффициентные таблицы топономов|Русский]]
 
 Columns will be indexed by weight $k$, and rows by the number $r$ of nontrivial components. The rows narrow from top to bottom: each successive row loses one position at either end. In this arrangement, we call the table a **coefficient triangle**. The unit term $e$ is treated separately; zero cells in figures and tables are left blank.
 

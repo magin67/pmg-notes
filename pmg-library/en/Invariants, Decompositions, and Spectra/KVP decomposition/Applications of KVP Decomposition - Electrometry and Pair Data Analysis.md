@@ -1,9 +1,9 @@
 ---
 title: Applications of KVP Decomposition - Electrometry and Pair Data Analysis
 date: 2026-10-26
-updated: 2026-11-11
-revision: 2
-translated_revision: 3
+updated: 2026-12-12
+revision: 3
+translated_revision: 4
 status: draft
 text_prepared_by: ChatGPT
 translation_key: kvp-applications-electrometry-and-pairwise-data
@@ -15,6 +15,8 @@ aliases:
 ---
 
 KVP decomposition is useful when an observed quantity belongs to a pair of objects and its change may reflect an overall level, properties of individual objects, or pair structure itself. Four-point combinations are especially relevant to electrometry: in a symmetric resistance model, they express transfer resistances and depend only on the P-component of pair resistances.
+
+[[ru/Инварианты, разложения и спектры/KVP-разложение/Применения KVP-разложения - электрометрия и анализ парных данных|Русский]]
 
 This note develops two models in detail: a small electrical network and an interaction table for four participants. Their properties are proved and checked by direct computation. These illustrate possible uses; they are not tests of KVP on field or organizational data. Detecting heterogeneities in a conducting medium and interpreting real interactions require additional models and validation.
 

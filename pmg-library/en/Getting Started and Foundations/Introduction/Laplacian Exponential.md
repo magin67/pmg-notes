@@ -1,10 +1,9 @@
 ---
 title: Laplacian Exponential
 date: 2026-10-06
-updated: 2026-11-18
-revision: 12
-translated_revision: 12
-source_revision: 12
+updated: 2026-12-12
+revision: 13
+translated_revision: 13
 status: draft
 text_prepared_by: ChatGPT
 translation_key: laplacian-exponential
@@ -16,6 +15,8 @@ aliases:
 ---
 
 In [[Basic Objects and Operations of Polyform Algebra]], a product of edge forms vanishes whenever the selected edges contain a cycle. We want one polyform that collects all remaining edge sets, counting each exactly once. For sets of $k$ edges, $L^k/k!$ does this: a set occurs in $L^k$ in $k!$ orders. Summing over $k$ gives the Laplacian exponential.
+
+[[ru/Начало работы и основания/Введение/Экспонента лапласиана|Русский]]
 
 We examine its forest components, then show how extracting the top-grade coefficient recovers the familiar resistances, areas, and volumes.
 

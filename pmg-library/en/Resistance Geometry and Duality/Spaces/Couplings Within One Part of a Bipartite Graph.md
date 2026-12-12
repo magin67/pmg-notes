@@ -2,8 +2,8 @@
 title: Couplings Within One Part of a Bipartite Graph
 date: 2026-10-14
 updated: 2026-12-12
-revision: 9
-translated_revision: 9
+revision: 10
+translated_revision: 10
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -15,6 +15,8 @@ aliases:
 ---
 
 Suppose we know which documents each employee has contributed to. We want to obtain couplings between employees that reflect their joint participation. Similar problems arise with products and purchases, words and texts, or contributors and projects. The input is a rectangular table; the result should be a graph on the elements of one selected set.
+
+[[ru/Резистивная геометрия и дуальность/Пространства/Связи внутри одной доли двудольного графа|Русский]]
 
 In PMG, this transition has a metric requirement: effective resistances between the retained vertices must remain unchanged. This determines the new coupling strengths. We will examine how this requirement relates to projections and polyforms, how to perform the calculation column by column, and what the results for the two sides of the table have in common.
 

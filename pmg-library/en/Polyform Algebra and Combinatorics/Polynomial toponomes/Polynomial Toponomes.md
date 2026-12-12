@@ -1,9 +1,9 @@
 ---
 title: Polynomial Toponomes
 date: 2026-10-23
-updated: 2026-11-11
-revision: 6
-source_revision: 14
+updated: 2026-12-12
+revision: 7
+translated_revision: 15
 status: draft
 text_prepared_by: ChatGPT
 translation_key: polynomial-toponomes-series-navigation
@@ -20,6 +20,8 @@ aliases:
 ---
 
 This series continues [[en/Polyform Algebra and Combinatorics/Partition toponomes/Partition Toponomes|Partition Toponomes]] and studies polynomial reductions through their coefficients. The main question is which graph parameters these coefficients express and how their meaning depends on normalization.
+
+[[ru/Алгебра и комбинаторика полиформ/Полиномиальные топономы/Полиномиальные топономы|Русский]]
 
 ## Place in the library
 

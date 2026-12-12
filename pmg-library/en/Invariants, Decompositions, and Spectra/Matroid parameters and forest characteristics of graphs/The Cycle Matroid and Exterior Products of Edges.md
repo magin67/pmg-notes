@@ -3,6 +3,7 @@ title: "The Cycle Matroid and Exterior Products of Edges"
 date: 2026-10-28
 updated: 2026-11-18
 revision: 4
+translated_revision: 8
 status: draft
 text_prepared_by: ChatGPT
 translation_key: cycle-matroid-and-exterior-products-of-edges

@@ -1,13 +1,13 @@
 ---
 title: Toponomes and Structural Identities
 date: 2026-10-22
-updated: 2026-11-11
-revision: 3
+updated: 2026-12-12
+revision: 4
+translated_revision: 5
 status: draft
 text_prepared_by: ChatGPT
 translation_key: partition-toponomes-and-structural-identities
 lang: en
-source_revision: 4
 description: "Why equal polyforms can have different toponomes of their chosen representations: the tetrahedron identity, grade two of the K4 exponential, and a criterion for representation-independent reduction."
 order: 2
 aliases:
@@ -15,6 +15,8 @@ aliases:
 ---
 
 In [[From Polyforms to Partitions]], a toponome is defined for a chosen sum of partition forms: each term is replaced by its positive type, and coefficients of equal types are collected. We now examine what happens if a structural identity is applied before this replacement.
+
+[[ru/Алгебра и комбинаторика полиформ/Топономы разбиений/Топономы и структурные тождества|Русский]]
 
 The main example is the [[Partition Forms and the Tetrahedron Identity#The tetrahedron identity|tetrahedron identity]]. It relates forms of different types and exposes the distinction between equality of polyforms and equality of toponomes. The same passage is then considered within the exponential of the complete graph $K_4$.
 

@@ -3,6 +3,7 @@ title: "Resistance Radius: Forest Formula and Matroid Invariance"
 date: 2026-10-28
 updated: 2026-11-11
 revision: 4
+translated_revision: 7
 status: draft
 text_prepared_by: ChatGPT
 translation_key: resistance-radius-forest-formula-and-matroid-invariance

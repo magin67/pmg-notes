@@ -1,9 +1,9 @@
 ---
 title: Reconstructing Couplings with a Prescribed Neighbor Structure
 date: 2026-11-13
-updated: 2026-11-13
-revision: 2
-translated_revision: 3
+updated: 2026-12-12
+revision: 3
+translated_revision: 4
 status: draft
 text_prepared_by: ChatGPT
 translation_key: electrometry-reconstruction-with-neighbor-constraints
@@ -13,6 +13,8 @@ description: "The inverse problem on a spatial grid: admissible coupling changes
 ---
 
 Surface measurements determine the electrical response of a medium, but do not necessarily determine its internal structure. One additional condition can prescribe the neighbor structure: each point of the computational grid is connected only to its nearest neighbors, while the strengths of these couplings are unknown. Is this restriction sufficient? What further assumptions are needed, and how can they enter an algorithm?
+
+[[ru/Резистивная геометрия и дуальность/Электрометрия/Восстановление связей при заданной структуре соседей|Русский]]
 
 The variation formula in [[Resistance Variations in Graphs and Continuous Media]] maps changes in internal couplings to changes in measurements. Constructing the inverse map requires choosing the admissible changes in the medium. Below, this choice is expressed through parameters, a sensitivity matrix, and a minimization problem. A numerical example shows why a small number of unknowns alone does not ensure reliable reconstruction.
 

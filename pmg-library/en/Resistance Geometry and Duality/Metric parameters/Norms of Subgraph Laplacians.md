@@ -2,8 +2,8 @@
 title: Norms of Subgraph Laplacians
 date: 2026-11-04
 updated: 2026-12-12
-revision: 5
-translated_revision: 5
+revision: 6
+translated_revision: 6
 status: draft
 text_prepared_by: ChatGPT
 translation_key: norms-of-subgraph-laplacians
@@ -13,6 +13,8 @@ order: 8
 ---
 
 For each group of vertices, we can select its internal couplings and evaluate their Laplacian in the metric of the whole graph. The result is dimensionless: the expected number of internal edges of the group in a random spanning tree. It allows groups to be compared, but differs from density, geometric volume, and criticality under deletion.
+
+[[ru/Резистивная геометрия и дуальность/Метрические параметры/Нормы лапласианов подграфов|Русский]]
 
 The underlying edge formula is proved in [[Edge Resistances and Random Spanning Trees]]. Here it is applied to subgraph Laplacians. The norm means the [[Laplacian Exponential#The potential of a form|normalized potential of a form]], rather than a matrix norm or the square root of a numerical evaluation.
 

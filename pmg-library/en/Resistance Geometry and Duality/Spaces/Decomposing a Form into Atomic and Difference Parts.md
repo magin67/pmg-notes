@@ -1,9 +1,9 @@
 ---
 title: Decomposing a Form into Atomic and Difference Parts
 date: 2026-11-08
-updated: 2026-11-10
-revision: 2
-translated_revision: 2
+updated: 2026-12-12
+revision: 3
+translated_revision: 3
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -13,6 +13,8 @@ description: "Frames, atomic and difference parts of quadratic and polar forms, 
 ---
 
 The form of an object can be decomposed into an atomic part built from the forms of selected objects and a difference part built from the forms of their differences. The coefficients are determined by the frame. This is an identity of forms and requires no choice of metric.
+
+[[ru/Резистивная геометрия и дуальность/Пространства/Разложение формы на атомную и разностную части|Русский]]
 
 Coordinates, metric tensors, and the reciprocal basis are defined in [[Bi-coordinates and Di-coordinates]]. This note collects frames, polyform identities, and the shared material on projections: a geometric example, calculation through potentials, and comparison with the isotropic extension.
 

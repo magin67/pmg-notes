@@ -2,8 +2,8 @@
 title: Vertex Elimination and Induced Couplings
 date: 2026-10-14
 updated: 2026-12-12
-revision: 8
-translated_revision: 8
+revision: 9
+translated_revision: 9
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -15,6 +15,8 @@ aliases:
 ---
 
 Select several vertices of a graph. Can we construct a graph on just these vertices while preserving their resistance geometry? Simply deleting the other vertices is not enough: this also removes couplings that contributed to the original metric. Their contribution must be accounted for by new coupling strengths between the remaining vertices.
+
+[[ru/Резистивная геометрия и дуальность/Пространства/Исключение вершин и наведённые связи|Русский]]
 
 We will call this operation elimination of the internal vertices. Geometrically, it preserves the metric of the selected subspace. In polyform algebra, it is expressed by projecting the Laplacian and factoring its exponential.
 

@@ -1,9 +1,9 @@
 ---
 title: Forest Coefficients and the Laplacian Polynomial
 date: 2026-10-23
-updated: 2026-11-11
-revision: 3
-source_revision: 10
+updated: 2026-12-12
+revision: 4
+translated_revision: 11
 status: draft
 text_prepared_by: ChatGPT
 translation_key: forest-coefficients-and-the-laplacian-polynomial
@@ -15,6 +15,8 @@ aliases:
 ---
 
 There are two routes to a graph polynomial: through the Laplacian exponential in the polyform algebra, and through the characteristic polynomial of its matrix. The [[Vector and Vertex Normalizations of Toponomes|definitions of the two normalizations]] already give the first construction: the forest representation of $\exp L$ is reduced to the partition-type toponome $T_G(\mathbf x)$ and then to one-variable polynomials.
+
+[[ru/Алгебра и комбинаторика полиформ/Полиномиальные топономы/Лесные коэффициенты и лапласовский полином|Русский]]
 
 | Through the polyform algebra | Through the Laplacian matrix |
 | --- | --- |

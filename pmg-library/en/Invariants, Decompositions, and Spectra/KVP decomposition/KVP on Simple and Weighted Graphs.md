@@ -1,9 +1,9 @@
 ---
 title: KVP on Simple and Weighted Graphs
 date: 2026-10-26
-updated: 2026-11-11
-revision: 2
-translated_revision: 3
+updated: 2026-12-12
+revision: 3
+translated_revision: 4
 status: draft
 text_prepared_by: ChatGPT
 translation_key: kvp-simple-weighted-graph-examples
@@ -15,6 +15,8 @@ aliases:
 ---
 
 This note computes KVP decompositions for simple undirected graphs with unit couplings, then for a graph with unequal weights. The object being decomposed is the **coupling table** $C=(c_{ij})$, including zero entries on absent edges. The resistance table is not computed here: its components would answer a different question.
+
+[[ru/Инварианты, разложения и спектры/KVP-разложение/KVP на простых и взвешенных графах|Русский]]
 
 Definitions and proofs appear in [[KVP Decomposition of Pair Characteristics]]. The examples show what each sector describes and why P should not be identified with cycles, connectedness, or graph heterogeneity in general.
 

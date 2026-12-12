@@ -1,13 +1,13 @@
 ---
 title: From Polyforms to Partitions
 date: 2026-10-22
-updated: 2026-11-11
-revision: 4
+updated: 2026-12-12
+revision: 5
+translated_revision: 10
 status: draft
 text_prepared_by: ChatGPT
 translation_key: from-polyforms-to-partitions
 lang: en
-source_revision: 9
 description: "The toponome of a chosen polyform representation: component-grade types, spanning-forest coefficients, and equivalent notation as a polynomial in several variables. A path on five vertices."
 order: 1
 aliases:
@@ -15,6 +15,8 @@ aliases:
 ---
 
 Each nonzero term obtained by expanding the factors of a Laplacian exponential corresponds to a spanning forest. The forest partitions the vertices into components, and the grades of their boundaries form a numerical type. Replacing each term by its type and collecting equal types gives a **partition toponome**.
+
+[[ru/Алгебра и комбинаторика полиформ/Топономы разбиений/От полиформ к разбиениям|Русский]]
 
 This representation records component types and their total coefficients without listing every labelled partition. This note defines the reduction and develops the example of a path on five vertices. It uses the concepts introduced in [[Partition Forms and the Tetrahedron Identity]], [[Partitions and the Combinatorial Potential of the Second Kind]], and [[Laplacian Exponential]].
 

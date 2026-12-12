@@ -1,9 +1,9 @@
 ---
 title: Further Reading for the Introductory Series
 date: 2026-10-07
-updated: 2026-10-08
-revision: 2
-source_revision: 2
+updated: 2026-12-12
+revision: 3
+translated_revision: 3
 status: draft
 text_prepared_by: ChatGPT
 translation_key: introductory-reading
@@ -15,6 +15,10 @@ aliases:
 ---
 
 This list supplements the ten introductory notes. Sources are grouped into three themes; each entry identifies recommended sections, connections to the notes, and access options. All sources below are in English.
+
+[[ru/Начало работы и основания/Введение/Литература к вводной серии PMG|Русский]]
+
+Reference numbers are local to each list. The Russian list includes a Russian-language lecture by A. Balitsky as [9], so Lyons and Peres are [10] there and [9] here.
 
 ## Where to start
 

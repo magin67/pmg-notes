@@ -1,9 +1,9 @@
 ---
 title: Basis
 date: 2026-10-12
-updated: 2026-11-10
-revision: 6
-translated_revision: 6
+updated: 2026-12-12
+revision: 7
+translated_revision: 7
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -16,6 +16,8 @@ aliases:
 ---
 
 Suppose that several vertices of a graph have been selected. Consider their relative positions, the elements and vectors formed from them, and the calculation of lengths and areas. This requires determining which subspace the selected vertices generate and which forms can be constructed on it.
+
+[[ru/Резистивная геометрия и дуальность/Пространства/Базис|Русский]]
 
 Selecting vertices does not yet change the graph. All the original couplings still contribute to the metric. Constructing another graph on the selected vertices alone will be a separate problem.
 

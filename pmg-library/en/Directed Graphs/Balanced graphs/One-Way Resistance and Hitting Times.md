@@ -1,21 +1,23 @@
 ---
 title: One-Way Resistance and Hitting Times
 date: 2026-10-24
-updated: 2026-11-11
-revision: 3
+updated: 2026-12-12
+revision: 4
+translated_revision: 6
 status: draft
 text_prepared_by: ChatGPT
 translation_key: one-way-resistance-and-hitting-times
 lang: en
 description: One-way resistance defined by a form potential, its matrix properties and relation to pair resistance and circulation, followed by the first-hitting-time interpretation.
 order: 6
-source_revision: 5
 aliases:
   - "en/Balanced graphs/One-Way Resistance and Hitting Times"
   - "en/Directed Graphs and Extensions/Balanced graphs/One-Way Resistance and Hitting Times"
 ---
 
 A balanced graph's metric can begin with a form that distinguishes the initial and target vertices. Its normalized potential gives the one-way resistance $r_{ij}$. Opposite values sum to the pair resistance; differences between sums around opposite triangular traversals give circulation potentials. These definitions and properties belong to the algebra of forms and matrices. Geometry, electrical networks, and Markov chains provide interpretations; the definitions themselves require no time variable.
+
+[[ru/Направленные графы/Балансовые графы/Односторонний резистенс и время достижения|Русский]]
 
 The algebraic foundation is [[Balanced Variations]]: a bilinear form potential is computed using the inverse reduced Laplacian. Here we introduce its directional meaning. Geometric and electrical interpretations, together with three-vertex resistance, are treated in [[Resistance Geometry and Circulation]].
 

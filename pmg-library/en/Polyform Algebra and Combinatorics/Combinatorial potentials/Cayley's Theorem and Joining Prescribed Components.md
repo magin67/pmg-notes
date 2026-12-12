@@ -1,9 +1,9 @@
 ---
 title: Cayley's Theorem and Joining Prescribed Components
 date: 2026-10-20
-updated: 2026-11-18
-revision: 4
-source_revision: 6
+updated: 2026-12-12
+revision: 5
+translated_revision: 7
 status: draft
 text_prepared_by: ChatGPT
 translation_key: cayleys-formula-and-connecting-given-components
@@ -15,6 +15,8 @@ aliases:
 ---
 
 In [[Partitions and the Combinatorial Potential of the Second Kind|the note on partitions]], we counted ways to distribute elements among blocks of prescribed sizes. In [[Combinatorial Potentials in Symmetric Polyforms|the application of potentials to SPFs]], we then chose trees within those blocks. Now the trees have already been chosen: a particular forest is given. How many ways are there to join its components into one tree?
+
+[[ru/Алгебра и комбинаторика полиформ/Комбинаторные потенциалы/Теорема Кэли и соединение заданных компонент|Русский]]
 
 The answer depends only on the component sizes. The internal structure of each prescribed tree does not affect the number of completions. This generalisation of Cayley's formula is known as Moon's formula; a proof is given in [1, Lemma 3].
 

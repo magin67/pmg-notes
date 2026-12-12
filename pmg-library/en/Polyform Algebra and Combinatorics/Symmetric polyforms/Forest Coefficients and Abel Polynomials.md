@@ -1,9 +1,9 @@
 ---
 title: "Forest Coefficients and Abel Polynomials"
 date: 2026-10-19
-updated: 2026-11-18
-revision: 5
-source_revision: 7
+updated: 2026-12-12
+revision: 6
+translated_revision: 8
 status: draft
 text_prepared_by: ChatGPT
 translation_key: forest-coefficients-and-abel-polynomials
@@ -15,6 +15,8 @@ aliases:
 ---
 
 Comparing two representations of the exponential of the complete graph in [[Symmetric Polyforms of the Complete Graph]] yielded a numerical identity. Grouping its terms by the number of nontrivial components gives an expansion of Abel polynomials in falling factorials.
+
+[[ru/Алгебра и комбинаторика полиформ/Симметрические полиформы/Лесные коэффициенты и многочлены Абеля|Русский]]
 
 The connection between Abel polynomials, labelled trees, and rooted forests is classical. Here we trace how it arises from identities of symmetric polyforms (SPFs) and clarify the meaning of the coefficients in the falling-factorial expansion. They count rooted forests together with a partition of their set of components into groups. The same coefficient triangle is recorded in OEIS as [A360177](https://oeis.org/A360177).
 

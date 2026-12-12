@@ -1,21 +1,23 @@
 ---
 title: The Laplacian Exponential of a Balanced Graph
 date: 2026-10-24
-updated: 2026-11-11
-revision: 4
+updated: 2026-12-12
+revision: 5
+translated_revision: 9
 status: draft
 text_prepared_by: ChatGPT
 translation_key: balanced-graph-laplacian-exponential
 lang: en
 description: 'The finite exterior exponential of a balanced Laplacian: bilinear factors, minors, directed forests, reference-element weights, and connections to double-form theory.'
 order: 3
-source_revision: 8
 aliases:
   - "en/Balanced graphs/The Laplacian Exponential of a Balanced Graph"
   - "en/Directed Graphs and Extensions/Balanced graphs/The Laplacian Exponential of a Balanced Graph"
 ---
 
 The representations in [[The Bilinear Laplacian of a Balanced Graph]] construct the Laplacian exponential in the same boundary-form algebra used for undirected graphs. Each individual bilinear term has square zero, so the exponential becomes a finite product of linear factors. Symmetry of the Laplacian is unnecessary.
+
+[[ru/Направленные графы/Балансовые графы/Экспонента лапласиана балграфа|Русский]]
 
 Different representations yield one polyform while distributing it differently among terms. Arc expansions display directed forests; vertex expansions reduce the factor count. In a basis of pairs of boundaries, coefficients are minors of the reduced Laplacian, and the highest possible grade is determined by the common spanning-tree coefficient.
 

@@ -3,6 +3,7 @@ title: Polyform Algebra and Combinatorics
 date: 2026-11-01
 updated: 2026-11-11
 revision: 3
+translated_revision: 3
 status: draft
 text_prepared_by: ChatGPT
 lang: en

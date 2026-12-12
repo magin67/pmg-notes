@@ -1,9 +1,9 @@
 ---
 title: What Electrometry Measures
 date: 2026-11-13
-updated: 2026-11-15
-revision: 4
-translated_revision: 5
+updated: 2026-12-12
+revision: 5
+translated_revision: 6
 status: draft
 text_prepared_by: ChatGPT
 translation_key: electrometry-measurements-and-pairwise-data
@@ -13,6 +13,8 @@ description: "Four-electrode measurements as inner products. Ambiguity of pairwi
 ---
 
 In electrometry, current is passed through two electrodes while voltage is measured between two others. Repeating the experiment at different electrode positions provides data about a conducting medium. The inverse problem is to recover its internal state from these surface measurements.
+
+[[ru/Резистивная геометрия и дуальность/Электрометрия/Что измеряет электрометрия|Русский]]
 
 Before solving the inverse problem, it is necessary to establish what has actually been measured. One experiment gives the response of one electrode pair to current through another. In the resistance geometry of a graph, this is the inner product of two vectors. Pairwise resistances are related to these responses, but recovering them requires additional conditions.
 

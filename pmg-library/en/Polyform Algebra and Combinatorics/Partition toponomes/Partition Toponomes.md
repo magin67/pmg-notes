@@ -1,9 +1,9 @@
 ---
 title: Partition Toponomes
 date: 2026-10-22
-updated: 2026-11-11
-revision: 7
-source_revision: 9
+updated: 2026-12-12
+revision: 8
+translated_revision: 11
 status: draft
 text_prepared_by: ChatGPT
 translation_key: partition-toponomes-series-navigation
@@ -20,6 +20,8 @@ aliases:
 ---
 
 This series introduces a **partition toponome**: a linear combination of types obtained from a chosen representation of a polyform as a sum of partition forms. Vertex labels are forgotten, and coefficients of identical types are collected. The series then defines multiplication of types, examines its graph interpretations, and develops a further reduction to coefficient tables.
+
+[[ru/Алгебра и комбинаторика полиформ/Топономы разбиений/Топономы разбиений|Русский]]
 
 The central question is what data each passage retains and on which objects it is defined. Types can be written as partitions or as monomials of a polynomial in several variables: these notations are equivalent. Grouping distinct types and applying structural identities require separate consideration.
 

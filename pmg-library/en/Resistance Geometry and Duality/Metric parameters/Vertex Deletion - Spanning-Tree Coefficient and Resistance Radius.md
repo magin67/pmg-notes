@@ -1,9 +1,9 @@
 ---
 title: "Vertex Deletion: Spanning-Tree Coefficient and Resistance Radius"
 date: 2026-10-18
-updated: 2026-11-18
-revision: 5
-translated_revision: 5
+updated: 2026-12-12
+revision: 6
+translated_revision: 6
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -15,6 +15,8 @@ aliases:
 ---
 
 A vertex property can be defined through the change in a parameter of the whole graph after that vertex is removed. Here we compare the spanning-tree coefficient and resistance radius. For each parameter, we distinguish between deleting a vertex together with its edges and removing a point from a set while preserving the metric of the remaining points.
+
+[[ru/Резистивная геометрия и дуальность/Метрические параметры/Удаление вершин - остовной коэффициент и резистивный радиус|Русский]]
 
 The radius and Gram matrix are defined in [[Resistance Radius and Diameter of a Graph]] and [[Resistance Radius of a Set - Gram Matrix and Volume]]. We also use the [[Centroid, Spanning-Tree, and Eigenvector Centralities|expected spanning-tree degree and circumcenter coordinates]] and [[Vertex Elimination and Induced Couplings|elimination by a Schur complement]].
 

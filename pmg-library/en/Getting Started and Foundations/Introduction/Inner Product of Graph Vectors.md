@@ -1,10 +1,9 @@
 ---
 title: Inner Product of Graph Vectors
 date: 2026-10-03
-updated: 2026-11-18
-revision: 10
-translated_revision: 13
-source_revision: 13
+updated: 2026-12-12
+revision: 11
+translated_revision: 14
 status: draft
 text_prepared_by: ChatGPT
 translation_key: inner-product-vectors
@@ -16,6 +15,8 @@ aliases:
 ---
 
 In [[Effective Resistance and Graph Geometry]], resistances determined the squared distances between vertices. We now compute inner products of vertex-pair vectors and use them to find angles. In an electrical network, the same inner product can be measured as the potential difference across one vertex pair when a unit current passes through another pair.
+
+[[ru/Начало работы и основания/Введение/Скалярное произведение векторов|Русский]]
 
 We consider a finite connected undirected graph without loops and with positive coupling strengths on its edges. Its Laplacian is denoted by $L$ and its Green matrix by $\mathrm{Gr}=L^+$. The vertex-pair vector $a_{ij}=a_j-a_i$ has coefficient $-1$ at $a_i$, coefficient $1$ at $a_j$, and zero coefficients at the remaining vertices.
 

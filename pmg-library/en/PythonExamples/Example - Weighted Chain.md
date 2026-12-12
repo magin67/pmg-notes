@@ -1,9 +1,9 @@
 ---
 title: "Example: Weighted Chain"
 date: 2026-10-29
-updated: 2026-11-10
-revision: 4
-translated_revision: 4
+updated: 2026-12-12
+revision: 5
+translated_revision: 5
 status: draft
 text_prepared_by: ChatGPT
 translation_key: python-weighted-chain
@@ -51,6 +51,7 @@ $$
 L=f_{ab}+2f_{bc},\qquad
 M=\exp L=(e+f_{ab})(e+2f_{bc})
 $$
+
 This is the exponential in the algebra of forms, not the matrix exponential. The value `potential(quForm.one())` gives the spanning-tree coefficient, while `norm(form)` gives the normalized metric evaluation.
 
 | Quantity | Result | Explanation |
@@ -74,6 +75,7 @@ $$
 0&-2&2
 \end{pmatrix}
 $$
+
 Reproduce the first note's experiment: inject 2 A at vertex a, remove 2 A at vertex c, and choose $\varphi_c=0$.
 
 ```python
@@ -97,6 +99,7 @@ $$
 I_{ab}=I_{bc}=2,\qquad
 \mathcal Q=1(3-1)^2+2(1-0)^2=6
 $$
+
 Power balance also gives $\varphi^{\mathsf T}J=6$ and $I^2R_{ac}=4\cdot3/2=6$. With conductances in siemens, potentials are in volts and power in watts. The package supplies the matrix; NumPy solves the current equations. Below, this matrix is compared with an independent reference built directly from the conductances.
 
 ## Matrix transformations

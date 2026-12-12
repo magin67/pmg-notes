@@ -1,13 +1,13 @@
 ---
 title: Partition Products and Boundary Forms
 date: 2026-10-22
-updated: 2026-11-11
-revision: 3
+updated: 2026-12-12
+revision: 4
+translated_revision: 5
 status: draft
 text_prepared_by: ChatGPT
 translation_key: partition-products-and-boundary-forms
 lang: en
-source_revision: 4
 description: "Realizing partition multiplication by gluing boundary components at chosen roots: examples, coefficients, and the distinction from ordinary polyform multiplication."
 order: 5
 aliases:
@@ -15,6 +15,8 @@ aliases:
 ---
 
 In [[The Second-Kind Algebra on Partitions|the second-kind algebra]], multiplication enumerates partial matchings of parts: matched parts merge by adding their weights. In the boundary interpretation, this addition is realized by gluing two components at one vertex. Choosing a root in each component and summing over partial matchings of roots gives a family of forms whose toponome is the product of the original types.
+
+[[ru/Алгебра и комбинаторика полиформ/Топономы разбиений/Произведение разбиений и граничные формы|Русский]]
 
 Below, we compare this construction with ordinary multiplication of particular forms. In the latter, the shared vertices are already specified, whereas the sum of gluings ranges over different arrangements of components. The construction requires no metric.
 

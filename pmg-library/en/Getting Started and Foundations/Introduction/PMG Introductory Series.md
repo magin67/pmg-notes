@@ -1,10 +1,9 @@
 ---
 title: Introductory Series
 date: 2026-10-08
-updated: 2026-11-11
-revision: 14
-translated_revision: 15
-source_revision: 11
+updated: 2026-12-12
+revision: 15
+translated_revision: 16
 status: draft
 text_prepared_by: ChatGPT
 translation_key: introductory-series-navigation
@@ -21,6 +20,8 @@ aliases:
 ---
 
 This series shows how to compute resistances from the couplings of a graph, then use them to obtain lengths, angles, areas, and volumes. Starting with coupling strengths and the Laplacian matrix, we gradually combine these calculations into one algebraic construction: the Laplacian exponential. Polyform algebra lets us treat a collection of vectors as a single object and extract its metric quantities by a common rule.
+
+[[ru/Начало работы и основания/Введение/Вводная серия PMG|Русский]]
 
 The first seven notes present results from linear algebra, electrical network theory, and random spanning trees. The final three introduce the formal objects and operations adopted in PMG, the extension of the metric to exterior powers, and the construction of the metric polyform. Standard results and project definitions are distinguished as they are introduced.
 

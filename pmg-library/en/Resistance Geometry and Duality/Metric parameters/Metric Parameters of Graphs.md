@@ -2,8 +2,8 @@
 title: Metric Parameters of Graphs
 date: 2026-10-18
 updated: 2026-12-12
-revision: 9
-translated_revision: 11
+revision: 10
+translated_revision: 12
 status: draft
 text_prepared_by: ChatGPT
 translation_key: metric-parameters-series-navigation
@@ -20,6 +20,8 @@ aliases:
 ---
 
 How can the size of a graph's resistance simplex be described by a single number? How do central vertices differ from critical ones? Which parameters distinguish a path from a star, and which are the same for all trees of the same order? The eight notes in this series connect these questions with circumsphere geometry, the Green matrix, spanning trees, and the Laplacian exponential.
+
+[[ru/Резистивная геометрия и дуальность/Метрические параметры/Метрические параметры графов|Русский]]
 
 The series considers finite connected undirected loopless graphs with positive conductances on existing edges. Parameters of the whole graph are distinguished from characteristics of individual vertices; restrictions concerning the number of vertices, degeneracy, and disconnection are stated in the relevant notes.
 

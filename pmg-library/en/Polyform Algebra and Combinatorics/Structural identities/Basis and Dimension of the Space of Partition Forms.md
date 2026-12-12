@@ -2,8 +2,8 @@
 title: Basis and Dimension of the Space of Partition Forms
 date: 2026-10-18
 updated: 2026-12-12
-revision: 5
-translated_revision: 6
+revision: 6
+translated_revision: 7
 status: draft
 text_prepared_by: ChatGPT
 translation_key: partition-form-basis-and-dimension
@@ -15,6 +15,8 @@ aliases:
 ---
 
 Structural identities express some partition forms in terms of others. This raises two questions: which family of forms suffices for all such expressions, and why are there no further dependencies within the chosen family? A basis of noncrossing partition forms answers both questions. The number of basis elements in each grade is a Narayana number; the total over all grades is a Catalan number.
+
+[[ru/Алгебра и комбинаторика полиформ/Структурные тождества/Базис и размерность пространства форм разбиений|Русский]]
 
 One application that motivates these questions is gluing two initially separate graphs along several vertices. Forests within each piece induce partitions of the shared vertex set. For computations, we need to know how many independent coordinates to retain in the corresponding polyforms. This note establishes the algebraic result about partition forms; the gluing formula is treated in [[Structural Identities and Graph Gluing]].
 

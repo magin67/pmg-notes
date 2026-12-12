@@ -1,9 +1,9 @@
 ---
 title: "Falling Factorials, Rooted Forests, and Stirling Numbers"
 date: 2026-10-20
-updated: 2026-11-11
-revision: 4
-source_revision: 4
+updated: 2026-12-12
+revision: 5
+translated_revision: 5
 status: draft
 text_prepared_by: ChatGPT
 translation_key: falling-factorials-rooted-forests-and-stirling-numbers
@@ -15,6 +15,8 @@ aliases:
 ---
 
 Ordinary powers, falling factorials, and Abel polynomials arise from different rules for constructing graphs. Their expansions group constructions by the number of occupied roots or by partition type. A shift of the variable also has a combinatorial meaning: some possible values are distinguished in advance.
+
+[[ru/Алгебра и комбинаторика полиформ/Комбинаторные потенциалы/Убывающие факториалы, корневые леса и числа Стирлинга|Русский]]
 
 We use [[Partitions and the Combinatorial Potential of the Second Kind|partitions and the potential of the second kind]] and [[Cayley's Theorem and Joining Prescribed Components|Cayley's formula]]. The coefficients introduced in [[Forest Coefficients and Abel Polynomials]] receive a further interpretation through forest codes. This establishes an explicit correspondence with $r$-Stirling numbers; the proof does not require polyforms.
 

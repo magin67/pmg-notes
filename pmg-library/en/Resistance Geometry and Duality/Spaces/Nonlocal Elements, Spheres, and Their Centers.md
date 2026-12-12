@@ -1,9 +1,9 @@
 ---
 title: Nonlocal Elements, Spheres, and Their Centers
 date: 2026-10-15
-updated: 2026-11-10
-revision: 6
-translated_revision: 7
+updated: 2026-12-12
+revision: 7
+translated_revision: 8
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -15,6 +15,8 @@ aliases:
 ---
 
 An element is determined by its local center and norm. A positive norm defines a sphere, zero norm corresponds to a point, and a negative norm admits a representation by a point outside the subspace under consideration. Inner products describe point membership in a sphere, orthogonality of spheres, and the positions of their centers relative to a vector.
+
+[[ru/Резистивная геометрия и дуальность/Пространства/Нелокальные элементы, сферы и их центры|Русский]]
 
 The construction uses the [[The Null Vector, Isotropic Representation, and the Boundary|extension with a null vector]]. The geometric discussion is followed by a proof of which metric quantities are preserved when elements are replaced by their centers: the norms and inner products of vectors and boundaries of every grade.
 

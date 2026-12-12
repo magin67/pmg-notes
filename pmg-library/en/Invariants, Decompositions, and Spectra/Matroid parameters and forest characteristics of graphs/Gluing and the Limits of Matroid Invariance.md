@@ -3,6 +3,7 @@ title: "Gluing and the Limits of Matroid Invariance"
 date: 2026-10-28
 updated: 2026-11-11
 revision: 4
+translated_revision: 6
 status: draft
 text_prepared_by: ChatGPT
 translation_key: gluings-and-limits-of-matroid-invariance

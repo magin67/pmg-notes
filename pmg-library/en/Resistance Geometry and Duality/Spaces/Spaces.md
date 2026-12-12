@@ -2,8 +2,8 @@
 title: Spaces
 date: 2026-10-14
 updated: 2026-12-12
-revision: 11
-translated_revision: 11
+revision: 12
+translated_revision: 12
 status: draft
 text_prepared_by: ChatGPT
 translation_key: spaces-subspaces-series-navigation
@@ -21,6 +21,8 @@ aliases:
 ---
 
 Choose several vertices of a graph. They generate a subspace relative to which we can describe the remaining vertices and their positions. Which coordinates do we need? How are projection onto the chosen subspace, extension of prescribed values, and construction of a graph on the selected vertices related?
+
+[[ru/Резистивная геометрия и дуальность/Пространства/Пространства|Русский]]
 
 The nine notes in this series connect these questions. We begin with spaces of elements and vectors, then consider nonlocal elements, spheres, coordinates, form decompositions, and graph operations. We finish with an application: using a table of employee-document couplings to construct couplings between employees or between documents.
 

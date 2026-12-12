@@ -3,6 +3,7 @@ title: Navigation
 date: 2026-11-11
 updated: 2026-11-13
 revision: 2
+translated_revision: 2
 status: published
 text_prepared_by: ChatGPT
 lang: en

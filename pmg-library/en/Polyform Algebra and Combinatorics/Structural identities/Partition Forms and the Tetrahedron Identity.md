@@ -2,8 +2,8 @@
 title: Partition Forms and the Tetrahedron Identity
 date: 2026-10-18
 updated: 2026-12-12
-revision: 7
-translated_revision: 7
+revision: 8
+translated_revision: 8
 status: draft
 text_prepared_by: ChatGPT
 translation_key: partition-forms-and-tetrahedron-identity
@@ -15,6 +15,8 @@ aliases:
 ---
 
 A partition of a vertex set can be assigned a product of the forms of its block boundaries. The forms associated with different partitions may satisfy linear dependencies. Such dependencies are called structural identities. This note studies the tetrahedron identity: the sum of three forms built from pairs of opposite edges equals the sum of four forms of triangle boundaries.
+
+[[ru/Алгебра и комбинаторика полиформ/Структурные тождества/Формы разбиений и тождество тетраэдра|Русский]]
 
 The identity itself is an equality of forms and requires no choice of metric. Once an inner product is specified, it yields a numerical equality of norms and, in Euclidean geometry, an equality of sums of squared areas.
 

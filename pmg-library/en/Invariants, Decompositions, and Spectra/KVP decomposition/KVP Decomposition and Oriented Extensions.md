@@ -1,8 +1,8 @@
 ---
 title: KVP Decomposition and Oriented Extensions
 date: 2026-10-26
-updated: 2026-11-11
-revision: 5
+updated: 2026-12-12
+revision: 6
 translated_revision: 7
 status: draft
 text_prepared_by: ChatGPT
@@ -19,6 +19,8 @@ aliases:
 ---
 
 This series explains the canonical decomposition of pair characteristics and its use in PMG. Linear subspaces and projectors are defined first, followed by graph, metric, and applied consequences. The decomposition always concerns a chosen table: couplings C, pair coefficients of the Green matrix, or resistances R and r.
+
+[[ru/Инварианты, разложения и спектры/KVP-разложение/KVP-разложение и ориентированные расширения|Русский]]
 
 KVP is the PMG name for a decomposition with known counterparts in Hoeffding-ANOVA theory, representations of the symmetric group, and the Johnson scheme. The established decomposition itself should be distinguished from the study of particular consequences for PMG.
 

@@ -1,9 +1,9 @@
 ---
 title: Electrometry
 date: 2026-11-13
-updated: 2026-11-15
-revision: 4
-translated_revision: 3
+updated: 2026-12-12
+revision: 5
+translated_revision: 4
 status: draft
 text_prepared_by: ChatGPT
 translation_key: electrometry-series-navigation
@@ -18,6 +18,8 @@ tags:
 ---
 
 Electrometry investigates a conducting medium through currents and voltages at its surface. For PMG, it connects the resistance geometry of a graph to actual measurements: what an inner product means, how an internal coupling affects electrode response, and what is required for the inverse step.
+
+[[ru/Резистивная геометрия и дуальность/Электрометрия/Электрометрия|Русский]]
 
 Five notes lead from the measurement configuration to a reconstruction algorithm and additional experiments with known external couplings. The series contains exact results, analysis of real pairwise data, and computational examples. There is no complete, validated method of soil reconstruction yet; the scope of each result is stated in its note.
 

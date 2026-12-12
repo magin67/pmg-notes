@@ -1,9 +1,9 @@
 ---
 title: Vector and Vertex Normalizations of Toponomes
 date: 2026-10-23
-updated: 2026-11-11
-revision: 3
-source_revision: 8
+updated: 2026-12-12
+revision: 4
+translated_revision: 9
 status: draft
 text_prepared_by: ChatGPT
 translation_key: vector-and-vertex-normalizations-of-toponomes
@@ -15,6 +15,8 @@ aliases:
 ---
 
 A partition toponome retains component types and their coefficients. To obtain a polynomial in one or two variables, several types are grouped by selected parameters. Before doing so, we must choose the weight assigned to each component. The two principal normalizations produce different coefficients and different graph characteristics.
+
+[[ru/Алгебра и комбинаторика полиформ/Полиномиальные топономы/Векторная и вершинная нормировки топономов|Русский]]
 
 In **vector normalization**, the original coefficients of the forest representation are retained. In **vertex normalization**, each forest contributes its weight multiplied by the number of ways to choose one root vertex in each component. This note defines both normalizations, explains the order of the reductions, and shows why vertex evaluation, after grouping types of the same grade, respects structural identities.
 

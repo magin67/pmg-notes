@@ -1,10 +1,9 @@
 ---
 title: Variation of a Single Edge
 date: 2026-10-04
-updated: 2026-11-23
-revision: 10
-translated_revision: 10
-source_revision: 10
+updated: 2026-12-12
+revision: 11
+translated_revision: 11
 status: draft
 text_prepared_by: ChatGPT
 translation_key: single-edge-variation
@@ -16,6 +15,8 @@ aliases:
 ---
 
 What happens to graph resistances when one coupling is strengthened, weakened, or removed? The change can affect any vertex pair, not only the endpoints of that coupling. We derive exact formulas for the change and identify the inner products that determine it.
+
+[[ru/Начало работы и основания/Введение/Вариация одной связи|Русский]]
 
 ## Setup and change in the Laplacian
 

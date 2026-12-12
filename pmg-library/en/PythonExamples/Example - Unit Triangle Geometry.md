@@ -1,9 +1,9 @@
 ---
 title: "Example: Unit Triangle Geometry"
 date: 2026-10-29
-updated: 2026-11-10
-revision: 4
-translated_revision: 4
+updated: 2026-12-12
+revision: 5
+translated_revision: 5
 status: draft
 text_prepared_by: ChatGPT
 translation_key: python-unit-triangle-geometry
@@ -56,6 +56,7 @@ $$
 \begin{pmatrix}2/3&1/3\\1/3&2/3\end{pmatrix},\qquad
 \det\mathbf G=\frac13
 $$
+
 Vectors $u,v$ share their starting vertex and form a $60^\circ$ angle. Vectors $u,w$ follow consecutive sides; as free vectors they form a $120^\circ$ angle, so their inner product is negative. Replacing $u$ with $-u$ reverses the sign of $u\cdot v$ while preserving $u^2$.
 
 ```python
@@ -85,6 +86,7 @@ $$
 S^2=\frac{X^2}{4}=\frac1{12},\qquad
 S=\frac{\sqrt{X^2}}2=\frac{\sqrt3}{6}
 $$
+
 The boundary's linear norm equals the area of the parallelogram on $u,v$. The triangle has half that area. Dividing the quadratic norm by 4 therefore gives the squared area, not the area itself.
 
 | Quantity | Exact value |
@@ -116,6 +118,7 @@ $$
 P_M(f_{ab}f_{ac})=\frac13
 \ne P_M(f_{ab})P_M(f_{ac})=\frac49
 $$
+
 The Gram determinant subtracts $(u\cdot v)^2=1/9$. The full program prints both results as `product_form_norm` and `product_of_norms`.
 
 ## Two boundaries and the volume of a tetrahedron

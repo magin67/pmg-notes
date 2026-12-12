@@ -1,9 +1,9 @@
 ---
 title: "Laplacian, Green Matrix, and Effective Resistance Matrix: Mutual Transformations"
 date: 2026-10-04
-updated: 2026-11-18
-revision: 8
-source_revision: 8
+updated: 2026-12-12
+revision: 9
+translated_revision: 9
 status: draft
 text_prepared_by: ChatGPT
 translation_key: laplacian-green-resistance-matrices
@@ -15,6 +15,8 @@ aliases:
 ---
 
 The coupling strengths of a graph determine its effective resistances. The reverse calculation is also possible: all pairwise resistances determine the coupling strengths and reveal which edges are absent. We first recover the Green matrix $\mathrm{Gr}$ from the resistance matrix $R$, then recover the Laplacian as $L=\mathrm{Gr}^+$.
+
+[[ru/Начало работы и основания/Введение/Лапласиан, матрица Грина и резистивная матрица - взаимные переходы|Русский]]
 
 We consider a finite connected undirected graph without loops on $n\ge2$ vertices, with positive coupling strengths on its edges. The matrices $L$, $\mathrm{Gr}$, and $R$ are defined in [[Effective Resistance and Graph Geometry]]. Here we derive the inverse transformations and collect the formulas in a table.
 

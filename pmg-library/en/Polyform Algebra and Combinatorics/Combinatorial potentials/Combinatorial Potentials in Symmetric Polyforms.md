@@ -1,9 +1,9 @@
 ---
 title: Combinatorial Potentials in Symmetric Polyforms
 date: 2026-10-20
-updated: 2026-11-11
-revision: 3
-source_revision: 5
+updated: 2026-12-12
+revision: 4
+translated_revision: 6
 status: draft
 text_prepared_by: ChatGPT
 translation_key: combinatorial-potentials-in-symmetric-polyforms
@@ -15,6 +15,8 @@ aliases:
 ---
 
 In [[Partitions and the Combinatorial Potential of the Second Kind|the note on the combinatorial potential of the second kind]], the parts of a numerical type specify block sizes. In symmetric polyforms, they specify the grades of block boundaries. In a forest drawing, such a grade is the number of edges in the corresponding component: one edge has type $[1]$, two disjoint edges have type $[1,1]$, and two adjacent edges have type $[2]$.
+
+[[ru/Алгебра и комбинаторика полиформ/Комбинаторные потенциалы/Комбинаторные потенциалы в симметрических полиформах|Русский]]
 
 This change alters the argument of the combinatorial potential. Using type $[2,1]$, we examine three numbers: $3$ as an identity coefficient, $10$ as the number of vertex partitions, and $30$ as the number of forests of the complete graph.
 

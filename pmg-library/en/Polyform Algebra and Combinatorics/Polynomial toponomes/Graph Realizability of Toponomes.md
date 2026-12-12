@@ -2,8 +2,8 @@
 title: Graph Realizability of Toponomes
 date: 2026-10-23
 updated: 2026-12-12
-revision: 5
-translated_revision: 5
+revision: 6
+translated_revision: 6
 status: draft
 text_prepared_by: ChatGPT
 translation_key: graph-realizability-of-toponomes
@@ -15,6 +15,8 @@ aliases:
 ---
 
 The canonical forest expansion of the Laplacian exponential produces a partition toponome, a coefficient triangle, and one-variable polynomials. The inverse question is whether a graph exists that gives prescribed coefficients. Not every table of nonnegative integers is a graph table: its cells must simultaneously describe forests of one edge system.
+
+[[ru/Алгебра и комбинаторика полиформ/Полиномиальные топономы/Графовая реализуемость топономов|Русский]]
 
 **Graph realizability can be expressed by an exact finite system of equations. Necessary conditions on individual coefficients provide simpler tests but do not replace that system. For the one-variable vertex toponome with arbitrary positive conductances, there is a short complete criterion: the constant term is one and all roots are real and negative.**
 

@@ -1,9 +1,9 @@
 ---
 title: Vertex Contraction and Graph Gluing
 date: 2026-10-14
-updated: 2026-11-10
-revision: 9
-translated_revision: 7
+updated: 2026-12-12
+revision: 10
+translated_revision: 8
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -15,6 +15,8 @@ aliases:
 ---
 
 Suppose two vertices of a graph are to be treated as one. For example, several objects may be combined into a single group. How will the couplings and effective resistances change? What space will correspond to the new graph?
+
+[[ru/Резистивная геометрия и дуальность/Пространства/Стягивание вершин и сочленение графов|Русский]]
 
 Consider another problem as well. Two graphs are given independently. Select one vertex in each and identify them. The resulting graph allows us to compare vertices from the two original parts. Here, identification joins two spaces.
 

@@ -2,8 +2,8 @@
 title: The Gram Matrix and Directional Coordinates of a Balanced Graph
 date: 2026-10-24
 updated: 2026-12-12
-revision: 4
-translated_revision: 5
+revision: 5
+translated_revision: 6
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -16,6 +16,8 @@ aliases:
 ---
 
 One-way resistances determine the bilinear metric on vertex differences. Pairings of the vertices themselves require an extension. We construct a zero-diagonal Gram matrix that preserves directional vector pairings and becomes symmetric for an undirected graph. We then distinguish source and receiver roles and express pairings through bi-coordinates and di-coordinates.
+
+[[ru/Направленные графы/Балансовые графы/Грамиан и направленные координаты балграфа|Русский]]
 
 The graph is connected, balanced, and loopless, on $n\ge2$ vertices, with nonnegative arc weights. The weight $f_{ij}$ refers to $i\to j$: rows represent sources and columns receivers. We use [[One-Way Resistance and Hitting Times]] and [[Resistance Geometry and Circulation]].
 

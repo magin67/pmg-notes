@@ -1,9 +1,9 @@
 ---
 title: "Centroid, Spanning-Tree, and Eigenvector Centralities"
 date: 2026-10-16
-updated: 2026-11-18
-revision: 8
-translated_revision: 9
+updated: 2026-12-12
+revision: 9
+translated_revision: 10
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -15,6 +15,8 @@ aliases:
 ---
 
 Parameters of a graph as a whole do not determine the roles of individual vertices. All trees with unit conductances and the same number of vertices have the same resistance radius, although their branching and vertex positions may differ substantially. To compare vertices, we consider three characteristics: proximity to the centroid, expected degree in a spanning tree, and centrality based on an eigenvector of the adjacency matrix.
+
+[[ru/Резистивная геометрия и дуальность/Метрические параметры/Центроидная, остовная и спектральная центральности|Русский]]
 
 The centroid and spanning-tree characteristics connect matrix data with simplex geometry. The diagonal of the Green matrix gives resistances to the centroid, while expected spanning-tree degrees determine the bi-coordinates of the circumcenter. In polyform terms, both characteristics are obtained by evaluating grade-$1$ forms through the next-to-top-grade component of the Laplacian exponential. Comparison with eigenvector centrality shows which differences between vertices each approach captures.
 

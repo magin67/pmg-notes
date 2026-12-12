@@ -1,9 +1,9 @@
 ---
 title: "Resistance Radius of a Set: Gram Matrix and Volume"
 date: 2026-10-16
-updated: 2026-11-23
-revision: 8
-translated_revision: 10
+updated: 2026-12-12
+revision: 9
+translated_revision: 11
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -15,6 +15,8 @@ aliases:
 ---
 
 The resistance radius can be considered for more than the full vertex set of a graph. Any subset, with its pairwise resistances preserved, defines its own simplex and circumsphere. The Gram matrix of the local points suffices to compute the radius; its determinant relates the radius to the volume of the simplex.
+
+[[ru/Резистивная геометрия и дуальность/Метрические параметры/Резистивный радиус набора - грамиан и объём|Русский]]
 
 The normalizations $\rho=R_{\mathrm{sph}}^2$ and $D_{\mathrm{res}}=4\rho$ are introduced in [[Resistance Radius and Diameter of a Graph]]. Here we derive determinant formulas, check them on a segment, a triangle, and a tetrahedron, and prove monotonicity of the radius under passage to a subset. The geometric background is given in [[The Null Vector, Isotropic Representation, and the Boundary]] and [[Nonlocal Elements, Spheres, and Their Centers]].
 

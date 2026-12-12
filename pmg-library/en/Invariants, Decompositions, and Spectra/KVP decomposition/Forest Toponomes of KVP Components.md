@@ -1,9 +1,9 @@
 ---
 title: Forest Toponomes of KVP Components
 date: 2026-10-26
-updated: 2026-11-11
-revision: 3
-translated_revision: 4
+updated: 2026-12-12
+revision: 4
+translated_revision: 5
 status: draft
 text_prepared_by: ChatGPT
 translation_key: forest-toponomes-of-kvp-components
@@ -15,6 +15,8 @@ aliases:
 ---
 
 KVP decomposition makes it possible to trace how the overall coupling level, vertex heterogeneity, and residual pair structure contribute to forest coefficients. We consider the toponomes of individual components and a joint toponome with three parameters. At grade two, mixed coefficients cancel; at higher grades, interactions appear. Zero row sums of P generate a family of identities among forest coefficients.
+
+[[ru/Инварианты, разложения и спектры/KVP-разложение/Лесные топономы KVP-компонент|Русский]]
 
 The exponential here supplies the forest representation to which reduction to types is applied. The general theory is given in [[Laplacian Exponential]], [[From Polyforms to Partitions]], and [[Forest Coefficients and the Laplacian Polynomial]]. This note asks what additional constraints and methods of analysis arise after KVP decomposition.
 

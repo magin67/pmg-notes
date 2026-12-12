@@ -1,21 +1,23 @@
 ---
 title: Balanced Graphs and Spanning-Tree Potentials
 date: 2026-10-24
-updated: 2026-11-11
-revision: 3
+updated: 2026-12-12
+revision: 4
+translated_revision: 9
 status: draft
 text_prepared_by: ChatGPT
 translation_key: balanced-graphs-spanning-tree-potentials
 lang: en
 description: Balance, directed-cycle decompositions, equality of rooted spanning-tree potentials, and the bilinear boundary representation of the Laplacian.
 order: 1
-source_revision: 8
 aliases:
   - "en/Balanced graphs/Balanced Graphs and Spanning-Tree Potentials"
   - "en/Directed Graphs and Extensions/Balanced graphs/Balanced Graphs and Spanning-Tree Potentials"
 ---
 
 In an undirected graph, symmetric couplings make all principal Laplacian minors of order $n-1$ equal. Their common value is the spanning-tree coefficient. This property extends to directed graphs: it is enough for the total incoming weight at each vertex to equal its total outgoing weight. We call these **balanced graphs**.
+
+[[ru/Направленные графы/Балансовые графы/Балансовые графы и остовные потенциалы|Русский]]
 
 This note opens the balanced-graph series. Its main result is that, for a connected graph with nonnegative weights, balance is equivalent to all rooted spanning-tree potentials having the same positive value. The final section shows how balance expresses the Laplacian through bilinear forms on affine vectors, connecting these graphs to PMG algebra.
 

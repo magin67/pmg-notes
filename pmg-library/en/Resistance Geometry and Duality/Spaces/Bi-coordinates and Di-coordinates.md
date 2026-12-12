@@ -1,9 +1,9 @@
 ---
 title: Bi-coordinates and Di-coordinates
 date: 2026-10-13
-updated: 2026-11-10
-revision: 12
-translated_revision: 12
+updated: 2026-12-12
+revision: 13
+translated_revision: 13
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -16,6 +16,8 @@ aliases:
 ---
 
 An object can be described by its expansion coefficients in a basis or by its inner products with the basis objects. In PMG, the former are called bi-coordinates and the latter di-coordinates. With a nondegenerate metric, either set determines the other: the conversion uses the metric tensor and its inverse.
+
+[[ru/Резистивная геометрия и дуальность/Пространства/Би-координаты и ди-координаты|Русский]]
 
 This note builds on the notion of a [[Basis|basis]]. It covers the standard linear algebra of coordinates. Frames, form decompositions, and the shared material on projections are treated in [[Decomposing a Form into Atomic and Difference Parts]].
 

@@ -1,9 +1,9 @@
 ---
 title: Properties of Resistances in a Continuous Medium
 date: 2026-11-13
-updated: 2026-11-13
-revision: 2
-translated_revision: 3
+updated: 2026-12-12
+revision: 3
+translated_revision: 4
 status: draft
 text_prepared_by: ChatGPT
 translation_key: electrometry-continuous-medium-and-measurement-information
@@ -13,6 +13,8 @@ description: "Pairwise measurements on an electrode grid: a homogeneous medium, 
 ---
 
 A square survey area contains 16 electrodes, four in each row. A pairwise characteristic of the medium can be obtained for each pair, giving 120 values. Could fewer measurements suffice to recover the rest? The answer depends on what is known about the medium and on the required accuracy.
+
+[[ru/Резистивная геометрия и дуальность/Электрометрия/Свойства резистенсов в сплошной среде|Русский]]
 
 [[What Electrometry Measures]] distinguishes a graph resistance $R_{ij}$ from a pairwise potential coefficient $Z_{ij}$ of a continuous medium. This note concerns $Z_{ij}$: the potential at one surface point due to a unit current source at another, with current return and zero reference potential at infinity. A four-electrode array with two remote electrodes can approximately isolate this coefficient. The conditions and errors of that transition are described in the linked note.
 

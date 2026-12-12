@@ -2,8 +2,8 @@
 title: Density, Compactness, and Tree Invariance
 date: 2026-10-17
 updated: 2026-12-12
-revision: 9
-translated_revision: 9
+revision: 10
+translated_revision: 10
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -15,6 +15,8 @@ aliases:
 ---
 
 The number of edges, the size of the resistance simplex, and the presence of a weak connection between parts of a graph describe different properties. To compare them, we consider several dimensionless measures. The main focus is normalized radius compactness: we explain its geometric meaning, prove its independence of tree shape, and compare it with characteristics that distinguish branching patterns.
+
+[[ru/Резистивная геометрия и дуальность/Метрические параметры/Плотность, компактность и древесная инвариантность|Русский]]
 
 The resistance radius is defined in [[Resistance Radius and Diameter of a Graph]], and its relation to the Gram matrix and volume is discussed in [[Resistance Radius of a Set - Gram Matrix and Volume]]. The decomposition through the centroid and the polyform expressions build on [[Centroid, Spanning-Tree, and Eigenvector Centralities]]. This note studies parameters of the whole graph; it does not redefine individual vertex centralities.
 

@@ -1,10 +1,9 @@
 ---
 title: Varying Several Couplings Together
 date: 2026-10-05
-updated: 2026-11-18
-revision: 9
-translated_revision: 10
-source_revision: 10
+updated: 2026-12-12
+revision: 10
+translated_revision: 11
 status: draft
 text_prepared_by: ChatGPT
 translation_key: joint-edge-variation
@@ -16,6 +15,8 @@ aliases:
 ---
 
 When two couplings change, adding their separate effects computed in the original graph generally gives the wrong result: the first change alters the effect of the second. We begin with two couplings, then express the general result through their matrix of inner products.
+
+[[ru/Начало работы и основания/Введение/Совместная вариация нескольких связей|Русский]]
 
 ## Two couplings and sequential changes
 

@@ -1,9 +1,9 @@
 ---
 title: Coefficients and Kirchhoff Indices
 date: 2026-10-23
-updated: 2026-11-11
-revision: 3
-source_revision: 4
+updated: 2026-12-12
+revision: 4
+translated_revision: 5
 status: draft
 text_prepared_by: ChatGPT
 translation_key: coefficients-and-kirchhoff-indices
@@ -15,6 +15,8 @@ aliases:
 ---
 
 [[Forest Coefficients and the Laplacian Polynomial]] established that reducing the Laplacian exponential through partition types in vertex normalization gives the same polynomial as the determinant of $I+t\mathbf L$. We now use this correspondence to extract metric graph parameters from the coefficients.
+
+[[ru/Алгебра и комбинаторика полиформ/Полиномиальные топономы/Коэффициенты и индексы Кирхгофа|Русский]]
 
 **Main result: the sum of all pairwise resistances is determined by the two highest coefficients of the vertex toponome. Divide the next-to-leading coefficient by the leading coefficient and multiply by the vertex count.** The proof uses spanning 2-forests and requires no computation of Laplacian eigenvalues.
 

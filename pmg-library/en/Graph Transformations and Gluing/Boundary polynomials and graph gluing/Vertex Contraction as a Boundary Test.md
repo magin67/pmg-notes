@@ -2,7 +2,7 @@
 title: "Vertex Contraction as a Boundary Test"
 date: 2026-10-30
 updated: 2026-12-12
-revision: 4
+revision: 5
 translated_revision: 10
 status: draft
 text_prepared_by: ChatGPT
@@ -366,29 +366,30 @@ $$
 =(d_1\cdots d_r)^2=\det\mathbf G_d
 $$
 
-**Consequence of library results.** Together with (5), the PMG metric identity gives the following determinant formula. We specify its normalization and its relation to the test:
-
-$$
-\boxed{\tau(G/\sigma)=\tau(G)\det\mathbf G_d}
-\tag{6}
-$$
-
-For $r=0$, the empty determinant is $1$. If all vertices are contracted to one, the quotient has a unique empty spanning tree of weight $1$; the formulas still hold.
-
-If $\mathbf D$ is the matrix whose columns are the coordinates of $d_i$, then
-
-$$
-\mathbf G_d=\mathbf D^{\mathsf T}\mathbf{Gr}_G\mathbf D,
-\qquad \mathbf{Gr}_G=\mathbf L_G^+
-$$
-
-Here $\mathbf G_d$ is the Gram matrix of the chosen differences, whereas $\mathbf{Gr}_G$ is the Green matrix of the entire original graph. For $d_i=v-u$, $d_j=y-x$, the Gram entries are expressed through pairwise resistances:
-
-$$
-d_i\cdot d_j=\frac{R_{uy}+R_{vx}-R_{ux}-R_{vy}}2
-$$
-
-For one pair, $\mathbf G_d=(R_{ab})$, and (6) reduces to the previously published formula $\tau(G/(ab))=\tau(G)R_{ab}$.
+> [!info] Spanning-tree coefficient and resistance determinant
+> **Consequence of library results.** Together with (5), the PMG metric identity gives the following determinant formula. We specify its normalization and its relation to the test:
+>
+> $$
+> \boxed{\tau(G/\sigma)=\tau(G)\det\mathbf G_d}
+> \tag{6}
+> $$
+>
+> For $r=0$, the empty determinant is $1$. If all vertices are contracted to one, the quotient has a unique empty spanning tree of weight $1$; the formulas still hold.
+>
+> If $\mathbf D$ is the matrix whose columns are the coordinates of $d_i$, then
+>
+> $$
+> \mathbf G_d=\mathbf D^{\mathsf T}\mathbf{Gr}_G\mathbf D,
+> \qquad \mathbf{Gr}_G=\mathbf L_G^+
+> $$
+>
+> Here $\mathbf G_d$ is the Gram matrix of the chosen differences, whereas $\mathbf{Gr}_G$ is the Green matrix of the entire original graph. For $d_i=v-u$, $d_j=y-x$, the Gram entries are expressed through pairwise resistances:
+>
+> $$
+> d_i\cdot d_j=\frac{R_{uy}+R_{vx}-R_{ux}-R_{vy}}2
+> $$
+>
+> For one pair, $\mathbf G_d=(R_{ab})$, and (6) reduces to the previously published formula $\tau(G/(ab))=\tau(G)R_{ab}$.
 
 ### Basis normalization matters
 
