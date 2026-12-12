@@ -1,9 +1,9 @@
 ---
 title: Computing the Norm of a Boundary of Any Grade in a Digraph
 date: 2026-11-21
-updated: 2026-11-21
-revision: 1
-translated_revision: 2
+updated: 2026-12-12
+revision: 2
+translated_revision: 3
 status: published
 text_prepared_by: ChatGPT
 lang: en

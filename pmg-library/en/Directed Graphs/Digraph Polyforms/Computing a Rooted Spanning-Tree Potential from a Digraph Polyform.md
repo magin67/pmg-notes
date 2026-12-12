@@ -1,8 +1,8 @@
 ---
 title: Computing a Rooted Spanning-Tree Potential from a Digraph Polyform
 date: 2026-11-21
-updated: 2026-11-21
-revision: 1
+updated: 2026-12-12
+revision: 2
 translated_revision: 3
 status: published
 text_prepared_by: ChatGPT
@@ -18,11 +18,11 @@ $$
 M_2=[5\,b\wedge c+4\,c\wedge a+7\,a\wedge b,\,(abc)]
 $$
 
-Here $(abc)=a\wedge b+b\wedge c+c\wedge a$. The six arcs give $M_2$ by the forest expansion. We now extract the rooted spanning-tree potential at $b$. [[en/Directed Graphs/Digraph Polyforms/How Arcs Form the Polyform of a Digraph#The result for six arcs|The result for six arcs]]
+Here $(abc)=a\wedge b+b\wedge c+c\wedge a$. The [[en/Directed Graphs/Digraph Polyforms/How Arcs Form the Polyform of a Digraph#The result for six arcs|forest expansion for six arcs]] gives $M_2$. We now extract the rooted spanning-tree potential at $b$.
 
 ## What the vertex form selects
 
-The quadratic form of $b$ is $[b]^2=[b,b]$. Take exterior products in both arguments. On the left, terms containing $b$ vanish and only $4c\wedge a$ survives. On the right only $c\wedge a$ in $(abc)$ survives. Thus
+The quadratic form of $b$ is $[b]^2=[b,b]$. Take exterior products separately in each argument. On the left, two terms vanish because they repeat $b$, leaving $4\,c\wedge a\wedge b$. On the right, $(abc)\wedge b=c\wedge a\wedge b$ for the same reason. The cyclic permutation from $c,a,b$ to $a,b,c$ has positive sign. Thus
 
 $$
 M_2[b]^2
@@ -30,7 +30,7 @@ M_2[b]^2
 =4[a\wedge b\wedge c]^2
 $$
 
-The coefficient of the full simplex form is $4$, the potential $\tau_b$. Multiplication by $[a]^2$ or $[c]^2$ selects the other two coefficients, giving $(\tau_a,\tau_b,\tau_c)=(5,4,7)$.
+The coefficient of the full simplex form is $4$, the potential $\tau_b$. Multiplication by $[a]^2$ selects $5\,b\wedge c$ in the first argument, and multiplication by $[c]^2$ selects $7\,a\wedge b$. Hence $(\tau_a,\tau_b,\tau_c)=(5,4,7)$.
 
 The vertex's own form $[b]^2$ extracts its potential. In the product with $M=e+L+M_2$, the terms $e[b]^2$ and $L[b]^2$ have grades 1 and 2. The required number appears in grade 3 of $M[b]^2$.
 

@@ -2,7 +2,7 @@
 title: Resistance Geometry and Circulation
 date: 2026-10-24
 updated: 2026-12-12
-revision: 7
+revision: 8
 translated_revision: 10
 status: draft
 text_prepared_by: ChatGPT
@@ -162,7 +162,7 @@ At fixed outgoing weight $p+q=1$:
 | $3/4$ | $1/4$ | $16/13$ | $-8/13$ |
 | $1$ | $0$ | $1$ | $-1$ |
 
-Within this family, strengthening the preferred direction increases circulation magnitude. Its absolute value also depends on weight scale: multiplying all weights by $c>0$ divides $r$, $R$, and $\chi$ by $c$. Doubling a pure cycle's weights reduces $|\chi|$ from $1$ to $1/2$ without changing its orientation.
+With $p+q=1$ fixed, strengthening the preferred direction increases the magnitude of $\chi$. Its absolute value also depends on weight scale: multiplying all weights by $c>0$ divides $r$, $R$, and $\chi$ by $c$. Doubling a pure cycle's weights reduces $|\chi|$ from $1$ to $1/2$ without changing its orientation.
 
 The ratio $\chi_{abc}/R_{ab}=(q-p)/(p+q)$ separates directional bias from scale in this family. A general balanced graph has no such local formula in two arc weights: its circulation potential depends on the entire graph. It also differs from stationary flow, here $(p-q)/3$ along each side.
 
