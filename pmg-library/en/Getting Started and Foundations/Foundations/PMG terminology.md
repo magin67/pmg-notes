@@ -2,8 +2,8 @@
 title: Terminology
 date: 2026-10-09
 updated: 2026-12-12
-revision: 33
-translated_revision: 32
+revision: 34
+translated_revision: 33
 status: draft
 text_prepared_by: ChatGPT
 translation_key: pmg-terminology
@@ -488,7 +488,8 @@ This section concerns loopless balanced digraphs with nonnegative arc weights. C
 | Circulation potential; circulation norm | Циркуляционный потенциал; циркуляционная норма | PMG | $\chi_{ijk}=P_M(w(a_i a_j a_k))$. The difference of one-way resistance sums along the two orientations. It can have either sign; norm means the normalized form potential. |
 | One-way resistance | Односторонний резистенс | PMG | $r_{ij}=P_M([a_j-h,a_j-a_i])=\mathrm{Gr}_{jj}-\mathrm{Gr}_{ij}$. Defined for every pair, it can be asymmetric even in an undirected graph. [[One-Way Resistance and Hitting Times]]. |
 | Two-way resistance | Двусторонний резистенс | Qualified | $R_{ij}=r_{ij}+r_{ji}$. It agrees with undirected resistance in the symmetric case. |
-| One-way resistance matrix | Матрица односторонних резистенсов | PMG | $\mathbf r=(r_{ij})$. It determines $\mathbf{Gr}=-\mathbf J\mathbf r$ and the original $\mathbf L=\mathbf{Gr}^{+}$. The symmetric $\mathbf R=\mathbf r+\mathbf r^{\mathsf T}$ is generally insufficient. |
+| One-way resistance matrix | Матрица односторонних резистенсов | PMG | $\mathbf r=(r_{ij})$. For a connected balanced graph it determines $\mathbf{Gr}=-\mathbf J\mathbf r$ and the original $\mathbf L=\mathbf{Gr}^{+}$. The symmetric $\mathbf R=\mathbf r+\mathbf r^{\mathsf T}$ is generally insufficient. |
+| Resistance symmetrization of a balanced graph | Резистивная симметризация балграфа | PMG | Realizing the table $R_{ij}=r_{ij}+r_{ji}$ by an undirected network on the same vertices. Existence with nonnegative conductances requires a sign check. [[Resistance Symmetrization of a Balanced Graph]]. |
 | Mean hitting-time matrix | Матрица средних времён достижения | Standard | $\mathbf H=(H_{ij})$ in the chosen Markov model. For the continuous-time walk with generator $-\mathbf L$ on a connected balanced graph, $H_{ij}=nr_{ij}$. This interprets resistances; changing the process normalization changes the formula. |
 | Outgoing and incoming bi-coordinates | Исходящие и входящие би-координаты | PMG | Expansion coefficients of a specified representative in the $\mathrm{out}$ or $\mathrm{in}$ role basis. Each expansion is unique. Two representatives of one functional may have different coordinates. |
 | Outgoing and incoming di-coordinates | Исходящие и входящие ди-координаты | PMG | Pairings with the opposite-role basis: $\mathbf d_{\mathrm{out}}=\mathbf G^{\mathsf T}\mathbf b_{\mathrm{out}}$, $\mathbf d_{\mathrm{in}}=\mathbf G\mathbf b_{\mathrm{in}}$. [[The Gram Matrix and Directional Coordinates of a Balanced Graph]]. |
@@ -607,6 +608,8 @@ Within a derivation, distinguish the graph $G$, a Gram matrix $\mathbf G$, and t
 
 | Revision | Date | Content |
 |---|---|---|
+| 34 | 2026-12-12 | Added resistance symmetrization and specified the scope of Laplacian reconstruction from one-way resistances. |
+| 33 | 2026-12-12 | Aligned the terms for the norm of an exterior structure and the Russian spelling of spanning forests. |
 | 32 | 2026-11-21 | Added digraph measurement forms, root normalization and starting-vertex contributions. |
 | 31 | 2026-11-18 | Added degree potential, controlled shunting, and three graph-weaving terms. Aligned with Russian revision 31. |
 | 30 | 2026-11-13 | Added electrometry terms: T, R, and Z, conductivity and resistivity, the effective electrode Laplacian, sensitivity, and distinguishability. Distinguished geometric modes from sensitivity modes and clarified local notation. Aligned with Russian revision 30. |

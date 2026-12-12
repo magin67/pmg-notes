@@ -2,8 +2,8 @@
 title: Core Specification
 date: 2026-10-09
 updated: 2026-12-12
-revision: 31
-translated_revision: 31
+revision: 32
+translated_revision: 32
 status: draft
 text_prepared_by: ChatGPT
 translation_key: pmg-core-specification
@@ -926,6 +926,8 @@ $$
 
 Thus $\mathbf R$ alone generally cannot reconstruct the original balanced graph. Directional data are needed for the full pairing. Sources: [[One-Way Resistance and Hitting Times]], [[The Circulation Form]], and [[Resistance Geometry and Circulation]].
 
+Realizing $\mathbf R$ by an undirected network on the same vertices is a separate problem. A network with nonnegative conductances exists if and only if all off-diagonal entries of $(-\mathbf J\mathbf R\mathbf J/2)^+$ are nonpositive. See [[Resistance Symmetrization of a Balanced Graph]] for the proof and a smallest counterexample.
+
 ### Higher grades and geometric interpretation
 
 For decomposable exterior elements, the normalized potential is determined by the full bilinear pairing:
@@ -1554,6 +1556,8 @@ The ten notes of the [[en/Getting Started and Foundations/Introduction/PMG Intro
 
 | Revision | Date | Content |
 |---|---|---|
+| 32 | 2026-12-12 | Added the criterion for resistance symmetrization of balanced graphs. |
+| 31 | 2026-12-12 | Made unit conductances and single counting of shared edges explicit in the chain recurrence. |
 | 30 | 2026-11-21 | Added conditions for normalization, reconstruction and boundary evaluation in general digraphs. |
 | 29 | 2026-11-18 | Recorded the conditions for recovering the effective resistance of a pair by controlled shunting. Aligned with Russian revision 29. |
 | 28 | 2026-11-13 | Clarified application of graph formulas in electrometry: T, R, and Z, field variations, effective electrode response, admissible internal changes, and local distinguishability. Core formulas are unchanged; aligned with Russian revision 28. |
