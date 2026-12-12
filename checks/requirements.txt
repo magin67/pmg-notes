@@ -1,0 +1,11 @@
+# Reference environment for the Python checks (Python 3.12).
+PyYAML==6.0.1
+lxml==5.1.0
+sympy==1.14.0
+networkx==3.6.1
+numpy==1.26.3
+scipy==1.14.1
+matplotlib==3.8.2
+pillow==10.2.0
+ipython==8.22.2
+polyform_algebra @ https://codeload.github.com/magin67/polyform_algebra/zip/f84dc6abefcc6adaea313f97395eeb0587b337ea
