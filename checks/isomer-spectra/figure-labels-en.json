@@ -574,5 +574,16 @@
       "порядок активных контактов": "the active contact order",
       "Три соседних ядра и два непересекающихся шва среднего ядра. Вход v₀v₁ выделен красным, выход v₂v₃ синим.": "Three adjacent cores and the two disjoint seams of the middle core. Input v₀v₁ is red; output v₂v₃ is blue."
     }
+  },
+  {
+    "source": "Один изгиб в цепочке из пяти ядер.svg",
+    "target": "One Bend in a Chain of Five Cores.svg",
+    "labels": {
+      "Один изгиб в цепочке из пяти ядер": "One bend in a chain of five cores",
+      "Прямая цепочка и две позиции изгиба. Два красных шва выделяют поворотное ядро, остальные швы синие.": "Straight chain and two bend positions. Two red seams mark the turning core. Other seams are blue.",
+      "Без изгиба": "Straight",
+      "Плечи 1 и 3": "Arms 1 and 3",
+      "Плечи 2 и 2": "Arms 2 and 2"
+    }
   }
 ]

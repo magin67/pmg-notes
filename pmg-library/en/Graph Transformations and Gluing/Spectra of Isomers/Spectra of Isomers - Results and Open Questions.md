@@ -1,9 +1,9 @@
 ---
 title: 'Spectra of Isomers: Results and Open Questions'
 date: '2026-11-02'
-updated: 2026-11-11
-revision: 6
-translated_revision: 6
+updated: 2026-12-18
+revision: 7
+translated_revision: 7
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -21,12 +21,12 @@ Russian version: [[ru/Преобразования и сочленения гр�
 
 Seam positions between identical cores can change a graph's spectrum while preserving its cycle matroid, ordinary forest coefficients, spanning-tree count, and resistance radius. The series “Spectra of Isomers” follows this distinction from two chains of three hexagons to general spectral transfer, exact reconstruction from boundary data, and recurrences for periodic chains.
 
-Nine substantive notes and this concluding navigator form the current bilingual series. A [series-wide review (in Russian)](https://github.com/magin67/pmg-notes/blob/v5/checks/isomer-spectra/REVIEW_RU.md) repeated the exact checks and corrected discrepancies. Open questions are listed separately. The English edition preserves the formulas, numerical data, and stated status of each result; its checks are documented in the [English translation review](https://github.com/magin67/pmg-notes/blob/v5/checks/isomer-spectra/REVIEW_EN.md).
+The bilingual series includes ten substantive notes and this guide. The [series review in Russian](https://github.com/magin67/pmg-notes/blob/v5/checks/isomer-spectra/REVIEW_RU.md) and [translation review](https://github.com/magin67/pmg-notes/blob/v5/checks/isomer-spectra/REVIEW_EN.md) cover the first nine notes. The tenth has a separate [check of formulas and examples](https://github.com/magin67/pmg-notes/blob/v5/checks/isomer-spectra/verify_slr_bends.py).
 
 > [!note] The main result in plain language
 > Identical hexagonal cores can be joined in different sequences of straight continuations and turns. Their spanning-tree count remains unchanged, while their spectrum may change. The spectrum already determines the number of turns and the number of adjacent turns in the same direction.
 >
-> Retaining data at two ordered contacts at the end of the chain allows recovery of the entire turn sequence and length. Five exact integers suffice, as do three exactly specified rational numbers of a particular boundary response. Recovery from a single characteristic polynomial or a single number remains conjectural for arbitrary length. With measurement errors, distant differences may become very hard to detect.
+> Retaining data at two ordered contacts at the end of the chain allows recovery of the entire turn sequence and length. Five exact integers suffice, as do three exactly specified rational numbers of a particular boundary response. At a known length the rooted forest count alone identifies a straight chain or locates a single bend. For general chains full recovery from the spectrum or from this count remains conjectural. With measurement errors, distant differences may become very hard to detect.
 
 ## Contents and reading routes
 
@@ -41,12 +41,13 @@ Nine substantive notes and this concluding navigator form the current bilingual 
 | [[en/Graph Transformations and Gluing/Spectra of Isomers/Weaving SLR Chains and Constant Turns\|Weaving SLR Chains and Constant Turns]] | A fixed runner and recurrences for constant families |
 | [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Distinguishability of SLR Chains\|Spectral Distinguishability of SLR Chains]] | Partial recovery, a finite catalog, and scalar conjectures |
 | [[en/Graph Transformations and Gluing/Spectra of Isomers/Periodic SLR Chains - Recurrences and Spectra\|Periodic SLR Chains: Recurrences and Spectra]] | The period matrix, phase, ends, and rooted-forest asymptotics |
+| [[en/Graph Transformations and Gluing/Spectra of Isomers/Locating a Bend in an SLR Chain by Counting Rooted Forests\|Locating a Bend in an SLR Chain by Counting Rooted Forests]] | The position of a single bend and the limits of ordering by the rooted forest count |
 
 For a first introduction, read [[en/Graph Transformations and Gluing/Spectra of Isomers/Two Isomers of Three Hexagons|Two Isomers of Three Hexagons]] and the plain-language result section in [[en/Graph Transformations and Gluing/Spectra of Isomers/Reconstructing a Chain from Its Boundary Response|Reconstructing a Chain from Its Boundary Response]]. They show which differences arise and which data recover them.
 
 For spectral calculation, follow [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Transfer to a New Boundary|Spectral Transfer to a New Boundary]] → [[en/Graph Transformations and Gluing/Spectra of Isomers/SLR Codes of Hexagonal Chains|SLR Codes of Hexagonal Chains]] → [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Differences of SLR Chains|Spectral Differences of SLR Chains]]. For repeated constructions, continue through [[en/Graph Transformations and Gluing/Spectra of Isomers/Weaving SLR Chains and Constant Turns|Weaving SLR Chains and Constant Turns]] to [[en/Graph Transformations and Gluing/Spectra of Isomers/Periodic SLR Chains - Recurrences and Spectra|Periodic SLR Chains: Recurrences and Spectra]].
 
-For the inverse problem, follow [[en/Graph Transformations and Gluing/Spectra of Isomers/SLR Codes of Hexagonal Chains|SLR Codes of Hexagonal Chains]] → [[en/Graph Transformations and Gluing/Spectra of Isomers/Rooted Forests and Decoding the Boundary State|Rooted Forests and Decoding the Boundary State]] → [[en/Graph Transformations and Gluing/Spectra of Isomers/Reconstructing a Chain from Its Boundary Response|Reconstructing a Chain from Its Boundary Response]]. The passage to unmarked scalar data is studied in [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Distinguishability of SLR Chains|Spectral Distinguishability of SLR Chains]].
+For the inverse problem, follow [[en/Graph Transformations and Gluing/Spectra of Isomers/SLR Codes of Hexagonal Chains|SLR Codes of Hexagonal Chains]] → [[en/Graph Transformations and Gluing/Spectra of Isomers/Rooted Forests and Decoding the Boundary State|Rooted Forests and Decoding the Boundary State]] → [[en/Graph Transformations and Gluing/Spectra of Isomers/Reconstructing a Chain from Its Boundary Response|Reconstructing a Chain from Its Boundary Response]]. The passage to unmarked scalar data is studied in [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Distinguishability of SLR Chains|Spectral Distinguishability of SLR Chains]]. For the one-bend case, continue to [[en/Graph Transformations and Gluing/Spectra of Isomers/Locating a Bend in an SLR Chain by Counting Rooted Forests|Locating a Bend in an SLR Chain by Counting Rooted Forests]].
 
 ## Objects and scope of the statements
 
@@ -128,6 +129,8 @@ The response can be obtained by processing dynamics on the original graph: two i
 | Every SLR word defines an admissible chain; isomorphism is equivalent to membership in one orbit of four symmetries | Proved for all lengths in the main class | [[en/Graph Transformations and Gluing/Spectra of Isomers/SLR Codes of Hexagonal Chains\|SLR Codes of Hexagonal Chains]] |
 | The local S/L difference has rank 2; mixed differences obey recurrences depending on the orientation convention | Proved matrix identities | [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Differences of SLR Chains\|Spectral Differences of SLR Chains]] |
 | The spectrum recovers the number of bends and the number of adjacent LL or RR pairs | Proved through the fourth and sixth moments | [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Distinguishability of SLR Chains\|Spectral Distinguishability of SLR Chains]] |
+| Given $N$, $P_G(1)$ identifies straight and one-bend chains among all chains of that length | Proved for arbitrary length | [[en/Graph Transformations and Gluing/Spectra of Isomers/Locating a Bend in an SLR Chain by Counting Rooted Forests\|One bend]] |
+| $N$ and $P_G(1)$ determine $\min\{b,10\}$, where $b$ counts bends | Proved. Strict ordering of values can fail at 10 and 11 bends | [[en/Graph Transformations and Gluing/Spectra of Isomers/Locating a Bend in an SLR Chain by Counting Rooted Forests\|Bounding the bend count]] |
 | Any fixed number of leading rooted coefficients is insufficient for all sufficiently long chains | Proved for each fixed number of coefficients | [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Distinguishability of SLR Chains\|Spectral Distinguishability of SLR Chains]] |
 | The full marked vector of five integers determines the oriented code and length; a terminating reachability criterion exists | Proved for every finite length | [[en/Graph Transformations and Gluing/Spectra of Isomers/Rooted Forests and Decoding the Boundary State\|Rooted Forests and Decoding the Boundary State]] |
 | Three exact rational entries of $\mathbf K_{\mathcal B}$ determine the same code and length | Sufficiency proved; minimality of three data values not established | [[en/Graph Transformations and Gluing/Spectra of Isomers/Reconstructing a Chain from Its Boundary Response\|Reconstructing a Chain from Its Boundary Response]] |
@@ -173,12 +176,13 @@ The mathematical foundations are determinants and minors, the Schur complement, 
 | Probabilistic interpretation of the response | Avena–Gaudillière stopped walks and root law, Lemma 3.3 and Theorem 3.4; comparison in [[en/Graph Transformations and Gluing/Spectra of Isomers/Reconstructing a Chain from Its Boundary Response\|Reconstructing a Chain from Its Boundary Response]] | Equivalent specifications of the three data values | Adaptation of classical results |
 | Scalar recurrences, generating functions, and growth | Cayley–Hamilton and the transfer method; specific coefficients and certificates in [[en/Graph Transformations and Gluing/Spectra of Isomers/Periodic SLR Chains - Recurrences and Spectra\|Periodic SLR Chains: Recurrences and Spectra]] | Fast computation for repeated constructions | Classical method; priority of the particular formulas not established |
 | Moment formulas and the distinguishability catalog | Moment method, Newton's identities, and exact enumeration in [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Distinguishability of SLR Chains\|Spectral Distinguishability of SLR Chains]] | Partial recovery and finite-range tests of conjectures | Specific derivations and calculations; priority not established |
+| A single bend and separation by bend count | Arm factorization, Schur complements and five-coordinate transfer in [[en/Graph Transformations and Gluing/Spectra of Isomers/Locating a Bend in an SLR Chain by Counting Rooted Forests\|One bend]] | A proved case of both conjectures and the limit of strict ordering | Derivations within PMG, priority not established |
 
 Precise references and comparisons of assumptions appear alongside the results in the linked notes. General transfer theory, such as Molinari's work on determinants of block tridiagonal matrices, is not claimed as a source of specific SLR coefficients or a proof of their injectivity.
 
 ## Open questions
 
-**Full scalar distinguishability.** Prove or refute the two conjectures in [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Distinguishability of SLR Chains|Spectral Distinguishability of SLR Chains]]. Word comparisons must account for reflection and reversal. Recovery of an unknown length from $P_G(1)$ should be posed separately from the conjecture for fixed $N$.
+**Full scalar distinguishability.** Prove or refute the two conjectures in [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Distinguishability of SLR Chains|Spectral Distinguishability of SLR Chains]]. In any counterexample both chains must have at least two bends. If either has at most nine, their bend counts must agree. Word comparisons must account for reflection and reversal. Recovery of an unknown length from $P_G(1)$ should be posed separately from the conjecture for fixed $N$.
 
 **Stability and practical reconstruction.** Find sharper bounds on response separation for bounded core counts, study error accumulation in the inverse algorithm, and investigate measurement choices. The theorem on exact rational data does not provide stable recovery from measurements of fixed precision. Applying a dynamic or electrical scheme in an experiment requires its own error model.
 

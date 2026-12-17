@@ -1,9 +1,9 @@
 ---
 title: "Chains of Cores"
 date: 2026-10-31
-updated: 2026-11-11
-revision: 7
-translated_revision: 12
+updated: 2026-12-18
+revision: 8
+translated_revision: 13
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -23,7 +23,7 @@ Russian version: [[ru/Преобразования и сочленения гр�
 
 This series explains how cores, seams, and the gluing scheme determine the characteristics of an assembled graph. Its main positive result concerns admissible open chains of cycles: with fixed ordered core and seam sizes, changing the configuration preserves the cycle matroid, ordinary forest coefficients, spanning-tree count, and resistance radius. Reordering seams, changing the scheme, or changing the last correspondence at closure requires separate analysis.
 
-The series contains seven bilingual notes. The two routes below separate the geometry of assembly from computation by repeating one runner. The spectral continuation is published in [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers]]: nine notes on transfer, distinguishability, reconstruction, and periodic chains.
+The series contains seven bilingual notes. The two routes below separate the geometry of assembly from computation by repeating one runner. The spectral continuation is published in [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers]]. Its ten notes cover transfer, distinguishability, reconstruction, and periodic chains.
 
 ## Place in the library
 
@@ -142,5 +142,7 @@ External foundations:
 Spanning-tree counts are compared with direct determinants of the assembled graph Laplacians. Radii are checked by independent formulas in rational arithmetic. Forest states and matroid correspondences use exhaustive enumeration of small graphs; the computational scope for larger constructions is specified separately. These calculations supplement proofs rather than replace them.
 
 In particular, the two nonisomorphic chains of three hexagons have $\tau=204$ and $\rho=43595/41616$, equal ordinary forest coefficients, and different rooted coefficients. This example connects the matroid part with [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers: Results and Open Questions]].
+
+The same pair leads to a result at every length. Given the number of cores $N$, the rooted forest count $P_G(1)$ identifies a straight SLR chain or locates a single bend up to reversal and reflection. A chain with two or more bends cannot give the same value. See [[en/Graph Transformations and Gluing/Spectra of Isomers/Locating a Bend in an SLR Chain by Counting Rooted Forests|Locating a Bend in an SLR Chain by Counting Rooted Forests]].
 
 The companion series proves transfer to a new two-vertex boundary, classification of the specified open SLR chains, and decoding of their full marked boundary state. Boundary-edge orientations and the spectral variable $\xi$ are fixed explicitly there. Injectivity of a full state does not imply injectivity of one coordinate, and finite code enumeration does not prove a general conjecture. Composite cores made from rings of hexagons also remain a research problem; the results of this series do not provide their general classification.

@@ -1,9 +1,9 @@
 ---
 title: Invariants, Decompositions, and Spectra
 date: 2026-11-01
-updated: 2026-12-12
-revision: 11
-translated_revision: 16
+updated: 2026-12-18
+revision: 12
+translated_revision: 17
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -46,7 +46,7 @@ These are secondary thematic entry points; each series navigator identifies its 
 - [[en/Graph Transformations and Gluing/Boundary polynomials and graph gluing/Boundary Polynomials and Graph Gluing|Boundary Polynomials and Graph Gluing]]: spectral boundary data.
 - [[en/Graph Transformations and Gluing/Chains of cores/Chains of Cores|Chains of Cores]]: matroid invariance and spectral distinguishability of chains.
 
-- **[[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers: Results and Open Questions]]**: spectral invariants and reconstruction of chains. Its primary home is [[en/Graph Transformations and Gluing/Graph Transformations and Gluing|Graph Transformations and Gluing]], alongside Chains of Cores. The nine notes, navigator, and 35 figures are available in both languages after the series-wide review.
+- **[[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers: Results and Open Questions]]**: spectral invariants and reconstruction of chains. Its primary home is [[en/Graph Transformations and Gluing/Graph Transformations and Gluing|Graph Transformations and Gluing]], alongside Chains of Cores. Ten notes, the guide and 39 figures are available in each language.
 
 ## Future directions
 

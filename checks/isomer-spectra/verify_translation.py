@@ -39,7 +39,7 @@ def formulas(raw):
 
 def table_numbers(raw):
     return [re.findall(r'\d+',re.sub(r'\[\[[^\]]+\]\]','',line))
-            for line in raw.splitlines() if re.match(r'^(?:> )?\|',line)]
+            for line in raw.splitlines() if re.match(r'^(?:> *)?\|',line)]
 
 
 def check_tables(raw, filename):
@@ -96,7 +96,7 @@ def main():
         count['display_formulas'] += sum(x.startswith('$$') for x in b)
         count['inline_formulas'] += sum(not x.startswith('$$') for x in b)
         count['callouts'] += len(calls(en))
-    assert not pairs and count['pages'] == 10
+    assert not pairs and count['pages'] == 11
     entries = json.loads((HERE/'figure-labels-en.json').read_text(encoding='utf-8'))
     for entry in entries:
         raw = (EN/'images'/entry['target']).read_text(encoding='utf-8')
@@ -110,7 +110,7 @@ def main():
                 attrs = lambda e: {k:v for k,v in e.attrib.items() if k!='font-size'}
                 assert attrs(x) == attrs(y), (entry['target'],'geometry')
         count['figures'] += 1
-    assert count['figures'] == 38 == len(list((EN/'images').glob('*.svg')))
+    assert count['figures'] == 39 == len(list((EN/'images').glob('*.svg')))
     print('PASS: '+json.dumps(count,sort_keys=True))
 
 

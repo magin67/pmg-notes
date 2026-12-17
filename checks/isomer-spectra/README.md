@@ -374,7 +374,7 @@ python -B checks/isomer-spectra/draw_periodic_slr.py
 
 ## Итоговый навигатор
 
-`Спектры изомеров - результаты и открытые вопросы.md` сводит девять
+`Спектры изомеров - результаты и открытые вопросы.md` сводит десять
 содержательных заметок, статусы результатов, атрибуцию и маршруты чтения.
 Новых математических вычислений навигатор не добавляет. Схема связей
 воспроизводится средствами стандартной библиотеки Python:
@@ -385,7 +385,7 @@ python -B checks/isomer-spectra/draw_series_overview.py
 
 Стрелки показывают связи задач и данных. Эквивалентность полного целого
 вектора и трёх точных рациональных данных относится к достижимым состояниям
-принятого класса SLR-цепочек. Скалярные обратные задачи помечены гипотезами.
+принятого класса SLR-цепочек. Общие скалярные обратные задачи помечены гипотезами.
 
 ## Editorial pass, 2026-11-08
 
@@ -413,3 +413,34 @@ It also checks the incidence data of every graph in the new diagrams.
 Results are saved in `editorial-examples-results.json`; approximate eigenvalues
 are used only for illustration. The full isomer catalogue is unchanged and is
 not rerun by this editorial check.
+
+## SLR bend positions and counts
+
+The tenth note uses an arm factorization for the two-component coefficient,
+a two-sided root-count formula at a single changed letter, and a finite
+bilinear inequality check valid for every length. The one-bend coefficient
+factorization and the suggestion to compare straight arms at unit weight
+came from PMG work with Dot. The note gives the derivations and the
+argument that excludes chains with additional bends. Priority is unassessed.
+
+```text
+python -B checks/isomer-spectra/verify_slr_bends.py
+python -B checks/isomer-spectra/draw_slr_bends.py
+python -B checks/isomer-spectra/draw_english.py
+python -B checks/isomer-spectra/verify_translation.py
+```
+
+The verification requires SymPy. It checks both central determinants,
+the three Schur transfers, the invariant box, the second-minor identity,
+and the exact inequalities on 148 prefix and 18 straight-suffix candidates.
+Clearing positive denominators makes the inequalities bilinear, so the
+vertex checks apply to positive multiples of convex combinations.
+
+Independently, the program constructs 500 labeled words as graphs and
+checks the characteristic coefficients, the fourth moment, and the rooted
+forest count against Laplacians. It covers all words for 2–7 cores,
+straight and single-bend words for 8–14 cores, and the three examples
+with 13 cores that disprove strict ordering beyond nine bends.
+The verification writes no output files. The two drawing commands regenerate
+the five-core diagram and the English figures respectively. The current
+series contains ten notes, a guide and 39 figures per language.

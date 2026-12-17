@@ -1,9 +1,9 @@
 ---
 title: Library Map
 date: 2026-11-11
-updated: 2026-12-12
-revision: 19
-translated_revision: 105
+updated: 2026-12-18
+revision: 20
+translated_revision: 106
 status: published
 text_prepared_by: ChatGPT
 lang: en
@@ -20,7 +20,7 @@ The map shows which PMG directions are developed in the library, how they connec
 
 ## Library contents
 
-The library has 20 bilingual series, with 145 substantive notes in each language. Navigators, references, bibliographies, and programming examples are counted separately. The [[en/Getting Started and Foundations/Navigation/Thematic Index|Thematic Index]] provides the complete series list and search by tags.
+The library has 20 bilingual series, with 146 substantive notes in each language. Navigators, references, bibliographies, and programming examples are counted separately. The [[en/Getting Started and Foundations/Navigation/Thematic Index|Thematic Index]] provides the complete series list and search by tags.
 
 Definitions and conventions are recorded in [[en/Getting Started and Foundations/Foundations/Core specification|Core Specification]] and [[en/Getting Started and Foundations/Foundations/PMG terminology|Terminology]]. Series navigators give reading order and prerequisites.
 
@@ -77,7 +77,7 @@ One direction can span several series, and a series can cover several directions
 | С01 | **Chains of cores.** Admissible seams, boundary transfer, matroid invariance, spanning-tree recurrences, closures, and weaving. | [[en/Graph Transformations and Gluing/Chains of cores/Chains of Cores\|Chains of Cores]] |
 | С02 | **Matroid parameters and forest characteristics.** Cycle matroid, forest coefficients, power-sum parameters, edge characteristics, radius, and gluing laws. | [[en/Invariants, Decompositions, and Spectra/Matroid parameters and forest characteristics of graphs/Matroid Parameters and Forest Characteristics of Graphs\|Matroid Parameters and Forest Characteristics of Graphs]] |
 | С03 | **Spectra of paths and cycles.** Eigenmodes, projectors, and the Chebyshev relation between paths and cycles are developed in С07. | [[en/Invariants, Decompositions, and Spectra/Spectra and diagonalization in polyform algebra/Eigenmodes of Paths and Cycles\|Eigenmodes of Paths and Cycles]]<br>[[en/Invariants, Decompositions, and Spectra/Spectra and diagonalization in polyform algebra/Chebyshev Transformations of the Laplacian - From Path to Cycle\|Chebyshev Transformations of the Laplacian: From Path to Cycle]] |
-| С04 | **Spectra of isomers.** SLR classification, spectral transfer, decoding, boundary response, and periodic chains. General scalar distinguishability is open. | [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions\|Spectra of Isomers: Results and Open Questions]] |
+| С04 | **Spectra of isomers.** SLR classification, spectral transfer, decoding, boundary response, and periodic chains. At a known length the rooted forest count locates a single bend. General scalar distinguishability is open. | [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions\|Spectra of Isomers: Results and Open Questions]] |
 | С05 | **Bipartite spectra and mutual projections.** A spectral continuation of Г01. The underlying projections, induced couplings, and shared spanning-tree parameter are developed. | [[en/Resistance Geometry and Duality/Spaces/Couplings Within One Part of a Bipartite Graph\|Couplings Within One Part of a Bipartite Graph]] |
 | С06 | **Metric characteristics and centralities.** Graph and vertex parameters, degree potential, density, compactness, and two forms of vertex removal. A joint series with Г03-Г04. | [[en/Resistance Geometry and Duality/Metric parameters/Metric Parameters of Graphs\|Metric Parameters of Graphs]] |
 | С07 | **Spectra and diagonalization.** Operators, eigenspaces, diagonal grades, duality, reconstruction, cones, and projections. | [[en/Invariants, Decompositions, and Spectra/Spectra and diagonalization in polyform algebra/Spectra and Diagonalization in Polyform Algebra\|Spectra and Diagonalization in Polyform Algebra]] |
@@ -165,7 +165,7 @@ These questions extend beyond the agreed scope of the published series. “Plann
 
 ### Gluing, chains, and limits
 
-**Spectral distinguishability and new cores (С01, С04, С08).** For open SLR chains, reconstruction from the full marked boundary state is proved. At each fixed size up to and including 18 cores, exhaustive enumeration found that $P_G(1)$ distinguishes the chains. Does the characteristic polynomial suffice for chains of any length? Does the single value $P_G(1)$ suffice when the number of cores is known? [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Distinguishability of SLR Chains|Spectral Distinguishability of SLR Chains]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Reconstructing a Chain from Its Boundary Response|Reconstructing a Chain from Its Boundary Response]]
+**Spectral distinguishability and new cores (С01, С04, С08).** For open SLR chains, reconstruction from the full marked boundary state is proved. At each fixed size up to and including 18 cores, exhaustive enumeration found that $P_G(1)$ distinguishes the chains. For any given $N$ one value determines $\min\{b,10\}$, where $b$ counts bends, and identifies [[en/Graph Transformations and Gluing/Spectra of Isomers/Locating a Bend in an SLR Chain by Counting Rooted Forests|straight and one-bend chains]] among all chains of that length. Does the characteristic polynomial suffice when both chains have at least two bends? Does the single value $P_G(1)$ suffice when the number of cores is known? [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Distinguishability of SLR Chains|Spectral Distinguishability of SLR Chains]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Reconstructing a Chain from Its Boundary Response|Reconstructing a Chain from Its Boundary Response]]
 
 For other cores, including cores made from rings of hexagons, the minimal boundary data for transfer remain to be determined. Spectral classification of closed chains is a separate problem. [[en/Graph Transformations and Gluing/Chains of cores/Chains of Cores|Chains of Cores]]
 

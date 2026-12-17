@@ -1,9 +1,9 @@
 ---
 title: Spectral Distinguishability of SLR Chains
 date: '2026-11-02'
-updated: 2026-12-17
-revision: 5
-translated_revision: 9
+updated: 2026-12-18
+revision: 6
+translated_revision: 10
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -22,7 +22,7 @@ The Laplacian spectrum determines the number of bends in a hexagonal chain and t
 > [!note] The result in plain language
 > The spectrum lets us count the turns in a chain and then determine how often a left turn is immediately followed by a left turn, or a right turn by a right turn. A fixed number of leading coefficients is provably insufficient to recover chains of all lengths.
 >
-> The situation is different if all coefficients are used, or one exact integer obtained by summing them. Among all 16,150,725 chain classes with 2–18 cores, this integer never repeated. This is an exhaustive check of the stated range. The claim for arbitrary length is formulated below as a conjecture.
+> The situation is different if all coefficients are used, or one exact integer obtained by summing them. Among all 16,150,725 chain classes with 2–18 cores, this integer never repeated. This is an exhaustive check of the stated range. A special case holds at every length. If the chain has at most one bend and the length is known, this number determines the entire chain up to reversal and reflection. The general conjecture remains open.
 
 The problem continues [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Differences of SLR Chains|Spectral Differences of SLR Chains]] and [[en/Graph Transformations and Gluing/Spectra of Isomers/Weaving SLR Chains and Constant Turns|Weaving SLR Chains and Constant Turns]]. Recovery of an oriented word from five boundary numbers was already proved in [[en/Graph Transformations and Gluing/Spectra of Isomers/Rooted Forests and Decoding the Boundary State|Rooted Forests and Decoding the Boundary State]]. Here we study data without a marked boundary: the characteristic polynomial, its leading coefficients, and a single value.
 
@@ -413,6 +413,9 @@ It follows that neither the straight chain nor the helicene can share its spectr
 
 Conjecture 2 is stronger than Conjecture 1: equal polynomials have equal values at $\xi=-1$. The converse does not follow. Equality of a single value for different, previously unknown $N$ is an even stronger question and is not included in (18).
 
+> [!info] A proved case of both conjectures
+> **Corollary.** If at least one of the two chains has at most one bend, both conclusions hold at every length. Given $N$, the single value $P_G(1)$ determines the position of a single bend and rules out any additional bends. In general it determines $\min\{b,10\}$. See [[en/Graph Transformations and Gluing/Spectra of Isomers/Locating a Bend in an SLR Chain by Counting Rooted Forests|Locating a Bend in an SLR Chain by Counting Rooted Forests]] for the proofs.
+
 The proved recovery of an oriented word from the full vector $\mathbf z$ proves neither (17) nor (18). Only one linear combination of the five coordinates is retained in (16). Distinct full states can have the same such combination; this must be excluded specifically on the set of admissible words, taking their orbits into account.
 
 The connection with [[en/Graph Transformations and Gluing/Spectra of Isomers/Weaving SLR Chains and Constant Turns|Weaving SLR Chains and Constant Turns]] suggests a concrete continuation: study scalar equalities between products of transfer matrices, beginning with constant and periodic words. Agreement of several initial terms or a common recurrence form alone does not establish equality of spectral families.
@@ -437,6 +440,8 @@ Independent construction of the Laplacian and computation of its determinant do 
 | Differences of explicit pairs | Computed directly from Laplacians |
 | Distinguishability by $P_G(1)$, hence by $\chi_G$, up to 18 cores | Exhaustive finite computational verification |
 | Recovery of an oriented word from the full boundary state | Proved in a separate note for arbitrary length |
+| Given $N$, $P_G(1)$ identifies every straight or one-bend chain among all SLR chains of that length | Proved for arbitrary length |
+| $P_G(1)$ and $N$ determine $\min\{b,10\}$ | Proved. Strict ordering can fail at 10 and 11 bends |
 | Full spectral distinguishability for arbitrary length | Working Conjecture 1 |
 | Distinguishability by a single value for every fixed $N$ | Working Conjecture 2 |
 
