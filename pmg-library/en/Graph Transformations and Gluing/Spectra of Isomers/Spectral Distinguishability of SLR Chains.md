@@ -1,9 +1,9 @@
 ---
 title: Spectral Distinguishability of SLR Chains
 date: '2026-11-02'
-updated: 2026-11-18
-revision: 4
-translated_revision: 8
+updated: 2026-12-17
+revision: 5
+translated_revision: 9
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -379,6 +379,18 @@ Integer values are compared in full, without rounding or replacing them by modul
 
 The finite catalog permits recovery of a class by lookup of an exact value. It provides neither a decoder for arbitrary length nor a proof of stability under approximate measurements. The latter problem is studied separately for the boundary response in [[en/Graph Transformations and Gluing/Spectra of Isomers/Reconstructing a Chain from Its Boundary Response|Reconstructing a Chain from Its Boundary Response]].
 
+## Related results in the literature
+
+Liang and Meng [4, §3] found no distinct benzenoid graphs with the same Laplacian spectrum among graphs with fewer than 14 hexagons. Their enumeration concerns graphs on the hexagonal lattice. It includes branched benzenoids but does not cover every abstract SLR chain: for example, under the convention of this note, overlapping turns in a drawing do not create new contacts. Thus [4] neither checks the entire family considered here nor proves distinguishability for an arbitrary number of cores.
+
+For two chains, known results already give a special case for every length. At fixed $N$, the straight chain uniquely maximizes the Kirchhoff index [5, Theorem 3.2], and the helicene, whose turns all go in the same direction, uniquely minimizes it [6, Theorem 4.2 and Corollary 4.4]. The Kirchhoff index is determined by the Laplacian spectrum:
+
+$$
+Kf(G)=n\sum_{i=2}^{n}\lambda_i^{-1}
+$$
+
+It follows that neither the straight chain nor the helicene can share its spectrum with another chain of the same size. This is a consequence of strict extremal bounds; it does not settle the question for an arbitrary pair of chains or for the single value $P_G(1)$.
+
 ## Two conjectures on full distinguishability
 
 > [!note] A working conjecture about the characteristic polynomial
@@ -441,3 +453,7 @@ Continuation: [[en/Graph Transformations and Gluing/Spectra of Isomers/Periodic 
 3. A. E. Brouwer, W. H. Haemers. *Spectra of Graphs*. Springer, 2012. [Author's page and available text](https://homepages.cwi.nl/~aeb/math/ipm/), §1.3.3, “Walks”: powers of the adjacency matrix and closed walks. Formula (7) is derived here by specializing the count to the degrees and seams of an SLR chain.
 
 Foundational notes: [[en/Graph Transformations and Gluing/Spectra of Isomers/SLR Codes of Hexagonal Chains|SLR Codes of Hexagonal Chains]], [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Differences of SLR Chains|Spectral Differences of SLR Chains]], [[en/Graph Transformations and Gluing/Spectra of Isomers/Rooted Forests and Decoding the Boundary State|Rooted Forests and Decoding the Boundary State]], [[en/Graph Transformations and Gluing/Spectra of Isomers/Reconstructing a Chain from Its Boundary Response|Reconstructing a Chain from Its Boundary Response]], [[en/Graph Transformations and Gluing/Spectra of Isomers/Weaving SLR Chains and Constant Turns|Weaving SLR Chains and Constant Turns]], [[en/Polyform Algebra and Combinatorics/Polynomial toponomes/Forest Coefficients and the Laplacian Polynomial|Forest Coefficients and the Laplacian Polynomial]].
+
+4. X. Liang, J. Meng. *Computer Search for Isospectral Benzenoid Graphs*. MATCH Communications in Mathematical and in Computer Chemistry **65** (2011), 427–430. [PDF](https://match.pmf.kg.ac.rs/electronic_versions/Match65/n2/match65n2_427-430.pdf).
+5. Y. Yang, D. J. Klein. *Comparison theorems on resistance distances and Kirchhoff indices of S, T-isomers*. Discrete Applied Mathematics **175** (2014), 87–93. [Article](https://www.sciencedirect.com/science/article/pii/S0166218X14002169).
+6. Y. Yang, W. Sun. *Minimal hexagonal chains with respect to the Kirchhoff index*. Discrete Mathematics **345** (2022), 113099. [DOI: 10.1016/j.disc.2022.113099](https://doi.org/10.1016/j.disc.2022.113099).
