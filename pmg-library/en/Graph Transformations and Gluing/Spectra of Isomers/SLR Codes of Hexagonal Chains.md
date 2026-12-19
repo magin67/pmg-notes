@@ -1,9 +1,9 @@
 ---
 title: SLR Codes of Hexagonal Chains
 date: '2026-11-02'
-updated: 2026-12-19
-revision: 5
-translated_revision: 10
+updated: 2026-12-20
+revision: 6
+translated_revision: 11
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -12,11 +12,9 @@ order: 3
 description: "Seam positions, orientations and symmetries of SLR codes. Which words give the same graph and how the vertex toponome reveals a matching error."
 ---
 
-Russian version: [[ru/Преобразования и сочленения графов/Спектры изомеров/SLR-код гексагональных цепочек|SLR-код гексагональных цепочек]].
-
-Results, their status, and reading routes: [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers: Results and Open Questions]].
-
 Closure of five spectral coordinates and transitions for the three output edges of a hexagon were proved in [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Transfer to a New Boundary|Spectral Transfer to a New Boundary]]. We now describe an entire chain configuration and distinguish a change of graph from a change in how it is read.
+
+[[ru/Преобразования и сочленения графов/Спектры изомеров/SLR-код гексагональных цепочек|Русская версия]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions#Part I. Toponomes and spectra of chains|Part I. Toponomes and spectra of chains]]
 
 An SLR code records straight steps and turns. Reflection exchanges left and right turns. Reversal changes both their order and their signs. Both operations preserve the vector and vertex toponomes of the graph. The passport at a chosen end of the chain can change.
 

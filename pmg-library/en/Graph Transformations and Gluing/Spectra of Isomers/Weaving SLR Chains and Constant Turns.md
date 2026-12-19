@@ -1,22 +1,20 @@
 ---
 title: Weaving SLR Chains and Constant Turns
 date: '2026-11-02'
-updated: 2026-12-19
-revision: 6
-translated_revision: 10
+updated: 2026-12-20
+revision: 7
+translated_revision: 11
 status: draft
 text_prepared_by: ChatGPT
 lang: en
 translation_key: weaving-slr-chains-and-constant-turn
-order: 7
+order: 5
 description: "How weaving produces a straight step or a constant turn. A common vector toponome and different recurrences for characteristic polynomials."
 ---
 
-Russian version: [[ru/Преобразования и сочленения графов/Спектры изомеров/Плетение SLR-цепочек и постоянный поворот|Плетение SLR-цепочек и постоянный поворот]].
-
-Results, their status, and reading routes: [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers: Results and Open Questions]].
-
 A hexagonal chain can be grown using the same component: a path of five edges. Its endpoints form the plug, and a chosen internal edge is the socket for the next step. Three socket positions correspond to S, L, and R. Repeating one marked runner gives a constant turn; repeating a block of runners gives a periodic SLR code.
+
+[[ru/Преобразования и сочленения графов/Спектры изомеров/Плетение SLR-цепочек и постоянный поворот|Русская версия]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions#Part I. Toponomes and spectra of chains|Part I. Toponomes and spectra of chains]]
 
 A layout of regular hexagons in one plane is not required. A spatial spiral provides an illustration of a chain with a repeated turn. The definition uses vertices, edges, and the matching of contacts; lengths, angles, and spatial positions of cells are not part of it. Any finite sequence of steps can be continued by adding new vertices. Closing the ends is a separate operation.
 

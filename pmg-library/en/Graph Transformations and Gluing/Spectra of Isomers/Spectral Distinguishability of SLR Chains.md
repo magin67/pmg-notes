@@ -1,22 +1,20 @@
 ---
 title: Spectral Distinguishability of SLR Chains
 date: '2026-11-02'
-updated: 2026-12-19
-revision: 8
-translated_revision: 12
+updated: 2026-12-20
+revision: 9
+translated_revision: 13
 status: draft
 text_prepared_by: ChatGPT
 lang: en
 translation_key: spectral-distinguishability-of-slr-chains
-order: 8
+order: 10
 description: "Bend and adjacent turn counts from the vertex toponome. Conjectures about reconstruction from all its coefficients and from their sum."
 ---
 
-Russian version: [[ru/Преобразования и сочленения графов/Спектры изомеров/Спектральная различимость SLR-цепочек|Спектральная различимость SLR-цепочек]].
-
-Results, their status, and reading routes: [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers: Results and Open Questions]].
-
 What does the vertex toponome tell us about an open chain? Given the length, the coefficient $p_4$ determines the bend count. Once this count is known, $p_6$ determines how many adjacent pairs turn in the same direction. We explain why a few coefficients suffice for these two conclusions and what is known about recovering the whole chain.
+
+[[ru/Преобразования и сочленения графов/Спектры изомеров/Спектральная различимость SLR-цепочек|Русская версия]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions#Part III. Spectral distinguishability of chains|Part III. Spectral distinguishability of chains]]
 
 > [!note] The result in plain language
 > All chains of a given length have the same vector toponome. The first few coefficients of the vertex toponome already distinguish some configurations. No fixed number of initial coefficients suffices at every length.

@@ -1,20 +1,20 @@
 ---
 title: "Locating an SLR Chain Bend from the Sum of the Vertex Toponome Coefficients"
 date: 2026-12-18
-updated: 2026-12-19
-revision: 3
-translated_revision: 3
+updated: 2026-12-20
+revision: 4
+translated_revision: 4
 status: draft
 text_prepared_by: ChatGPT
 lang: en
 translation_key: slr-bends-and-rooted-forests
-order: 10
+order: 11
 description: "How the sum of the vertex toponome coefficients locates a single bend at known length and distinguishes it from two or more bends."
 ---
 
 Can we locate a bend given only the **sum of the coefficients of the vertex toponome** and the length of the chain? A chain of five cores has two essentially different positions for a single bend. Moving it from the second core to the third decreases the sum by $2\,092\,861$. We show why the decrease is strict at every length and how to tell that there is exactly one bend.
 
-Russian version [[ru/Преобразования и сочленения графов/Спектры изомеров/Как распознать изгиб SLR-цепочки по числу корневых лесов|Как найти изгиб SLR-цепочки по сумме коэффициентов вершинного топонома]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers series guide]]
+[[ru/Преобразования и сочленения графов/Спектры изомеров/Как распознать изгиб SLR-цепочки по числу корневых лесов|Русская версия]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions#Part III. Spectral distinguishability of chains|Part III. Spectral distinguishability of chains]]
 
 ## What is given and what can be recovered
 

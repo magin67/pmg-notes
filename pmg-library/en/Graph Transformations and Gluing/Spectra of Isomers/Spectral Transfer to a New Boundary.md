@@ -1,9 +1,9 @@
 ---
 title: Spectral Transfer to a New Boundary
 date: '2026-11-02'
-updated: 2026-12-19
-revision: 5
-translated_revision: 9
+updated: 2026-12-20
+revision: 6
+translated_revision: 10
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -12,11 +12,9 @@ order: 2
 description: "What to retain beyond the vertex toponome when moving the output pair. Closure of five coordinates for attachment at two vertices."
 ---
 
-Russian version: [[ru/Преобразования и сочленения графов/Спектры изомеров/Спектральный перенос при смене границы|Спектральный перенос при смене границы]].
-
-Results, their status, and reading routes: [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers: Results and Open Questions]].
-
 In [[en/Graph Transformations and Gluing/Spectra of Isomers/Two Isomers of Three Hexagons|Two Isomers of Three Hexagons]], moving a seam preserved the vector toponome and changed the vertex toponome. Suppose we already know the vertex toponome of the assembled fragment. What further information do we need to compute it after attaching a new core?
+
+[[ru/Преобразования и сочленения графов/Спектры изомеров/Спектральный перенос при смене границы|Русская версия]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions#Part I. Toponomes and spectra of chains|Part I. Toponomes and spectra of chains]]
 
 The five-polynomial passport and its gluing rule on a **fixed** pair are defined and proved in [[en/Graph Transformations and Gluing/Boundary polynomials and graph gluing/From the Forest Passport to Spectral Boundary Data|From the Forest Passport to Spectral Boundary Data]]. Here we prove closure of these coordinates when the pair **changes**. The essential conditions are that the new core meets the old fragment only at the input pair and that the new boundary lies in the attached core.
 

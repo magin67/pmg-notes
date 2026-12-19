@@ -1,22 +1,20 @@
 ---
 title: Spectral Differences of SLR Chains
 date: '2026-11-02'
-updated: 2026-12-19
-revision: 7
-translated_revision: 11
+updated: 2026-12-20
+revision: 8
+translated_revision: 12
 status: draft
 text_prepared_by: ChatGPT
 lang: en
 translation_key: isomer-spectra-spectral-differences
-order: 4
+order: 9
 description: "How a bend changes the full toponome in grade three and the vertex toponome in grade four. Coefficient growth under straightening with suffix reflection."
 ---
 
-Russian version: [[ru/Преобразования и сочленения графов/Спектры изомеров/Спектральные разности SLR-цепочек|Спектральные разности SLR-цепочек]].
-
-Results, their status, and reading routes: [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers: Results and Open Questions]].
-
 In [[en/Graph Transformations and Gluing/Spectra of Isomers/Two Isomers of Three Hexagons|Two Isomers of Three Hexagons]], moving one seam changed the characteristic polynomial by the square $\chi_{C_5}$. We now consider such a change inside an arbitrary open hexagonal chain. [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Transfer to a New Boundary|Spectral Transfer to a New Boundary]] separates the modified step from the surrounding fragments, while [[en/Graph Transformations and Gluing/Spectra of Isomers/SLR Codes of Hexagonal Chains|SLR Codes of Hexagonal Chains]] fixes the seam endpoint order. This yields a compact formula involving two combinations of boundary coordinates. With several changes, it matters whether they are consecutive and whether a boundary permutation is inserted between steps.
+
+[[ru/Преобразования и сочленения графов/Спектры изомеров/Спектральные разности SLR-цепочек|Русская версия]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions#Part III. Spectral distinguishability of chains|Part III. Spectral distinguishability of chains]]
 
 The full toponome detects the bend count in grade three. The vertex toponome first detects it in grade four. We explain the difference and compare two operations. Changing one letter can leave the others fixed. Switching two edges reverses every subsequent turn. For the second operation we find the sign of the change in each coefficient of the vertex toponome.
 

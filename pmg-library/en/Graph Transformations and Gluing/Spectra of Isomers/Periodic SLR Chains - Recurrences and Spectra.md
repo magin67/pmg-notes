@@ -1,22 +1,20 @@
 ---
 title: 'Periodic SLR Chains: Recurrences and Spectra'
 date: '2026-11-02'
-updated: 2026-12-19
-revision: 6
-translated_revision: 8
+updated: 2026-12-20
+revision: 7
+translated_revision: 9
 status: draft
 text_prepared_by: ChatGPT
 lang: en
 translation_key: periodic-slr-chains-recurrences-and-spectra
-order: 9
+order: 6
 description: "Periods LR, SL and LLS. Characteristic polynomial recurrences, end effects and growth of the vertex toponome coefficient sum."
 ---
 
-Russian version: [[ru/Преобразования и сочленения графов/Спектры изомеров/Периодические SLR-цепочки - рекурсии и спектры|Периодические SLR-цепочки: рекурсии и спектры]].
-
-Results, their status, and reading routes: [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers: Results and Open Questions]].
-
 A repeated turn word reduces the spectral calculation for a chain to a power of one matrix. Exact recurrences for characteristic polynomials are derived below for the periods LR, SL, and LLS. Their generic homogeneous order is five; a special value of the spectral parameter may lower it. We also explain why the same transfer over a period need not give identical spectra of finite chains.
+
+[[ru/Преобразования и сочленения графов/Спектры изомеров/Периодические SLR-цепочки - рекурсии и спектры|Русская версия]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions#Part I. Toponomes and spectra of chains|Part I. Toponomes and spectra of chains]]
 
 > [!note] The result in plain language
 > Fix a short pattern of straight continuations and turns, and repeat it. To compute the spectral polynomial of an increasingly long chain, it suffices to retain five preceding polynomials. For the three patterns considered here, this number cannot be reduced if one requires a single homogeneous linear recurrence whose coefficients remain unchanged as the chain grows.

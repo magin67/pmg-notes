@@ -1,20 +1,20 @@
 ---
 title: "Toponomes of Hexagonal Chains and Their Recurrences"
 date: 2026-12-19
-updated: 2026-12-19
-revision: 1
-translated_revision: 2
+updated: 2026-12-20
+revision: 2
+translated_revision: 3
 status: draft
 text_prepared_by: ChatGPT
 lang: en
 translation_key: hexagonal-chain-toponome-recurrences
-order: 11
+order: 4
 description: "How to compute the vector and vertex toponomes from an SLR code and test whether a polynomial belongs to the family of hexagonal chains."
 ---
 
 A third hexagon can continue the first two in a straight line or turn to one side. Either way, the chain has $62\,480$ spanning forests. If we choose a root in each tree, the straight chain has $14\,641$ more possibilities. What information about the first two hexagons lets us predict this difference?
 
-[[ru/Преобразования и сочленения графов/Спектры изомеров/Топономы гексагональных цепочек и их рекурсии|Русская версия]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers guide]]
+[[ru/Преобразования и сочленения графов/Спектры изомеров/Топономы гексагональных цепочек и их рекурсии|Русская версия]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions#Part I. Toponomes and spectra of chains|Part I. Toponomes and spectra of chains]]
 
 ## Two evaluations of the same forest
 

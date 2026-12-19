@@ -1,22 +1,20 @@
 ---
 title: Rooted Forests and Decoding the Boundary State
 date: '2026-11-02'
-updated: 2026-12-19
-revision: 5
-translated_revision: 9
+updated: 2026-12-20
+revision: 6
+translated_revision: 10
 status: draft
 text_prepared_by: ChatGPT
 lang: en
 translation_key: isomer-spectra-rooted-decoding
-order: 5
+order: 7
 description: "The vertex toponome coefficient sum and four conditions on roots. Decoding the oriented word from five integers."
 ---
 
-Russian version: [[ru/Преобразования и сочленения графов/Спектры изомеров/Корневые леса и декодирование граничного состояния|Корневые леса и декодирование граничного состояния]].
-
-Results, their status, and reading routes: [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers: Results and Open Questions]].
-
 A closed rule for transferring five spectral coordinates was obtained in [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Transfer to a New Boundary|Spectral Transfer to a New Boundary]], while [[en/Graph Transformations and Gluing/Spectra of Isomers/SLR Codes of Hexagonal Chains|SLR Codes of Hexagonal Chains]] fixed the letters, the ordering of seam endpoints, and the symmetries of a chain. Here we consider the inverse problem: can the sequence of attachments be recovered from the final boundary state?
+
+[[ru/Преобразования и сочленения графов/Спектры изомеров/Корневые леса и декодирование граничного состояния|Русская версия]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions#Part II. Reconstruction from boundary data|Part II. Reconstruction from boundary data]]
 
 The sum of the vertex toponome coefficients gives the first of five numbers. The other four arise by imposing conditions on the marked vertices when choosing roots. For open hexagonal chains these data at $\xi=-1$ suffice to recover the entire oriented word. The signs of two linear expressions identify the last letter, then an inverse integer matrix removes one step.
 

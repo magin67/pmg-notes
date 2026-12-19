@@ -1,9 +1,9 @@
 ---
 title: "Recovering Three Bends from the Vertex Toponome"
 date: 2026-12-19
-updated: 2026-12-19
-revision: 1
-translated_revision: 1
+updated: 2026-12-20
+revision: 2
+translated_revision: 2
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -14,7 +14,7 @@ description: "How to match the two gaps to the arms of a three-bend chain, recov
 
 Can the vertex toponome tell us which of the two gaps between bends lies next to the shorter arm? The internal words RSLRS and RLSRS have the same three turn directions and the same set of segment lengths. The first difference appears only at $p_{13}$.
 
-[[ru/Преобразования и сочленения графов/Спектры изомеров/Восстановление трёх изгибов по вершинному топоному|Русская версия]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers guide]]
+[[ru/Преобразования и сочленения графов/Спектры изомеров/Восстановление трёх изгибов по вершинному топоному|Русская версия]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions#Part III. Spectral distinguishability of chains|Part III. Spectral distinguishability of chains]]
 
 ## What the third bend adds
 

@@ -1,9 +1,9 @@
 ---
 title: 'Spectra of Isomers: Results and Open Questions'
 date: '2026-11-02'
-updated: 2026-12-19
-revision: 10
-translated_revision: 11
+updated: 2026-12-20
+revision: 11
+translated_revision: 12
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -17,48 +17,66 @@ tags:
 - reconstruction
 ---
 
-Russian version: [[ru/Преобразования и сочленения графов/Спектры изомеров/Спектры изомеров - результаты и открытые вопросы|Спектры изомеров: результаты и открытые вопросы]].
-
 For open chains with a fixed number of hexagons, the **vector toponome** $F_G(t)$ is the same for all admissible seam positions. The **vertex toponome** $P_G(t)$ determines how many times the chain bends. Can we recover the whole chain from it?
 
-The bilingual series includes thirteen substantive notes and this guide. The [series review in Russian](https://github.com/magin67/pmg-notes/blob/v5/checks/isomer-spectra/REVIEW_RU.md) and [translation review](https://github.com/magin67/pmg-notes/blob/v5/checks/isomer-spectra/REVIEW_EN.md) cover the first nine notes. The tenth has a separate [check of formulas and examples](https://github.com/magin67/pmg-notes/blob/v5/checks/isomer-spectra/verify_slr_bends.py). A [joint exact check](https://github.com/magin67/pmg-notes/blob/v5/checks/isomer-spectra/verify_slr_straightening.py) covers the two-edge switch and the continuants.
-
-> [!note] What can already be recovered
-> At a given length, each bend reduces the coefficient $p_4$ of the vertex toponome by one relative to the straight chain. Once the bend count is known, $p_6$ gives the number of adjacent pairs turning in the same direction. Straightening a bend and reflecting the suffix strictly increases every $p_j$ for $4\le j\le n-2$, where $n$ is the vertex count.
->
-> Given the length, the coefficient sum $P_G(1)$ alone identifies a straight chain or locates a single bend. Taken together, the coefficients recover the code of every chain with at most three bends up to reversal and reflection. With an ordered pair marked at the end of the chain, three exact boundary response entries determine the entire oriented code and the length.
+[[ru/Преобразования и сочленения графов/Спектры изомеров/Спектры изомеров - результаты и открытые вопросы|Русская версия]]
 
 ## Contents and reading routes
+
+The series has 13 notes. Choose a part by the data you have.
+
+- [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions#Part I. Toponomes and spectra of chains|I. The SLR code is known]]. How do we compute the toponomes and the spectrum?
+- [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions#Part II. Reconstruction from boundary data|II. Data at a marked boundary are known]]. How do we recover the code and the length of the chain?
+- [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions#Part III. Spectral distinguishability of chains|III. The vertex toponome or its coefficient sum is known]]. Which bends can we recover without a boundary marking?
+
+### Part I. Toponomes and spectra of chains
+
+Start with two ways of assembling three hexagons. The chains share a vector toponome but have different vertex toponomes. From this example we move to calculations for arbitrary codes and then to chains with repeating segments.
 
 | Note | Main problem |
 |---|---|
 | [[en/Graph Transformations and Gluing/Spectra of Isomers/Two Isomers of Three Hexagons\|Two Isomers of Three Hexagons]] | The two normalizations of the toponome and the first difference in grade four |
 | [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Transfer to a New Boundary\|Spectral Transfer to a New Boundary]] | Sufficient data for attachment and a change of active pair |
 | [[en/Graph Transformations and Gluing/Spectra of Isomers/SLR Codes of Hexagonal Chains\|SLR Codes of Hexagonal Chains]] | Orientations, symmetries, and graph classification |
-| [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Differences of SLR Chains\|Spectral Differences of SLR Chains]] | Detecting bends in the full and vertex toponomes and the effect of straightening |
-| [[en/Graph Transformations and Gluing/Spectra of Isomers/Rooted Forests and Decoding the Boundary State\|Rooted Forests and Decoding the Boundary State]] | How four boundary counts supplement the coefficient sum and allow decoding |
-| [[en/Graph Transformations and Gluing/Spectra of Isomers/Reconstructing a Chain from Its Boundary Response\|Reconstructing a Chain from Its Boundary Response]] | Three rational data values, interpretations, and stability |
-| [[en/Graph Transformations and Gluing/Spectra of Isomers/Weaving SLR Chains and Constant Turns\|Weaving SLR Chains and Constant Turns]] | A fixed runner and recurrences for constant families |
-| [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Distinguishability of SLR Chains\|Spectral Distinguishability of SLR Chains]] | Initial coefficients, the entire vertex toponome and its coefficient sum |
-| [[en/Graph Transformations and Gluing/Spectra of Isomers/Periodic SLR Chains - Recurrences and Spectra\|Periodic SLR Chains: Recurrences and Spectra]] | Period matrix, phase, end cores and growth of the coefficient sum |
-| [[en/Graph Transformations and Gluing/Spectra of Isomers/Locating a Bend in an SLR Chain by Counting Rooted Forests\|Locating an SLR Chain Bend from the Sum of the Vertex Toponome Coefficients]] | How the coefficient sum locates a single bend |
 | [[en/Graph Transformations and Gluing/Spectra of Isomers/Toponomes of Hexagonal Chains and Their Recurrences\|Toponomes of Hexagonal Chains and Their Recurrences]] | How to compute both toponomes from the code and test polynomial membership |
-| [[en/Graph Transformations and Gluing/Spectra of Isomers/Recovering Two Bends from the Vertex Toponome\|Recovering Two Bends from the Vertex Toponome]] | How the distance between turns sets the grade of the first difference |
-| [[en/Graph Transformations and Gluing/Spectra of Isomers/Recovering Three Bends from the Vertex Toponome\|Recovering Three Bends from the Vertex Toponome]] | How to recover the order of the gaps and the directions of the turns |
-
-Start with [[en/Graph Transformations and Gluing/Spectra of Isomers/Two Isomers of Three Hexagons|Two Isomers of Three Hexagons]] to see how the same forests give two different evaluations. If the response on a marked pair is known, go to [[en/Graph Transformations and Gluing/Spectra of Isomers/Reconstructing a Chain from Its Boundary Response|Reconstructing a Chain from Its Boundary Response]].
-
-**A short route through the vertex toponome.** For [[en/Graph Transformations and Gluing/Spectra of Isomers/Recovering Two Bends from the Vertex Toponome#Arms and gap|two bends]] compare equal and opposite turns at fixed positions. For [[en/Graph Transformations and Gluing/Spectra of Isomers/Recovering Three Bends from the Vertex Toponome#What the third bend adds|three bends]] see how swapping the gaps moves the middle bend. Both notes open with statements and diagrams. Expand the proofs on a second reading.
-
-**Why the fourth coefficient?** On [[en/Graph Transformations and Gluing/Spectra of Isomers/Two Isomers of Three Hexagons#What the fourth coefficient measures on other graphs|paths, cycles and complete graphs]] it counts four-edge forests by the same rule. For chains, a [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Differences of SLR Chains#Why a bend appears in grade four|direct count]] explains why adjacency between endpoints of two seams first matters here. In the full toponome the types are still separate and [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Differences of SLR Chains#What the full toponome retains before types are combined|a bend is already visible in grade three]].
-
-For spectral calculation, follow [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Transfer to a New Boundary|Spectral Transfer to a New Boundary]] → [[en/Graph Transformations and Gluing/Spectra of Isomers/SLR Codes of Hexagonal Chains|SLR Codes of Hexagonal Chains]] → [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Differences of SLR Chains|Spectral Differences of SLR Chains]]. For repeated constructions, continue through [[en/Graph Transformations and Gluing/Spectra of Isomers/Weaving SLR Chains and Constant Turns|Weaving SLR Chains and Constant Turns]] to [[en/Graph Transformations and Gluing/Spectra of Isomers/Periodic SLR Chains - Recurrences and Spectra|Periodic SLR Chains: Recurrences and Spectra]].
+| [[en/Graph Transformations and Gluing/Spectra of Isomers/Weaving SLR Chains and Constant Turns\|Weaving SLR Chains and Constant Turns]] | A fixed runner and recurrences for constant families |
+| [[en/Graph Transformations and Gluing/Spectra of Isomers/Periodic SLR Chains - Recurrences and Spectra\|Periodic SLR Chains: Recurrences and Spectra]] | Period matrix, phase, end cores and growth of the coefficient sum |
 
 To compute the toponomes from a code, start by [[en/Graph Transformations and Gluing/Spectra of Isomers/Toponomes of Hexagonal Chains and Their Recurrences#One step and three outputs|choosing the output seam]]. The vector toponome depends only on length. For the vertex toponome, [[en/Graph Transformations and Gluing/Spectra of Isomers/Toponomes of Hexagonal Chains and Their Recurrences#Three recurrence matrices for the code|three matrices]] show how the choice of output affects the continuation.
 
+### Part II. Reconstruction from boundary data
+
+On the last hexagon mark the [[en/Graph Transformations and Gluing/Spectra of Isomers/Reconstructing a Chain from Its Boundary Response#The chain model and the boundary location|edge opposite the input seam]] and order its endpoints by the S rule. For one hexagon choose any ordered edge. With this marking, five integers in the boundary state or three exact rational entries of the response determine the oriented SLR code and the length of the chain.
+
+| Note | Main problem |
+|---|---|
+| [[en/Graph Transformations and Gluing/Spectra of Isomers/Rooted Forests and Decoding the Boundary State\|Rooted Forests and Decoding the Boundary State]] | How four boundary counts supplement the coefficient sum and allow decoding |
+| [[en/Graph Transformations and Gluing/Spectra of Isomers/Reconstructing a Chain from Its Boundary Response\|Reconstructing a Chain from Its Boundary Response]] | Three exact values, their interpretation and the effect of measurement error |
+
+Follow the inverse steps in the [[en/Graph Transformations and Gluing/Spectra of Isomers/Rooted Forests and Decoding the Boundary State#Example: recovering the code SLR|example of the code SLR]]. For measured responses, see [[en/Graph Transformations and Gluing/Spectra of Isomers/Reconstructing a Chain from Its Boundary Response#Guarantees under error bounds|the precision needed when length is bounded]].
+
+### Part III. Spectral distinguishability of chains
+
+Neither end of the chain is marked. The aim is to recover the code up to reversal and reflection. In one problem we know all the coefficients of the vertex toponome. In the other we know their sum and the number of hexagons.
+
+| Note | Main problem |
+|---|---|
+| [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Differences of SLR Chains\|Spectral Differences of SLR Chains]] | Detecting bends in the full and vertex toponomes and the effect of straightening |
+| [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Distinguishability of SLR Chains\|Spectral Distinguishability of SLR Chains]] | Initial coefficients, the entire vertex toponome and its coefficient sum |
+| [[en/Graph Transformations and Gluing/Spectra of Isomers/Locating a Bend in an SLR Chain by Counting Rooted Forests\|Locating an SLR Chain Bend from the Sum of the Vertex Toponome Coefficients]] | How the coefficient sum locates a single bend |
+| [[en/Graph Transformations and Gluing/Spectra of Isomers/Recovering Two Bends from the Vertex Toponome\|Recovering Two Bends from the Vertex Toponome]] | How the distance between turns sets the grade of the first difference |
+| [[en/Graph Transformations and Gluing/Spectra of Isomers/Recovering Three Bends from the Vertex Toponome\|Recovering Three Bends from the Vertex Toponome]] | How to recover the order of the gaps and the directions of the turns |
+
+**Why the fourth coefficient?** On [[en/Graph Transformations and Gluing/Spectra of Isomers/Two Isomers of Three Hexagons#What the fourth coefficient measures on other graphs|paths, cycles and complete graphs]] it counts four-edge forests by the same rule. For chains, a [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Differences of SLR Chains#Why a bend appears in grade four|direct count]] explains why adjacency between endpoints of two seams first matters here. In the full toponome the types are still separate and [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Differences of SLR Chains#What the full toponome retains before types are combined|a bend is already visible in grade three]].
+
 To compare chains, start with [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Differences of SLR Chains#Straightening a bend and reflecting the suffix|straightening a bend]]. To locate a single bend, turn to [[en/Graph Transformations and Gluing/Spectra of Isomers/Locating a Bend in an SLR Chain by Counting Rooted Forests#Two continuants for a straight arm|two continuants for a straight arm]]. They explain why the coefficient sum of the vertex toponome strictly decreases as the bend moves toward the middle.
 
-For the inverse problem, follow [[en/Graph Transformations and Gluing/Spectra of Isomers/SLR Codes of Hexagonal Chains|SLR Codes of Hexagonal Chains]] → [[en/Graph Transformations and Gluing/Spectra of Isomers/Rooted Forests and Decoding the Boundary State|Rooted Forests and Decoding the Boundary State]] → [[en/Graph Transformations and Gluing/Spectra of Isomers/Reconstructing a Chain from Its Boundary Response|Reconstructing a Chain from Its Boundary Response]]. The passage to unmarked scalar data is studied in [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Distinguishability of SLR Chains|Spectral Distinguishability of SLR Chains]]. For the one-bend case, continue to [[en/Graph Transformations and Gluing/Spectra of Isomers/Locating a Bend in an SLR Chain by Counting Rooted Forests|Locating an SLR Chain Bend from the Sum of the Vertex Toponome Coefficients]].
+**Short route.** For [[en/Graph Transformations and Gluing/Spectra of Isomers/Recovering Two Bends from the Vertex Toponome#Arms and gap|two bends]] compare equal and opposite turns at fixed positions. For [[en/Graph Transformations and Gluing/Spectra of Isomers/Recovering Three Bends from the Vertex Toponome#What the third bend adds|three bends]] see how swapping the gaps moves the middle bend. Both notes open with statements and diagrams. Expand the proofs on a second reading.
+
+> [!note] What can already be recovered
+> At a given length, each bend reduces the coefficient $p_4$ of the vertex toponome by one relative to the straight chain. Once the bend count is known, $p_6$ gives the number of adjacent pairs turning in the same direction. Straightening a bend and reflecting the suffix strictly increases every $p_j$ for $4\le j\le n-2$, where $n$ is the vertex count.
+>
+> Given the length, the coefficient sum $P_G(1)$ alone identifies a straight chain or locates a single bend. Taken together, the coefficients recover the code of every chain with at most three bends up to reversal and reflection.
 
 ## Objects and scope of the statements
 
@@ -112,7 +130,7 @@ $$
 
 Thus the five coordinates are not claimed to be algebraically independent. Their sufficiency for linear transfer also does not establish minimality among all possible encodings.
 
-> [!info] Three different inverse problems
+> [!info] Which data determine the code
 > **Established status.** The full marked boundary vector at $\xi=-1$ recovers the oriented word and its length: this is proved in [[en/Graph Transformations and Gluing/Spectra of Isomers/Rooted Forests and Decoding the Boundary State|Rooted Forests and Decoding the Boundary State]]. Equivalent recovery from three exact rational data values is proved in [[en/Graph Transformations and Gluing/Spectra of Isomers/Reconstructing a Chain from Its Boundary Response|Reconstructing a Chain from Its Boundary Response]].
 >
 > For four or more bends, does the vertex toponome, equivalently $\chi_G$, suffice for reconstruction? At known length, does the sum $P_G(1)$ suffice for two or more bends? See the [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Distinguishability of SLR Chains#Two conjectures on full distinguishability|two open conjectures]].
@@ -133,26 +151,38 @@ The response can be obtained by processing dynamics on the original graph: two i
 
 “Proved” below refers to a general statement under the assumptions of its note. Finite calculations additionally check implementations; they do not replace proofs for all lengths.
 
+### Computing the toponomes and spectrum
+
 | Result and scope | Status | Where to read |
 |---|---|---|
 | The specified pair of three-hexagon chains has the same matroid parameters but different spectra; $\chi_{\mathrm A}-\chi_{\text{B}}=\xi^2(\xi^2-5\xi+5)^4$ | Formula proved; polynomials independently checked by rooted forests | [[en/Graph Transformations and Gluing/Spectra of Isomers/Two Isomers of Three Hexagons\|Two Isomers of Three Hexagons]] |
 | Five polynomial coordinates are closed under the stated two-vertex attachment and change of active pair | Proved for an arbitrary attached core under the theorem's assumptions | [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Transfer to a New Boundary\|Spectral Transfer to a New Boundary]] |
-| For a given polynomial and normalization we can decide whether a chain exists | Exact finite criterion. Uniqueness is tested separately | [[en/Graph Transformations and Gluing/Spectra of Isomers/Toponomes of Hexagonal Chains and Their Recurrences#Recognizing the toponome of a chain\|Recurrence test]] |
 | Every SLR word defines an admissible chain; isomorphism is equivalent to membership in one orbit of four symmetries | Proved for all lengths in the main class | [[en/Graph Transformations and Gluing/Spectra of Isomers/SLR Codes of Hexagonal Chains\|SLR Codes of Hexagonal Chains]] |
+| For a given polynomial and normalization we can decide whether a chain exists | Exact finite criterion. Uniqueness is tested separately | [[en/Graph Transformations and Gluing/Spectra of Isomers/Toponomes of Hexagonal Chains and Their Recurrences#Recognizing the toponome of a chain\|Recurrence test]] |
+| A fixed marked runner gives a constant SLR turn; minimal homogeneous orders are 4 for S and 5 for L, R | Proved over $\mathbb Q(\xi)$ for the specified families | [[en/Graph Transformations and Gluing/Spectra of Isomers/Weaving SLR Chains and Constant Turns\|Weaving SLR Chains and Constant Turns]] |
+| Transfer for every period has multiplier 1 and a reciprocal quartet; for LR, SL, LLS the minimal homogeneous order is 5 | General structure proved; minimality established for the three named periods | [[en/Graph Transformations and Gluing/Spectra of Isomers/Periodic SLR Chains - Recurrences and Spectra\|Periodic SLR Chains: Recurrences and Spectra]] |
+| Phases $(LLS)^m$ and $(LSL)^m$ have different finite spectra at $m\ge1$, but the same limiting growth of rooted forest counts per core | Proved for all $m$ in the specified families | [[en/Graph Transformations and Gluing/Spectra of Isomers/Periodic SLR Chains - Recurrences and Spectra\|Periodic SLR Chains: Recurrences and Spectra]] |
+
+### Reconstruction at a marked boundary
+
+| Result and scope | Status | Where to read |
+|---|---|---|
+| The full marked vector of five integers determines the oriented code and length; a terminating reachability criterion exists | Proved for every finite length | [[en/Graph Transformations and Gluing/Spectra of Isomers/Rooted Forests and Decoding the Boundary State\|Rooted Forests and Decoding the Boundary State]] |
+| Three exact rational entries of $\mathbf K_{\mathcal B}$ determine the same code and length | Sufficiency proved; minimality of three data values not established | [[en/Graph Transformations and Gluing/Spectra of Isomers/Reconstructing a Chain from Its Boundary Response\|Reconstructing a Chain from Its Boundary Response]] |
+| No uniform positive absolute response accuracy suffices for all lengths; for bounded $N$, a sufficient error bound exists | Both statements proved; no optimality claimed | [[en/Graph Transformations and Gluing/Spectra of Isomers/Reconstructing a Chain from Its Boundary Response\|Reconstructing a Chain from Its Boundary Response]] |
+
+### Distinguishability from whole-graph data
+
+| Result and scope | Status | Where to read |
+|---|---|---|
 | The local S/L difference has rank 2; mixed differences obey recurrences depending on the orientation convention | Proved matrix identities | [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Differences of SLR Chains\|Spectral Differences of SLR Chains]] |
 | Straightening with suffix reflection increases each $p_j$ for $4\le j\le n-2$. The straight chain uniquely maximizes $Q_G(z)$ for each $z>0$ | Proved for fixed $N$. Every minimizer bends at all interior steps | [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Differences of SLR Chains#Straightening a bend and reflecting the suffix\|Two-edge switch]] |
 | The full toponome coefficient $[x_3]T_G=14N-8+b$ gives the number of bends $b$ at fixed $N$ | Proved for open SLR chains | [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Differences of SLR Chains#What the full toponome retains before types are combined\|Grade three]] |
 | For a fixed number of cores, $p_4$ gives the bend count and together with $p_6$ also the number of adjacent LL or RR pairs | Proved using the fourth and sixth moments | [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Distinguishability of SLR Chains\|Spectral Distinguishability of SLR Chains]] |
-| Given $N$, $P_G(1)$ identifies straight and one-bend chains among all chains of that length | Proved for arbitrary length | [[en/Graph Transformations and Gluing/Spectra of Isomers/Locating a Bend in an SLR Chain by Counting Rooted Forests\|One bend]] |
-| The vertex toponome determines the code up to reversal and reflection for two or three bends | Proved for arbitrary length | [[en/Graph Transformations and Gluing/Spectra of Isomers/Recovering Two Bends from the Vertex Toponome\|Two bends]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Recovering Three Bends from the Vertex Toponome\|Three bends]] |
-| $N$ and $P_G(1)$ determine $\min\{b,10\}$, where $b$ counts bends | Proved. Strict ordering of values can fail at 10 and 11 bends | [[en/Graph Transformations and Gluing/Spectra of Isomers/Locating a Bend in an SLR Chain by Counting Rooted Forests\|Bounding the bend count]] |
 | No fixed number of initial vertex toponome coefficients suffices for all sufficiently long chains | Proved for each fixed number of coefficients | [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Distinguishability of SLR Chains\|Spectral Distinguishability of SLR Chains]] |
-| The full marked vector of five integers determines the oriented code and length; a terminating reachability criterion exists | Proved for every finite length | [[en/Graph Transformations and Gluing/Spectra of Isomers/Rooted Forests and Decoding the Boundary State\|Rooted Forests and Decoding the Boundary State]] |
-| Three exact rational entries of $\mathbf K_{\mathcal B}$ determine the same code and length | Sufficiency proved; minimality of three data values not established | [[en/Graph Transformations and Gluing/Spectra of Isomers/Reconstructing a Chain from Its Boundary Response\|Reconstructing a Chain from Its Boundary Response]] |
-| No uniform positive absolute response accuracy suffices for all lengths; for bounded $N$, a sufficient error bound exists | Both statements proved; no optimality claimed | [[en/Graph Transformations and Gluing/Spectra of Isomers/Reconstructing a Chain from Its Boundary Response\|Reconstructing a Chain from Its Boundary Response]] |
-| A fixed marked runner gives a constant SLR turn; minimal homogeneous orders are 4 for S and 5 for L, R | Proved over $\mathbb Q(\xi)$ for the specified families | [[en/Graph Transformations and Gluing/Spectra of Isomers/Weaving SLR Chains and Constant Turns\|Weaving SLR Chains and Constant Turns]] |
-| Transfer for every period has multiplier 1 and a reciprocal quartet; for LR, SL, LLS the minimal homogeneous order is 5 | General structure proved; minimality established for the three named periods | [[en/Graph Transformations and Gluing/Spectra of Isomers/Periodic SLR Chains - Recurrences and Spectra\|Periodic SLR Chains: Recurrences and Spectra]] |
-| Phases $(LLS)^m$ and $(LSL)^m$ have different finite spectra at $m\ge1$, but the same limiting growth of rooted forest counts per core | Proved for all $m$ in the specified families | [[en/Graph Transformations and Gluing/Spectra of Isomers/Periodic SLR Chains - Recurrences and Spectra\|Periodic SLR Chains: Recurrences and Spectra]] |
+| Given $N$, $P_G(1)$ identifies straight and one-bend chains among all chains of that length | Proved for arbitrary length | [[en/Graph Transformations and Gluing/Spectra of Isomers/Locating a Bend in an SLR Chain by Counting Rooted Forests\|One bend]] |
+| $N$ and $P_G(1)$ determine $\min\{b,10\}$, where $b$ counts bends | Proved. Strict ordering of values can fail at 10 and 11 bends | [[en/Graph Transformations and Gluing/Spectra of Isomers/Locating a Bend in an SLR Chain by Counting Rooted Forests\|Bounding the bend count]] |
+| The vertex toponome determines the code up to reversal and reflection for two or three bends | Proved for arbitrary length | [[en/Graph Transformations and Gluing/Spectra of Isomers/Recovering Two Bends from the Vertex Toponome\|Two bends]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Recovering Three Bends from the Vertex Toponome\|Three bends]] |
 | Across all 16,150,725 unmarked classes with $2\le N\le18$, the values $P_G(1)$ are distinct | Exhaustive exact computational check of this range | [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Distinguishability of SLR Chains\|Spectral Distinguishability of SLR Chains]] |
 | The vertex toponome determines the chain up to isomorphism at any length | Conjecture 1 | [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Distinguishability of SLR Chains\|Spectral Distinguishability of SLR Chains]] |
 | The coefficient sum $P_G(1)$ determines the chain up to isomorphism for any known $N$ | Conjecture 2, the stronger claim | [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Distinguishability of SLR Chains\|Spectral Distinguishability of SLR Chains]] |
@@ -186,26 +216,26 @@ The mathematical foundations are determinants and minors, the Schur complement, 
 |---|---|---|---|
 | Forest meaning of the determinant and cofactors of $\mathbf I+\mathbf L$ | Chebotarev–Shamis Theorems 5–6; attribution in [[en/Graph Transformations and Gluing/Spectra of Isomers/Rooted Forests and Decoding the Boundary State\|Rooted Forests and Decoding the Boundary State]] | Meaning of five integer coordinates and their spectral connection | Classical identities |
 | Five coordinates and transfer to a new pair | Jacobi, Schur complement, and a separate determinant derivation in [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Transfer to a New Boundary\|Spectral Transfer to a New Boundary]] | A closed rule for sequential assembly | Derivation provided; priority not established |
-| Recurrences for both toponomes | Transfer of ordinary forests and boundary minors specialized in the [[en/Graph Transformations and Gluing/Spectra of Isomers/Toponomes of Hexagonal Chains and Their Recurrences\|note on recurrences]] | Computation from the code and membership testing | Derivation in PMG notation, no priority claim |
-| Reconstruction from the first difference | Expansion in substitutions for straight steps and series for arms and gaps | [[en/Graph Transformations and Gluing/Spectra of Isomers/Recovering Two Bends from the Vertex Toponome\|Two turns]] and [[en/Graph Transformations and Gluing/Spectra of Isomers/Recovering Three Bends from the Vertex Toponome\|three turns]] at any length | Derived from the transfer matrices, no priority claim |
 | Ternary code and chain symmetries | Classical description of hexagonal chains by Milosavljević–Stevanović; classification and Burnside's lemma in [[en/Graph Transformations and Gluing/Spectra of Isomers/SLR Codes of Hexagonal Chains\|SLR Codes of Hexagonal Chains]] | Agreement between oriented words and unmarked graphs | Classical encoding; priority of the specialization not established |
+| Recurrences for both toponomes | Transfer of ordinary forests and boundary minors specialized in the [[en/Graph Transformations and Gluing/Spectra of Isomers/Toponomes of Hexagonal Chains and Their Recurrences\|note on recurrences]] | Computation from the code and membership testing | Derivation in PMG notation, no priority claim |
+| Scalar recurrences, generating functions, and growth | Cayley–Hamilton and the transfer method; specific coefficients and certificates in [[en/Graph Transformations and Gluing/Spectra of Isomers/Periodic SLR Chains - Recurrences and Spectra\|Periodic SLR Chains: Recurrences and Spectra]] | Fast computation for repeated constructions | Classical method; priority of the particular formulas not established |
 | Decoding, the primitive scale, and stability bounds | Specific proofs for SLR transitions in [[en/Graph Transformations and Gluing/Spectra of Isomers/Rooted Forests and Decoding the Boundary State\|Rooted Forests and Decoding the Boundary State]] and [[en/Graph Transformations and Gluing/Spectra of Isomers/Reconstructing a Chain from Its Boundary Response\|Reconstructing a Chain from Its Boundary Response]] | The inverse problem and its quantitative limitations | Proved in the series; scientific priority not established |
 | Probabilistic interpretation of the response | Avena–Gaudillière stopped walks and root law, Lemma 3.3 and Theorem 3.4; comparison in [[en/Graph Transformations and Gluing/Spectra of Isomers/Reconstructing a Chain from Its Boundary Response\|Reconstructing a Chain from Its Boundary Response]] | Equivalent specifications of the three data values | Adaptation of classical results |
-| Scalar recurrences, generating functions, and growth | Cayley–Hamilton and the transfer method; specific coefficients and certificates in [[en/Graph Transformations and Gluing/Spectra of Isomers/Periodic SLR Chains - Recurrences and Spectra\|Periodic SLR Chains: Recurrences and Spectra]] | Fast computation for repeated constructions | Classical method; priority of the particular formulas not established |
 | Grades three and four | Counting paths, stars and root choices in [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Differences of SLR Chains#Why a bend appears in grade four\|the note on differences]] | From the full to the vertex toponome | Derived in PMG, priority undetermined |
-| Moment formulas and the distinguishability catalog | Moment method, Newton's identities, and exact enumeration in [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Distinguishability of SLR Chains\|Spectral Distinguishability of SLR Chains]] | Partial recovery and finite-range tests of conjectures | Specific derivations and calculations; priority not established |
 | Straightening a bend | [Yang and Klein, Theorems 2.3 and 3.1](https://doi.org/10.1016/j.dam.2014.05.014) compare Kirchhoff indices | [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Differences of SLR Chains#Straightening a bend and reflecting the suffix\|Factoring the polynomial difference]] and signs of all coefficients | Derived in PMG work with Dot, priority unassessed |
+| Moment formulas and the distinguishability catalog | Moment method, Newton's identities, and exact enumeration in [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Distinguishability of SLR Chains\|Spectral Distinguishability of SLR Chains]] | Partial recovery and finite-range tests of conjectures | Specific derivations and calculations; priority not established |
 | A single bend and separation by bend count | Schur complements, five-coordinate transfer and [[en/Graph Transformations and Gluing/Spectra of Isomers/Locating a Bend in an SLR Chain by Counting Rooted Forests#Two continuants for a straight arm\|two continuants]] | A proved case of both conjectures and the limit of strict ordering | Derived in PMG work with Dot, priority unassessed |
+| Reconstruction from the first difference | Expansion in substitutions for straight steps and series for arms and gaps | [[en/Graph Transformations and Gluing/Spectra of Isomers/Recovering Two Bends from the Vertex Toponome\|Two turns]] and [[en/Graph Transformations and Gluing/Spectra of Isomers/Recovering Three Bends from the Vertex Toponome\|three turns]] at any length | Derived from the transfer matrices, no priority claim |
 
 Precise references and comparisons of assumptions appear alongside the results in the linked notes. General transfer theory, such as Molinari's work on determinants of block tridiagonal matrices, is not claimed as a source of specific SLR coefficients or a proof of their injectivity.
 
 ## Open questions
 
-**Reconstruction from the vertex toponome.** Prove or disprove the two conjectures in [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Distinguishability of SLR Chains|Spectral Distinguishability of SLR Chains]]. A counterexample with all coefficients equal would require the same number of bends in both chains, at least four. A counterexample for the coefficient sum alone would require at least two bends in each chain. If either has at most nine, the bend counts must agree. Compare words up to reflection and reversal. Recovery of an unknown length from $P_G(1)$ goes beyond the conjecture for fixed $N$.
+**Arbitrary periods and end conditions.** Determine when the homogeneous order is below five, which special $\xi$ lower it, and when different periods or phases have identical finite spectra. The reciprocal structure of the period matrix is proved; classification of all scalar recurrences remains a problem.
 
 **Stability and practical reconstruction.** Find sharper bounds on response separation for bounded core counts, study error accumulation in the inverse algorithm, and investigate measurement choices. The theorem on exact rational data does not provide stable recovery from measurements of fixed precision. Applying a dynamic or electrical scheme in an experiment requires its own error model.
 
-**Arbitrary periods and end conditions.** Determine when the homogeneous order is below five, which special $\xi$ lower it, and when different periods or phases have identical finite spectra. The reciprocal structure of the period matrix is proved; classification of all scalar recurrences remains a problem.
+**Reconstruction from the vertex toponome.** Prove or disprove the two conjectures in [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Distinguishability of SLR Chains|Spectral Distinguishability of SLR Chains]]. A counterexample with all coefficients equal would require the same number of bends in both chains, at least four. A counterexample for the coefficient sum alone would require at least two bends in each chain. If either has at most nine, the bend counts must agree. Compare words up to reflection and reversal. Recovery of an unknown length from $P_G(1)$ goes beyond the conjecture for fixed $N$.
 
 **Other cores and larger boundaries.** Determine which families combine closed transfer with an injective decoder, and which data are needed for boundaries of three or more vertices. Sufficiency of a fixed-boundary passport, closure under boundary transfer, and minimality of the number of coordinates require separate statements.
 
@@ -218,6 +248,8 @@ These directions continue the research. Completing the current collection record
 [[en/PythonExamples/Example - Spectra of Isomers#Two three-hexagon isomers|Spectra of Isomers]]. [Open in Colab](https://colab.research.google.com/github/magin67/pmg-notes/blob/v5/pmg-library/en/PythonExamples/notebooks/isomer-spectra.ipynb).
 
 ## Reproducibility and the place of the series in the library
+
+The [Russian review](https://github.com/magin67/pmg-notes/blob/v5/checks/isomer-spectra/REVIEW_RU.md) and [translation review](https://github.com/magin67/pmg-notes/blob/v5/checks/isomer-spectra/REVIEW_EN.md) of 2 November 2026 cover the nine notes in the series at that time. Later checks cover [one bend](https://github.com/magin67/pmg-notes/blob/v5/checks/isomer-spectra/verify_slr_bends.py) and [the two-edge switch and continuants](https://github.com/magin67/pmg-notes/blob/v5/checks/isomer-spectra/verify_slr_straightening.py).
 
 The [verification directory](https://github.com/magin67/pmg-notes/tree/v5/checks/isomer-spectra) contains programs, exact data, and figure sources. The [reproduction guide](https://github.com/magin67/pmg-notes/blob/v5/checks/isomer-spectra/README.md) separates direct determinants, forest enumerations, symbolic identities, decoder checks, and the large catalog of classes. Separate programs check the [toponome recurrences](https://github.com/magin67/pmg-notes/blob/v5/checks/isomer-spectra/verify_slr_toponome_recurrences.py) and the [first difference for two and three bends](https://github.com/magin67/pmg-notes/blob/v5/checks/isomer-spectra/verify_slr_multiple_bends.py).
 

@@ -1,9 +1,9 @@
 ---
 title: Two Isomers of Three Hexagons
 date: '2026-11-02'
-updated: 2026-12-19
-revision: 5
-translated_revision: 10
+updated: 2026-12-20
+revision: 6
+translated_revision: 11
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -12,10 +12,6 @@ order: 1
 description: "Why a bend preserves the vector toponome and changes the fourth coefficient of the vertex toponome. Comparisons with paths, cycles and complete graphs."
 ---
 
-Russian version: [[ru/Преобразования и сочленения графов/Спектры изомеров/Два изомера трёх шестиугольников|Два изомера трёх шестиугольников]].
-
-Results, their status, and reading routes: [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers: Results and Open Questions]].
-
 The straight and bent chains of three hexagons have the same **vector toponome** $F_G(t)$. Their **vertex toponomes** $P_G(t)$ first differ at $t^4$. Why does a difference appear when the two graphs have equally many forests with four edges? For the pair in [[en/Graph Transformations and Gluing/Chains of cores/Cores, Seams, and Admissible Chains|Cores, Seams, and Admissible Chains]] we also obtain the following difference of Laplacian characteristic polynomials
 
 $$
@@ -23,6 +19,8 @@ $$
 =\xi^2(\xi^2-5\xi+5)^4
 =\chi_{C_5}(\xi)^2
 $$
+
+[[ru/Преобразования и сочленения графов/Спектры изомеров/Два изомера трёх шестиугольников|Русская версия]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions#Part I. Toponomes and spectra of chains|Part I. Toponomes and spectra of chains]]
 
 We first track the information about seam positions retained by each normalization. We then derive the difference formula by eliminating the two end cores.
 

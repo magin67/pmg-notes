@@ -1,9 +1,9 @@
 ---
 title: "Recovering Two Bends from the Vertex Toponome"
 date: 2026-12-19
-updated: 2026-12-19
-revision: 1
-translated_revision: 1
+updated: 2026-12-20
+revision: 2
+translated_revision: 2
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -14,7 +14,7 @@ description: "How the first unequal coefficient reveals the separation of two be
 
 Two chains have bends in the same positions. In one chain both turns are left turns. In the other a right turn follows a left turn. If one straight hexagon separates the turns, the first nine coefficients of the vertex toponome agree. Why does the tenth distinguish the chains? Can we also locate the turns from the toponome?
 
-[[ru/Преобразования и сочленения графов/Спектры изомеров/Восстановление двух изгибов по вершинному топоному|Русская версия]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers guide]]
+[[ru/Преобразования и сочленения графов/Спектры изомеров/Восстановление двух изгибов по вершинному топоному|Русская версия]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions#Part III. Spectral distinguishability of chains|Part III. Spectral distinguishability of chains]]
 
 ## What the vertex toponome recovers
 

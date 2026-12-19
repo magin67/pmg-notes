@@ -1,22 +1,20 @@
 ---
 title: Reconstructing a Chain from Its Boundary Response
 date: '2026-11-02'
-updated: 2026-12-19
-revision: 5
-translated_revision: 9
+updated: 2026-12-20
+revision: 6
+translated_revision: 10
 status: draft
 text_prepared_by: ChatGPT
 lang: en
 translation_key: isomer-spectra-boundary-response
-order: 6
+order: 8
 description: "From the vertex toponome coefficient sum and four boundary counts to three exact ratios. Decoding and stability."
 ---
 
-Russian version: [[ru/Преобразования и сочленения графов/Спектры изомеров/Восстановление цепочки по граничному отклику|Восстановление цепочки по граничному отклику]].
-
-Results, their status, and reading routes: [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers: Results and Open Questions]].
-
 Imagine a chain of identical hexagonal cores. Each core consists of six vertices joined in a cycle by six edges. Adjacent cores share one edge; within the chain, assembly can continue straight, turn left, or turn right. The number of cores and the order of turns are unknown. Which data at two marked vertices at one end suffice to recover this configuration?
+
+[[ru/Преобразования и сочленения графов/Спектры изомеров/Восстановление цепочки по граничному отклику|Русская версия]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions#Part II. Reconstruction from boundary data|Part II. Reconstruction from boundary data]]
 
 Recovery from five integers at the spectral specialization $\xi=-1$ was proved in [[en/Graph Transformations and Gluing/Spectra of Isomers/Rooted Forests and Decoding the Boundary State|Rooted Forests and Decoding the Boundary State]]. Here we show that these integers can be recovered from three rational entries of the matrix $(\mathbf I+\mathbf L_G)^{-1}$ on the marked pair. These are data of the original graph. They can be obtained from a dynamic response on that graph; a separate electrical realization requires an auxiliary graph. We explicitly distinguish these ways of obtaining the data and their limitations.
 
