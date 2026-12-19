@@ -12,7 +12,7 @@ python checks/isomer-spectra/draw_english.py
 
 This requires Matplotlib and Pillow. `figure-labels-en.json` contains the English labels, titles, and accessible descriptions. Graph geometry and numerical data are shared with the Russian illustrations. The growth plot is redrawn from `periodic-slr-results.json` with English labels and decimal points; it introduces no new computation of the underlying exact values.
 
-`python checks/isomer-spectra/verify_translation.py` checks formula parity, table numbers, proof-callout structure, language pairs, links, image paths, and unchanged geometry of the 37 translated SVG diagrams. This standard-library check supplements the mathematical checks below; translation parity is not a new proof of the shared results.
+`python checks/isomer-spectra/verify_translation.py` checks formula parity, table numbers, proof-callout structure, language pairs, links, image paths, and unchanged geometry of the 39 translated SVG diagrams. This standard-library check supplements the mathematical checks below; translation parity is not a new proof of the shared results.
 
 The Russian note is `pmg-library/ru/Преобразования и сочленения графов/Спектры изомеров/Два изомера трёх шестиугольников.md`.
 The input consists solely of the explicitly listed cycles, with shared edges counted once.
@@ -443,4 +443,31 @@ straight and single-bend words for 8–14 cores, and the three examples
 with 13 cores that disprove strict ordering beyond nine bends.
 The verification writes no output files. The two drawing commands regenerate
 the five-core diagram and the English figures respectively. The current
-series contains ten notes, a guide and 39 figures per language.
+series contains ten notes, a guide and 40 figures per language.
+
+## Straightening a bend and the two straight-arm recurrences
+
+```text
+python -B checks/isomer-spectra/verify_slr_straightening.py
+python -B checks/isomer-spectra/draw_slr_straightening.py
+python -B checks/isomer-spectra/draw_english.py
+python -B checks/isomer-spectra/verify_translation.py
+```
+
+The first command requires SymPy and writes no files. It uses the graph
+builder from `verify_slr_bends.py` and compares switching two edges with
+rebuilding the reflected suffix. For all 284 choices of a bend in interior
+words of lengths 1–4, it checks the **full** polynomial difference, both
+determinant factors and the exact range of positive coefficients.
+The two example increases from LLL distinguish switching from changing
+one letter with the surrounding words fixed.
+
+For straight arms it checks the two continuant transfers, their common
+fourth-order product recurrence, the exact radical coefficients and bounds,
+both cut factor values at 0 and 1 for arms of 1–12 cores, and direct
+determinants for 42 one-bend positions up to reversal for 3–14
+cores. The finite comparisons are independent tests of the formulas.
+The proofs for arbitrary lengths are in the two notes.
+
+The second command regenerates the Russian two-edge switch SVG with the
+standard library. The third translates all figures using the shared labels.

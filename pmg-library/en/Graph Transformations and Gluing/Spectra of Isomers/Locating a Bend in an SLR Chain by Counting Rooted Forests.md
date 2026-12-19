@@ -1,9 +1,9 @@
 ---
 title: "Locating a Bend in an SLR Chain by Counting Rooted Forests"
 date: 2026-12-18
-updated: 2026-12-18
-revision: 1
-translated_revision: 1
+updated: 2026-12-19
+revision: 2
+translated_revision: 2
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -61,6 +61,8 @@ The two seams of the turning core are red. The remaining shared edges are blue. 
 This proves a special case of both [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Distinguishability of SLR Chains#Two conjectures on full distinguishability|conjectures on full distinguishability]]. The characteristic polynomial $\chi_G(\xi)$ gives its degree $n$, the number of cores and the value $P_G(1)=\chi_G(-1)$ since $n$ is even. For the single number we assume that $N$ is given in advance.
 
 ## The cost of changing one letter
+
+Here changing one letter keeps both surrounding words fixed. In the [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Differences of SLR Chains#Straightening a bend and reflecting the suffix|two-edge switch]], straightening a bend also reflects the word to its right. With just one bend, that word consists entirely of S steps, so both operations yield the same straight chain.
 
 We use the matrices $\mathbf N_\alpha$ and formulas (4)-(10) from [[en/Graph Transformations and Gluing/Spectra of Isomers/Rooted Forests and Decoding the Boundary State|the rooted forest transfer]]. The initial state represents one hexagon and the row $\mathbf r$ accounts for the final core. For $u=\alpha_1\ldots\alpha_s$ we have
 
@@ -396,6 +398,129 @@ $$
 
 Thus, given $N$, one can use either the moment and $q_2$ or the single number $P_G(1)$. In the first case the exact bend count is available for any $b(u)$. In the second case we can sharpen the bounds on that count.
 
+## Two continuants for a straight arm
+
+In the [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Differences of SLR Chains#Straightening a bend and reflecting the suffix|two-edge switch factorization (26)]], let $R_m(z)$ be the factor on the side of a straight arm of length $m$. For a single bend, reflecting the straight suffix preserves all its letters. A single polynomial thus gives the arm’s contributions to the two-component count and the total rooted forest count.
+
+> [!info] Two values of the same factor
+> **Corollary.** For $m\ge1$ we have
+>
+> $$
+> R_m(0)=B_m,\qquad R_m(1)=U_m
+> $$
+
+> [!note]- Proof using equal arms
+> **Proof.** Take two straight arms of the same length. Reflection interchanges them, so the difference between the straight and bent chains is $z^2R_m(z)^2$. The coefficient of $z^2$ is $B_m^2$ by (4), and the value at $z=1$ is $U_m^2$ by (3). The coefficients of $R_m$ are strictly positive and $B_m,U_m>0$, so both square roots are uniquely determined. $\square$
+
+We can compute $R_m(1)$ from one straight arm. Adding and subtracting the values on its two sides gives two scalar recurrences. This explains the numbers $121$ and $10913$ in the five-core example. The derivation via [[en/Graph Transformations and Gluing/Chains of cores/Spanning-Tree Polynomials of Chains - Determinant and Recurrence#The continuant and matchings of a path|continuants]] and the second proof of log-concavity are based on PMG work with Dot.
+
+On each side of an arm of $m\ge1$ cores, number the $2m$ new vertices starting at the seam. Rungs join the sides at even positions. The interior block of $\mathbf I+\mathbf L$ splits into symmetric and antisymmetric parts. Both tridiagonal matrices have off-diagonal entries $-1$ next to the main diagonal.
+
+| Part | Diagonal before the last pair | Last pair | Determinant | First row and column deleted |
+| --- | --- | --- | --- | --- |
+| Symmetric | $(3,3)$ repeated $m-1$ times | $(3,2)$ | $D_m^+$ | $E_m^+$ |
+| Antisymmetric | $(3,5)$ repeated $m-1$ times | $(3,4)$ | $D_m^-$ | $E_m^-$ |
+
+The values across a rung agree in the symmetric part and have opposite signs in the antisymmetric part. Each rung therefore adds $0$ or $2$ to the respective diagonal. The terminal vertices have one fewer neighbor along their side.
+
+> [!info] An arm’s contribution to the rooted forest count
+> **Proposition.** Suppress the subscript $m$ on the four determinants in the table and write $A_m^{\ast}$ for twice the contribution of the arm. The star distinguishes the number from the straight chain $A_m$. Then
+>
+> $$
+> \begin{aligned}
+> A_m^{\ast}&=2U_m\\
+> &=(8D^+-7E^+)D^-\\
+> &\quad+ (2E^+-3D^+)E^-
+> \end{aligned}
+> \tag{6}
+> $$
+>
+> In particular, $f_0-P_{G_{m,k}}(1)=A_m^{\ast}A_k^{\ast}/4$. Each of $D_m^+,E_m^+$ satisfies the first recurrence below, and each of $D_m^-,E_m^-$ satisfies the second.
+>
+> $$
+> \begin{aligned}
+> x_{m+2}&=7x_{m+1}-x_m\\
+> y_{m+2}&=13y_{m+1}-y_m
+> \end{aligned}
+> \tag{7}
+> $$
+
+> [!note]- Derivation of (6) and (7)
+> **Proof.** Keep the seam edge in the central core as in the proof of Theorem 2.
+>
+> 1. In the orthonormal directions $(1,\pm1)/\sqrt2$, the first diagonal entry of the inverse interior block is $E^\pm/D^\pm$ by the cofactor formula. Including the incident longitudinal edge gives the seam contribution $1-E^\pm/D^\pm$ in each direction. Thus in the notation of (5), at $z=1$,
+>
+>    $$
+>    \begin{gathered}
+>    D_m(1)=D^+D^-\\
+>    2h=1-E^+/D^+\\
+>    2g=1-E^-/D^-
+>    \end{gathered}
+>    $$
+>
+>    Substitution in $2D_m(1)\Phi_1(h,g)$ gives the right-hand side of (6). For a nonzero boundary value the minimum energy is positive. The sum of squares on the interior vertices can vanish only if their values are all zero, in which case the incident longitudinal edge contributes positive energy. Hence $h,g>0$. By (5) the loss for two equal arms is the square of $D_m(1)\Phi_1(h,g)$. By (3) the same square equals $U_m^2$. Both factors are positive, so $A_m^{\ast}=2U_m$.
+>
+> 2. Expand the tridiagonal determinant along the first row. Prepending a diagonal entry $d$ acts on the pair consisting of the determinant and the minor obtained by deleting the first row and column via
+>
+>    $$
+>    \mathbf C(d)=\begin{pmatrix}d&-1\\1&0\end{pmatrix}
+>    $$
+>
+>    Prepend the pair $(3,d)$ with $d=3$ or $5$. The matrix $\mathbf C(3)\mathbf C(d)$ has determinant $1$ and trace $3d-2$. Cayley-Hamilton gives (7). The initial pairs at $m=1$ are $(5,2)$ and $(11,4)$. Continuing backwards gives $(1,1)$ for both signs at $m=0$. These are formal initial values of the recurrences. $\square$
+
+> [!example] The first two arms
+> At $m=1$ we get $A_1^{\ast}=(40-14)11+(4-15)4=242$. At $m=2$ the pairs are $(34,13)$ and $(142,51)$, giving $A_2^{\ast}=21826$. Dividing by two returns $U_1=121$ and $U_2=10913$.
+
+Products of solutions of the first and second recurrences in (7) satisfy a common linear recurrence with four characteristic roots $\alpha^{\pm1}\beta^{\pm1}$ with independent signs, where $\alpha=(7+3\sqrt5)/2$ and $\beta=(13+\sqrt{165})/2$. Multiplying the four linear factors gives the characteristic polynomial of $\mathbf T$ in Lemma 2.
+
+$$
+\lambda^4-91\lambda^3+216\lambda^2-91\lambda+1
+$$
+
+This explains why $U_m$ satisfies the same [[en/Graph Transformations and Gluing/Spectra of Isomers/Weaving SLR Chains and Constant Turns#Numerical specialization and minimality|recurrence (15) as the counts for straight chains]]. The two sequences have different initial values. We now use the same two recurrences for another proof that the ratios in Lemma 2 strictly decrease.
+
+> [!note]- A second proof of strict log-concavity
+> **Proof.** Divide the arm contribution by a geometric progression and estimate the second difference.
+>
+> 1. For either recurrence in (7) with larger root $\gamma$ and initial values $(1,d)$, the solution is
+>
+>    $$
+>    x_m=\frac{(d-\gamma^{-1})\gamma^m+(\gamma-d)\gamma^{-m}}
+>    {\gamma-\gamma^{-1}}
+>    $$
+>
+>    Put $s=\alpha^{-2}$ and $t=\beta^{-2}$. In (6) use $\gamma=\alpha$ with $d=5,2$ and $\gamma=\beta$ with $d=11,4$. This gives
+>
+>    $$
+>    \begin{aligned}
+>    V_m&=\frac{A_m^{\ast}}{(\alpha\beta)^m}\\
+>       &=C_{00}+C_{01}t^m+C_{10}s^m+C_{11}(st)^m
+>    \end{aligned}
+>    $$
+>
+>    Collecting the four coefficients gives
+>
+>    $$
+>    \begin{gathered}
+>    a=\frac{8\sqrt{33}}{33},\quad b=\frac{\sqrt5}{2},\quad c=\frac{7\sqrt{165}}{330}\\
+>    \begin{pmatrix} C_{00}&C_{01}\\ C_{10}&C_{11}\end{pmatrix}
+>    =\begin{pmatrix} a+b+c&-a+b-c\\ -a-b+c&a-b-c\end{pmatrix}
+>    \end{gathered}
+>    $$
+>
+> 2. Comparing squares gives $3/2>a>b>1>c>0$. Hence $C_{01}<0$, $C_{10}<-1$ and $C_{11}<1/2$. Since $0<t<s<1/25$, for $m\ge1$ we have
+>
+>    $$
+>    \begin{aligned}
+>    &V_{m+1}-2V_m+V_{m-1}\\
+>    &\quad=C_{01}(1-t)^2t^{m-1}+C_{10}(1-s)^2s^{m-1}\\
+>    &\qquad+C_{11}(1-st)^2(st)^{m-1}\\
+>    &\quad<\bigl(-(24/25)^2+1/2\bigr)s^{m-1}<0
+>    \end{aligned}
+>    $$
+>
+>    We have $V_0=0$ and $V_m>0$ for $m\ge1$. The arithmetic mean of the neighbors is at least their geometric mean, so $V_m^2>V_{m-1}V_{m+1}$. Multiplication by $(\alpha\beta)^m/2$ preserves this inequality for $U_m$. Thus the ratios $U_{m+1}/U_m$ strictly decrease and the product in (3) grows as the arm lengths approach each other. $\square$
+
 ## How many bends a single number distinguishes
 
 > [!info] Ordering by bend count
@@ -477,5 +602,7 @@ Thus, given $N$, one can use either the moment and $q_2$ or the single number $P
 The factorization (4) and the idea of comparing the straight-arm contributions at $P_G(1)$ arose in PMG work with Dot. Here (4) is derived by Schur complementation, and (1)-(3) follow from the five-coordinate transfer. Bounds for arbitrary surrounding words allow comparison of chains with different bend counts. No claim of scientific priority is made.
 
 The [exact verification](https://github.com/magin67/pmg-notes/blob/v5/checks/isomer-spectra/verify_slr_bends.py) reproduces the polynomial identity (5), the transfer matrices, the inequalities at the vertices and the calculation with minors. Separately, it constructs graphs for all interior words at $2\le N\le7$, for straight chains and all one-bend words at $8\le N\le14$, and for the three words in the last table. This covers 500 words before identifying symmetries. The enumeration provides an independent check of the examples.
+
+The [two-continuant check](https://github.com/magin67/pmg-notes/blob/v5/checks/isomer-spectra/verify_slr_straightening.py) compares (6) and (7) with the straight-step matrix, checks the straight-arm factor at zero and one, evaluates the four coefficients $C_{ij}$ in exact radicals, and compares the losses with direct determinants $\det(\mathbf I_n+\mathbf L_G)$. For $3\le N\le14$ this covers $42$ single-bend positions up to reversal.
 
 For two or more bends it remains to determine when one value recovers their positions and relative directions. Even the exact bend count alone does not provide that information.

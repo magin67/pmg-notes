@@ -1,15 +1,15 @@
 ---
 title: Spectral Differences of SLR Chains
 date: '2026-11-02'
-updated: 2026-11-18
-revision: 4
-translated_revision: 8
+updated: 2026-12-19
+revision: 5
+translated_revision: 9
 status: draft
 text_prepared_by: ChatGPT
 lang: en
 translation_key: isomer-spectra-spectral-differences
 order: 4
-description: 'Exact spectral differences caused by changing seam positions: a rank-two identity, mixed differences, and the first sensitive rooted coefficient.'
+description: "Differences under seam changes, the role of orientation, and growth of rooted forest coefficients when a bend is straightened."
 ---
 
 Russian version: [[ru/Преобразования и сочленения графов/Спектры изомеров/Спектральные разности SLR-цепочек|Спектральные разности SLR-цепочек]].
@@ -17,6 +17,8 @@ Russian version: [[ru/Преобразования и сочленения гр�
 Results, their status, and reading routes: [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers: Results and Open Questions]].
 
 In [[en/Graph Transformations and Gluing/Spectra of Isomers/Two Isomers of Three Hexagons|Two Isomers of Three Hexagons]], moving one seam changed the characteristic polynomial by the square $\chi_{C_5}$. We now consider such a change inside an arbitrary open hexagonal chain. [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Transfer to a New Boundary|Spectral Transfer to a New Boundary]] separates the modified step from the surrounding fragments, while [[en/Graph Transformations and Gluing/Spectra of Isomers/SLR Codes of Hexagonal Chains|SLR Codes of Hexagonal Chains]] fixes the seam endpoint order. This yields a compact formula involving two combinations of boundary coordinates. With several changes, it matters whether they are consecutive and whether a boundary permutation is inserted between steps.
+
+We finish by comparing two operations. Changing one letter can leave all the others fixed. Switching two edges reverses the direction of every later turn. For the latter operation we can determine the sign of the change in every rooted forest coefficient.
 
 > [!note] Origins and scope of the result
 > Transfer computation of determinants, expansion of a difference of products, and the Cayley-Hamilton theorem are classical methods. Transfer determinant formulas appear, for example, in Molinari [1]. Neither their use nor their expression in PMG coordinates establishes scientific priority. Below we derive the specific difference identities from the published hexagon matrices. All statements concern the specified open-chain model.
@@ -423,6 +425,128 @@ $$
 
 Unlike $q^2$, this divisor is common to every pair in the stated class with the same number of cores. Formulas (22)-(24) connect spectral differences with rooted coefficients while preserving the distinction between ordinary and rooted forest data.
 
+## Straightening a bend and reflecting the suffix
+
+Formulas (23) and (24) constrain the difference of two polynomials at either end. What happens to the coefficients in between? For one way of straightening a bend, the sign is determined throughout the interval.
+
+> [!info] How the interior word changes
+> **Definition.** Choose a bend $\alpha\in\{L,R\}$ in the interior word. Write $\ell$ and $r$ for the words on its left and right. Straightening is the operation
+>
+> $$
+> \ell\alpha r\longmapsto\ell S\bar r
+> $$
+>
+> In $\bar r$ interchange L and R, keeping every S and preserving the order of the letters. The initial marker of the full code stays in place.
+
+For $\alpha=L$ the input seam of the central cycle is $(0,1)$ and the output seam is $(2,3)$. Delete edges $\{1,2\}$ and $\{4,5\}$, then add $\{1,4\}$ and $\{2,5\}$. Starting at the input, the new cycle visits $0,1,4,3,2,5$. The output seam is now opposite the input and reads $(3,2)$. Reversing its endpoints changes the direction of every subsequent turn by the [[en/Graph Transformations and Gluing/Spectra of Isomers/SLR Codes of Hexagonal Chains|SLR gluing rule]]. Reflecting the entire construction handles $\alpha=R$.
+
+![The two cut edges before and after the switch and the new cyclic vertex order](images/Two-Edge%20Switch%20in%20an%20SLR%20Chain.svg)
+
+The blue seams and vertex labels stay fixed. Replace the red edges on the left with the green edges on the right. The green lines cross without creating a vertex. The bottom view redraws the switched cycle without a crossing.
+
+> [!example] The same position in a chain of five cores
+> In the interior word LLL, straightening the middle bend gives LSR. Changing only the middle letter with the surroundings held fixed as in (4) gives LSL. Writing $f(u)$ for $P_{G(Su)}(1)$, we get
+>
+> $$
+> \begin{aligned}
+> f(LSR)-f(LLL)&=138\,297\,600\\
+> f(LSL)-f(LLL)&=138\,165\,831
+> \end{aligned}
+> $$
+
+For the sign comparison it is convenient to count forests by their number of components. Since $n=4N+2$ is even, (22) gives
+
+$$
+\begin{aligned}
+Q_G(z)&=\det(z\mathbf I_n+\mathbf L_G)\\
+&=\chi_G(-z)=z^nP_G(1/z)\\
+&=\sum_{j=0}^{n-1}p_j(G)z^{n-j}
+\end{aligned}
+$$
+
+[Yang and Klein, Theorems 2.3 and 3.1, Fig. 4](https://doi.org/10.1016/j.dam.2014.05.014) use a two-edge switch to compare Kirchhoff indices. In a connected graph the product of the nonzero eigenvalues is $n\tau$. By the formula for the [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Distinguishability of SLR Chains#Related results in the literature|Kirchhoff index]], $p_{n-2}=n\tau\sum_{i=2}^n\lambda_i^{-1}=\tau Kf(G)$. At fixed $\tau$ this accounts for one coefficient. The following proof for the whole polynomial arose in PMG work with Dot. No claim of scientific priority is made.
+
+Consider the L bend in the figure. Removing the red edges leaves two components because nonadjacent cores have no common vertices. Take $(u,v,w)=(1,5,0)$ on the left and $(u,v,w)=(2,4,3)$ on the right. In each part $u,v$ are boundary vertices, $w$ is their common neighbor, and $t$ is the other neighbor of $u$ within the arm. Let $\mathbf H(z)$ be the principal block of $z\mathbf I_n+\mathbf L_G$ on the interior vertices of this part. Degrees are those of the full graph. Each part supplies a factor
+
+$$
+R(z)=\det\mathbf H(z)\,(\mathbf H(z)^{-1}\mathbf 1)_t
+$$
+
+> [!info] Which forest coefficients increase
+> **Theorem.** Let $G$ and $G'$ be the graphs before and after a single straightening. Then
+>
+> $$
+> \begin{aligned}
+> p_j(G')&>p_j(G) &&(4\le j\le n-2)\\
+> p_j(G')&=p_j(G) &&(j=0,1,2,3,n-1)
+> \end{aligned}
+> \tag{25}
+> $$
+>
+> The coefficients of $Q_{G'}-Q_G$ are strictly positive precisely at degrees $2$ through $n-4$. All its other coefficients vanish.
+>
+> With one factor from each side of the cut, the difference is
+>
+> $$
+> Q_{G'}(z)-Q_G(z)=z^2R_1(z)R_2(z)
+> \tag{26}
+> $$
+
+> [!note]- Proof of (26) and the theorem
+> **Proof.** First take $z>0$. Once denominators are cleared, the polynomial identity holds for all $z$.
+>
+> 1. **One side of the cut.** Let $\mathbf X$ be the Schur complement on the left pair $(u,v)$ and put $\mathbf T=\mathbf H(z)^{-1}$. Before elimination the diagonal entries are $z+3,z+2$, and the coupling columns to interior vertices are $-(e_w+e_t),-e_w$. Thus
+>
+>    $$
+>    \begin{aligned}
+>    \Delta_X&=X_{uu}-X_{vv}\\
+>    &=1-2T_{tw}-T_{tt}\\
+>    &=z(\mathbf T\mathbf1)_t
+>    \end{aligned}
+>    $$
+>
+>    For the last line, multiply $\mathbf H(z)\mathbf1=z\mathbf1+2e_w+e_t$ by $\mathbf T$ and take coordinate $t$. The right block $\mathbf Y$ gives $\Delta_Y$ in the same way.
+>
+> 2. **Four boundary vertices.** In the remaining matrix
+>
+>    $$
+>    \mathbf M(\mathbf P)=
+>    \begin{pmatrix}
+>    \mathbf X&-\mathbf P\\
+>    -\mathbf P^{\mathsf T}&\mathbf Y
+>    \end{pmatrix}
+>    $$
+>
+>    we have $\mathbf P=\mathbf I_2$ before the switch and $\mathbf P=\begin{pmatrix}0&1\\1&0\end{pmatrix}$ afterwards. Write $\mathbf Z=\mathbf P\mathbf Y^{-1}\mathbf P^{\mathsf T}$. Schur complementation and the two-by-two determinant formula give
+>
+>    $$
+>    \begin{aligned}
+>    \det\mathbf M(\mathbf P)
+>    &=\det\mathbf Y\det(\mathbf X-\mathbf Z)\\
+>    &=\det\mathbf X\det\mathbf Y+1-C
+>    \end{aligned}
+>    $$
+>
+>    Here $C=\operatorname{tr}(\operatorname{adj}(\mathbf X)\mathbf P\operatorname{adj}(\mathbf Y)\mathbf P^{\mathsf T})$, since $\det\mathbf Y\det\mathbf Z=1$. The permutation swaps the diagonal entries of the second factor under the trace and preserves its off-diagonal entries. Thus $C$ decreases by $\Delta_X\Delta_Y$. Restoring the two eliminated determinants gives (26).
+>
+> 3. **Signs of all coefficients.** By Cramer's rule, $R$ is the determinant of $\mathbf H(z)$ with column $t$ replaced by ones. For a block of size $d$ choose the diagonal term $z$ in any $a$ columns other than $t$. The same rows and columns are removed, giving a positive cofactor sign. The contribution to the coefficient of $z^a$ is
+>
+>    $$
+>    \det\mathbf K\,(\mathbf K^{-1}\mathbf1)_t
+>    $$
+>
+>    Here $\mathbf K$ is the remaining principal block of $\mathbf H(0)$ before column replacement. It is positive definite because the graph is connected and values on the nonempty complement are fixed at zero. The solution of $\mathbf Kx=\mathbf1$ is strictly positive. At a nonpositive minimum over the remaining vertices the sum of differences from neighbors would be nonpositive, yet it equals one.
+>
+>    Every $0\le a\le d-1$ is possible. The leading coefficient is one because at $a=d-1$ only the replacement entry in row $t$ survives. The two block sizes sum to $n-4$. Hence (26) has every degree from $2$ through $2+(d_1-1)+(d_2-1)=n-4$. Reading off $p_j$ at $z^{n-j}$ gives (25). In particular $p_4$ increases by one, as in (23). $\square$
+
+> [!info] Extremal chains at a fixed number of cores
+> **Corollary.** Up to isomorphism the straight chain uniquely maximizes each $p_j$ for $4\le j\le n-2$ and $Q_G(z)$ for each $z>0$. In particular it has the largest rooted forest count $P_G(1)$. Any minimizer of any of these quantities has no S in its interior word.
+
+> [!note]- Proof of the corollary
+> **Proof.** Each straightening removes exactly one bend. Repeating the operation yields the straight chain, strictly increasing every indicated quantity at each step. If an interior S occurs, the inverse move $\ell Sr\mapsto\ell L\bar r$ strictly decreases every quantity. For $N=2$ the interior word is empty and there is only one chain. $\square$
+
+The absence of straight steps is a necessary condition for a minimum. For example, LL and LR both have two bends but differ at $z=1$ by (1). For the comparison with fixed surroundings and the recovery of a single bend see the [[en/Graph Transformations and Gluing/Spectra of Isomers/Locating a Bend in an SLR Chain by Counting Rooted Forests#The cost of changing one letter|loss bound for changing one letter]].
+
 ## Exact checks and limits of the conclusion
 
 The [verification program](https://github.com/magin67/pmg-notes/blob/v5/checks/isomer-spectra/verify_spectral_differences.py) constructs graphs from cycles and vertex identifications, without using transfer to construct edges. It performs:
@@ -435,14 +559,17 @@ The [verification program](https://github.com/magin67/pmg-notes/blob/v5/checks/i
 
 The [exact results](https://github.com/magin67/pmg-notes/blob/v5/checks/isomer-spectra/spectral-differences-results.json) include polynomial differences, example edge lists, and values of $P_G(1)$. [Reproduction commands](https://github.com/magin67/pmg-notes/blob/v5/checks/isomer-spectra/README.md) and the drawing program are stored alongside them. These checks require no numerical eigenvalue approximations.
 
-**Proved:** the change formula in an arbitrary context, rank $2$ of the local difference, the expansion of several changes, distinct recurrences for the two boundary conventions, the dependence of $p_4$ on the bend count, and divisibility of every pairwise difference by $\xi^2$. Factorizations for specific pairs are additionally checked using direct Laplacians.
+A [separate straightening check](https://github.com/magin67/pmg-notes/blob/v5/checks/isomer-spectra/verify_slr_straightening.py) covers all $284$ choices of a bend in interior words of lengths $1$ through $4$. Each check compares the switched edges with the graph rebuilt from the new word, then compares the difference of the two Laplacian polynomials with (26) coefficient by coefficient, including zeros.
 
-These results do not establish completeness of spectral data. The bend count can be recovered from the spectrum when $N$ is known, but this note does not recover the entire code. Injectivity of the full marked state at $\xi=-1$ is proved in [[en/Graph Transformations and Gluing/Spectra of Isomers/Rooted Forests and Decoding the Boundary State|Rooted Forests and Decoding the Boundary State]]. Injectivity of the characteristic polynomial and of one value $P_G(1)$ remain two separate questions.
+**Proved:** the change formula in an arbitrary context, rank $2$ of the local difference, the expansion of several changes, distinct recurrences for the two boundary conventions, the dependence of $p_4$ on the bend count, and divisibility of every pairwise difference by $\xi^2$. For straightening with suffix reflection we proved the factorization (26) and the strict inequalities in (25). Factorizations for specific pairs are also checked directly from the graph Laplacians.
+
+These results do not establish completeness of spectral data. The bend count can be recovered from the spectrum when $N$ is known, but this note does not recover the entire code. Injectivity of the full marked state at $\xi=-1$ is proved in [[en/Graph Transformations and Gluing/Spectra of Isomers/Rooted Forests and Decoding the Boundary State|Rooted Forests and Decoding the Boundary State]]. Two separate questions remain for chains with at least two bends. Does the characteristic polynomial determine the graph? Does the single value $P_G(1)$ suffice when the number of cores is known?
 
 Thematic entry points: [[en/Graph Transformations and Gluing/Graph Transformations and Gluing|Graph Transformations and Gluing]]; [[en/Invariants, Decompositions, and Spectra/Invariants, Decompositions, and Spectra|Invariants, Decompositions, and Spectra]].
 
 ## Sources and connections
 
 1. L. G. Molinari. *Determinants of Block Tridiagonal Matrices*. Linear Algebra and its Applications **429** (2008), 2221-2226. [arXiv:0712.0681](https://arxiv.org/abs/0712.0681), [DOI: 10.1016/j.laa.2008.06.015](https://doi.org/10.1016/j.laa.2008.06.015). Classical transfer computation of determinants; this note's specific difference matrices are derived from the hexagon transitions, not taken from that article.
+2. Y. Yang, D. J. Klein. *Comparison theorems on resistance distances and Kirchhoff indices of S, T-isomers*. Discrete Applied Mathematics **175** (2014), 87–93. [DOI: 10.1016/j.dam.2014.05.014](https://doi.org/10.1016/j.dam.2014.05.014).
 
 Supporting notes: [[en/Graph Transformations and Gluing/Spectra of Isomers/Two Isomers of Three Hexagons|Two Isomers of Three Hexagons]], [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Transfer to a New Boundary|Spectral Transfer to a New Boundary]], [[en/Graph Transformations and Gluing/Spectra of Isomers/SLR Codes of Hexagonal Chains|SLR Codes of Hexagonal Chains]], [[en/Polyform Algebra and Combinatorics/Polynomial toponomes/Forest Coefficients and the Laplacian Polynomial|Forest Coefficients and the Laplacian Polynomial]], [[en/Graph Transformations and Gluing/Chains of cores/Why Chain Configuration Preserves Matroid Parameters|Why Chain Configuration Preserves Matroid Parameters]].

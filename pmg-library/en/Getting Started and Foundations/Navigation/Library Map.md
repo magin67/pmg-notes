@@ -1,9 +1,9 @@
 ---
 title: Library Map
 date: 2026-11-11
-updated: 2026-12-18
-revision: 20
-translated_revision: 106
+updated: 2026-12-19
+revision: 21
+translated_revision: 107
 status: published
 text_prepared_by: ChatGPT
 lang: en
@@ -77,7 +77,7 @@ One direction can span several series, and a series can cover several directions
 | С01 | **Chains of cores.** Admissible seams, boundary transfer, matroid invariance, spanning-tree recurrences, closures, and weaving. | [[en/Graph Transformations and Gluing/Chains of cores/Chains of Cores\|Chains of Cores]] |
 | С02 | **Matroid parameters and forest characteristics.** Cycle matroid, forest coefficients, power-sum parameters, edge characteristics, radius, and gluing laws. | [[en/Invariants, Decompositions, and Spectra/Matroid parameters and forest characteristics of graphs/Matroid Parameters and Forest Characteristics of Graphs\|Matroid Parameters and Forest Characteristics of Graphs]] |
 | С03 | **Spectra of paths and cycles.** Eigenmodes, projectors, and the Chebyshev relation between paths and cycles are developed in С07. | [[en/Invariants, Decompositions, and Spectra/Spectra and diagonalization in polyform algebra/Eigenmodes of Paths and Cycles\|Eigenmodes of Paths and Cycles]]<br>[[en/Invariants, Decompositions, and Spectra/Spectra and diagonalization in polyform algebra/Chebyshev Transformations of the Laplacian - From Path to Cycle\|Chebyshev Transformations of the Laplacian: From Path to Cycle]] |
-| С04 | **Spectra of isomers.** SLR classification, spectral transfer, decoding, boundary response, and periodic chains. At a known length the rooted forest count locates a single bend. General scalar distinguishability is open. | [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions\|Spectra of Isomers: Results and Open Questions]] |
+| С04 | **Spectra of isomers.** SLR classification, spectral transfer, decoding, boundary response, and periodic chains. [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Differences of SLR Chains#Straightening a bend and reflecting the suffix\|Straightening with suffix reflection]] increases all rooted forest coefficients $p_j$ for $4\le j\le n-2$. At a known length the rooted forest count [[en/Graph Transformations and Gluing/Spectra of Isomers/Locating a Bend in an SLR Chain by Counting Rooted Forests#Two continuants for a straight arm\|locates a single bend]]. General scalar distinguishability is open. | [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions\|Spectra of Isomers: Results and Open Questions]] |
 | С05 | **Bipartite spectra and mutual projections.** A spectral continuation of Г01. The underlying projections, induced couplings, and shared spanning-tree parameter are developed. | [[en/Resistance Geometry and Duality/Spaces/Couplings Within One Part of a Bipartite Graph\|Couplings Within One Part of a Bipartite Graph]] |
 | С06 | **Metric characteristics and centralities.** Graph and vertex parameters, degree potential, density, compactness, and two forms of vertex removal. A joint series with Г03-Г04. | [[en/Resistance Geometry and Duality/Metric parameters/Metric Parameters of Graphs\|Metric Parameters of Graphs]] |
 | С07 | **Spectra and diagonalization.** Operators, eigenspaces, diagonal grades, duality, reconstruction, cones, and projections. | [[en/Invariants, Decompositions, and Spectra/Spectra and diagonalization in polyform algebra/Spectra and Diagonalization in Polyform Algebra\|Spectra and Diagonalization in Polyform Algebra]] |

@@ -585,5 +585,20 @@
       "Плечи 1 и 3": "Arms 1 and 3",
       "Плечи 2 и 2": "Arms 2 and 2"
     }
+  },
+  {
+    "source": "Двухрёберное переключение в SLR-цепочке.svg",
+    "target": "Two-Edge Switch in an SLR Chain.svg",
+    "labels": {
+      "Двухрёберное переключение в SLR-цепочке": "Two-edge switch in an SLR chain",
+      "Синие швы сохраняются. Рёбра 1–2 и 4–5 заменены на 1–4 и 2–5. Пересечение не является вершиной. После переключения выход читается от 3 к 2.": "The blue seams stay in place. Edges 1–2 and 4–5 become 1–4 and 2–5. The crossing is not a vertex. The output now runs from 3 to 2.",
+      "До переключения": "Before the switch",
+      "После переключения": "After the switch",
+      "Удаляем 1–2 и 4–5": "Remove 1–2 and 4–5",
+      "Добавляем 1–4 и 2–5": "Add 1–4 and 2–5",
+      "Новый обход": "New order",
+      "Вход": "Input",
+      "Выход": "Output"
+    }
   }
 ]
