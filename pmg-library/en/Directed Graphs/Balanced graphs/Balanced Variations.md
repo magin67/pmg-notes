@@ -1,8 +1,8 @@
 ---
 title: Balanced Variations
 date: 2026-10-24
-updated: 2026-12-12
-revision: 5
+updated: 2026-12-19
+revision: 6
 translated_revision: 6
 status: draft
 text_prepared_by: ChatGPT
@@ -25,7 +25,7 @@ Our basic tool is a variation $t[u,v]$ with affine vectors $u,v$. Its square van
 
 ## Conditions for preserving balance
 
-Let $G$ be a loopless balanced graph on fixed vertices $a_1,\ldots,a_n$, $n\ge2$, with arc weights $f_{ij}\ge0$. Use the outgoing convention:
+Let $G$ be a loopless balanced graph on fixed vertices $a_1,\ldots,a_n$, $n\ge2$. Each arc $i\to j$ has weight $f_{ij}\ge0$. We use the outgoing convention.
 
 $$
 L_{ii}=\sum_j f_{ij},\qquad L_{ij}=-f_{ij}\quad(i\ne j)
@@ -47,7 +47,7 @@ $$
 
 A graph with nonnegative weights also requires $f_{ij}+\delta f_{ij}\ge0$. Algebraic balance alone does not ensure this inequality.
 
-Let $V$ be the formal vertex space, $\varepsilon(a_i)=1$ its affine-weight functional, and $W=\ker\varepsilon$. As shown in [[The Bilinear Laplacian of a Balanced Graph]], every $[u,v]$ with $u,v\in W$ has zero row and column sums. Linear combinations automatically satisfy (1); conversely, every matrix with these zero sums has a representation by forms on $W$.
+Let $V$ be the formal vertex space and $\varepsilon$ the affine-weight functional defined by $\varepsilon(a_i)=1$. The space of affine vectors is $W=\ker\varepsilon$. As shown in [[The Bilinear Laplacian of a Balanced Graph]], every $[u,v]$ with $u,v\in W$ has zero row and column sums. Linear combinations of these forms satisfy (1). Conversely, every matrix with these zero sums has a representation by forms on $W$.
 
 This describes all algebraic balanced variations on a fixed vertex set. Graph admissibility depends on the signs of the resulting weights.
 
@@ -66,9 +66,9 @@ Retain $[X,Y][U,V]=[XU,YV]$ and $e=[1,1]$. The exponential $M=\exp L$ uses polyf
 > This is an algebraic identity. A graph interpretation requires nonnegative weights for $L_t$.
 
 > [!note]- Proof
-> **Proof.** Vector exterior self-products vanish, so $H^2=[u\wedge u,v\wedge v]=0$ and $\exp(tH)=e+tH$. Polyform multiplication is commutative and all series are finite, hence $\exp(L+tH)=(\exp L)(\exp tH)$. $\square$
+> **Proof.** The exterior self-products of the vectors $u,v$ vanish, so $H^2=[u\wedge u,v\wedge v]=0$ and $\exp(tH)=e+tH$. Polyform multiplication is commutative and all series are finite, hence $\exp(L+tH)=(\exp L)(\exp tH)$. $\square$
 
-Writing $M_k$ for grade $k$ gives
+Let $M_k$ denote the component of grade $k$. Taking that component in (2) gives
 
 $$
 M_k(t)=M_k+tM_{k-1}H,\qquad k\ge1
@@ -93,7 +93,7 @@ Equation (3) remains valid when $\tau(G)=0$. Division by the original coefficien
 
 ### A matrix check and argument order
 
-Choose reference vertex $a_r$ and basis $b_i=a_i-a_r$, $i\ne r$. Let $\mathbf C=\mathbf L_{\widehat r,\widehat r}$ be the coefficient matrix in this basis, and let $\mathbf u,\mathbf v$ be the coordinate columns of $u,v$. Then
+Choose reference vertex $a_r$ and basis $b_i=a_i-a_r$, $i\ne r$. Let $\mathbf C=\mathbf L_{\widehat r,\widehat r}$ be the coefficient matrix of $L$ in this basis, and let $\mathbf u,\mathbf v$ be the coordinate columns of $u,v$. Then
 
 $$
 \mathbf C_t=\mathbf C+t\mathbf u\mathbf v^{\mathsf T}
@@ -108,7 +108,7 @@ $$
 $$
 
 > [!note]- Independent determinant derivation
-> **Proof.** Factor out $\mathbf C$ and put $\mathbf x=\mathbf C^{-1}\mathbf u$. In the column expansion of $\det(\mathbf I+t\mathbf x\mathbf v^{\mathsf T})$, selecting two or more update columns gives zero because they are proportional to $\mathbf x$. The constant term is $1$ and the linear terms sum to $t\sum_i v_i x_i$. Thus
+> **Proof.** Factor out $\mathbf C$ and put $\mathbf x=\mathbf C^{-1}\mathbf u$. In the column expansion of $\det(\mathbf I+t\mathbf x\mathbf v^{\mathsf T})$, selecting two or more update columns gives zero because they are proportional to $\mathbf x$. The term of degree $0$ is $1$, and the terms of degree $1$ sum to $t\sum_i v_i x_i$. Thus
 >
 > $$
 > \det(\mathbf C+t\mathbf u\mathbf v^{\mathsf T})
@@ -181,9 +181,9 @@ $$
 \tag{5}
 $$
 
-Independently, consider trees toward $a$. Arcs $c\to a$ and $d\to b$ are forced. Choosing $b\to d$ would create a cycle, leaving $b\to c$ of weight $t$. For $t>0$, there is exactly one tree, $d\to b\to c\to a$, of weight $t$; it disappears at $t=0$.
+Independently, consider trees toward $a$. Arcs $c\to a$ and $d\to b$ are forced. At $b$, choosing $b\to d$ would create a cycle, leaving $b\to c$ of weight $t$. For $t>0$, there is exactly one tree, $d\to b\to c\to a$, of weight $t$. It disappears at $t=0$.
 
-The graph is disconnected at $t=0$ and connected for $t>0$; the highest nonzero exponential grade rises from $2$ to $3$. At the endpoints these are [[Balanced Graphs and Spanning-Tree Potentials#Degree-one balanced graphs and permutations|derangement digraphs]]. At intermediate values, $a,b$ each have two outgoing arcs, although outgoing weight stays $1$. In the gift model, the endpoint operation exchanges two donors' recipients.
+The graph is disconnected at $t=0$ and connected for $t>0$. The highest nonzero grade of the exponential rises from $2$ to $3$. At the endpoints these are [[Balanced Graphs and Spanning-Tree Potentials#Degree-one balanced graphs and permutations|derangement digraphs]]. At intermediate values, $a,b$ each have two outgoing arcs, although the total outgoing weight at each vertex remains one. In the gift model, the endpoint operation exchanges two donors' recipients.
 
 ## Adding a directed cycle
 
@@ -232,7 +232,7 @@ See [[en/PythonExamples/Example - Balanced Graphs#Adding the reverse directed cy
 
 Suppose $G$ contains $a\to c$ of weight $q>0$. Add a new vertex $b$ and replace the arc by $a\to b\to c$, assigning weight $q$ to both new arcs. No other arc meets $b$.
 
-Vertices $a,c$ retain their incoming and outgoing totals. Both totals at $b$ are $q$, so the new graph $G'$ is balanced.
+Vertices $a$ and $c$ retain their incoming and outgoing totals. Both totals at the new vertex equal $q$, so the resulting graph $G'$ is balanced.
 
 ![[images/Inserting a Vertex into a Directed Arc.svg]]
 
@@ -274,7 +274,7 @@ Multiplication now takes place on $n+1$ vertices. The original $M$ has no grade-
 >
 > If it contains $a\to c$, replace that arc by $a\to b\to c$. The weight is multiplied by $q^2/q=q$.
 >
-> If it does not, add only $b\to c$. This attaches the new vertex and also multiplies the weight by $q$.
+> If the tree omits $a\to c$, add only $b\to c$. This attaches the new vertex and also multiplies the weight by $q$.
 >
 > The correspondence is reversible. Every new tree toward an old root must contain $b\to c$. If $a\to b$ is also present, contract the two-arc path to $a\to c$. Otherwise delete $b$ and its sole tree arc $b\to c$. Tree-weight sums therefore differ by factor $q$. Balance identifies each sum with its graph's common spanning-tree coefficient. $\square$
 
@@ -308,7 +308,7 @@ Here $M$ is the original exponential. The first three rows retain the vertex set
 | --- | --- | --- | --- |
 | Equal addition to opposite arcs | $t[(ab)]^2$ | $e+t[(ab)]^2$ | Both totals at $a,b$ increase by $t$; $\tau(G_t)$ is linear in $t$ |
 | Reassigning two couplings | $t[(ab),(cd)]$ | $e+t[(ab),(cd)]$ | Every incoming and outgoing total is preserved; $\tau(G_t)$ is linear in $t$ |
-| Adding a directed $k$-cycle | $tL_C$ | $\exp(tL_C)$, of degree $k-1$ in $t$ | Both totals at each cycle vertex increase by $t$; $\deg_t\tau(G_t)\le k-1$ |
+| Adding a directed $k$-cycle | $tL_C$ | $\exp(tL_C)$, of degree $k-1$ in $t$ | Both totals at each cycle vertex increase by $t$. The degree of $\tau(G_t)$ is at most $k-1$ |
 | Inserting a vertex into an arc of weight $q$ | $-q[(ab),(bc)]$ | $e-q[(ab),(bc)]$ | Old totals are preserved; both new totals are $q$; $\tau(G')=q\tau(G)$ |
 
 Preserving balance keeps the calculation within boundary forms. The variation determines the complexity of $\exp(\Delta L)$; extracting the top grade gives the spanning-tree change. When the vertex count changes, the space dimension and coefficient-extraction functional must be tracked separately.

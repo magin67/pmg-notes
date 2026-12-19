@@ -3,7 +3,7 @@ title: Two Isomers of Three Hexagons
 date: '2026-11-02'
 updated: 2026-11-18
 revision: 4
-translated_revision: 8
+translated_revision: 9
 status: draft
 text_prepared_by: ChatGPT
 lang: en

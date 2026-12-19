@@ -1,8 +1,8 @@
 ---
 title: One-Way Resistance and Hitting Times
 date: 2026-10-24
-updated: 2026-12-12
-revision: 4
+updated: 2026-12-19
+revision: 5
 translated_revision: 6
 status: draft
 text_prepared_by: ChatGPT
@@ -23,7 +23,7 @@ The algebraic foundation is [[Balanced Variations]]: a bilinear form potential i
 
 ## The one-way resistance form
 
-Let $G$ be a connected loopless balanced graph on $n\ge2$ vertices, with weights $f_{ij}\ge0$. Use the outgoing Laplacian:
+Let $G$ be a connected loopless balanced graph on $n\ge2$ vertices. The arc $i\to j$ has weight $f_{ij}\ge0$. We use the outgoing Laplacian.
 
 $$
 d_i=\sum_jf_{ij},\qquad L_{ii}=d_i,\qquad L_{ij}=-f_{ij}\quad(i\ne j)
@@ -68,7 +68,7 @@ $$
 \qquad \mathbf{Gr}\mathbf1=0,\quad\mathbf1^{\mathsf T}\mathbf{Gr}=0
 $$
 
-The [[Balanced Variations#A matrix check and argument order|determinant formula for the potential]] gives, for affine vectors with coordinate columns $\mathbf u,\mathbf v$,
+The [[Balanced Variations#A matrix check and argument order|determinant formula for the potential]] gives, for affine vectors $u,v$ with coordinate columns $\mathbf u,\mathbf v$,
 
 $$
 \beta(u,v):=P_M([u,v])=u^{\mathrm{out}}\cdot v^{\mathrm{in}}
@@ -169,9 +169,9 @@ Thus $\mathbf r$ is neither skew-symmetric nor generally symmetric. It is itself
 > [!note]- Algebraic positivity and the triangle inequality
 > **Proof.** If $y_j=0$ and $(\mathbf L\mathbf y)_i\ge0$ for $i\ne j$, then $y_i\ge0$. Otherwise, at a negative minimum, every $f_{ik}(y_i-y_k)$ is nonpositive. Their nonnegative sum forces every outgoing neighbor to share the minimum. Strong connectedness propagates it to $j$, contradicting $y_j=0$.
 >
-> Applying this argument to (5) gives $r_{ij}\ge0$. A zero value for $i\ne j$ would give $(\mathbf L\mathbf r_{\cdot j})_i\le0$, contradicting the right side $1/n>0$.
+> Applying this argument to (5) proves that $r_{ij}$ is nonnegative. A zero value for $i\ne j$ would give $(\mathbf L\mathbf r_{\cdot j})_i\le0$, contradicting the right side $1/n>0$.
 >
-> For fixed $j,k$, set $y_i=r_{ij}+r_{jk}-r_{ik}$. Then $y_j=0$ and $\mathbf L\mathbf y=\mathbf e_k-\mathbf e_j$, where $\mathbf e_k$ is coordinate column $k$. Away from $j$, the right side is nonnegative, hence $y_i\ge0$, proving the triangle inequality. The sum formulas follow from (2) and the zero sums of $\mathbf{Gr}$. $\square$
+> For fixed $j,k$, set $y_i=r_{ij}+r_{jk}-r_{ik}$. Then $y_j=0$ and $\mathbf L\mathbf y=\mathbf e_k-\mathbf e_j$, where $\mathbf e_k$ is the corresponding standard basis column. Away from $j$, the right side is nonnegative, hence $y_i\ge0$, proving the triangle inequality. The sum formulas follow from (2) and the zero sums of $\mathbf{Gr}$. $\square$
 
 The full one-way resistance matrix determines the original balanced graph, including directions and weight scale:
 
@@ -181,7 +181,7 @@ $$
 \tag{6}
 $$
 
-It is therefore another representation of the same algebraic data. Pairwise sums alone generally lose directional information.
+The matrix $\mathbf r$ therefore represents the same algebraic data. In general the pairwise sums $r_{ij}+r_{ji}$ alone lose directional information.
 
 ## Why an undirected graph can have unequal one-way resistances
 
@@ -193,7 +193,7 @@ r_{ji}=\frac{R_{ij}+q_i-q_j}{2}
 \tag{7}
 $$
 
-In resistance geometry, $q_i$ is the squared distance from vertex $i$ to the centroid. Different positions relative to that centroid divide the total resistance into unequal shares.
+In resistance geometry, $q_i$ is the squared distance from the vertex to the centroid. Different positions relative to that centroid divide the total resistance into unequal shares.
 
 Symmetry of the potential means $P_M([u,v])=P_M([v,u])$. But $\Phi_{ij}$ and $\Phi_{ji}$ are not obtained merely by exchanging arguments: reversing the pair also changes the target's centered vector. Equation (7) therefore does not contradict metric symmetry.
 

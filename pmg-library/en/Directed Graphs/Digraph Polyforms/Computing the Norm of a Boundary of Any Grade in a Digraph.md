@@ -1,8 +1,8 @@
 ---
 title: Computing the Norm of a Boundary of Any Grade in a Digraph
 date: 2026-11-21
-updated: 2026-12-12
-revision: 2
+updated: 2026-12-19
+revision: 3
 translated_revision: 3
 status: published
 text_prepared_by: ChatGPT
@@ -38,7 +38,7 @@ $$
 > [!note]- Proof by expanding the boundary
 > **Proof.** On the left of $F_i$ stands $x_{j_1}\wedge\cdots\wedge x_{j_k}$. On the right are the successive differences $a_{j_m}-a_{j_{m-1}}$. Replacing each difference by the sum of the original differences up to that position preserves their exterior product and gives the boundary $(a_{j_0}\ldots a_{j_k})$ based at the start. Exchanging two vertices after the start changes both signs. The form is unchanged.
 >
-> Now move $a_i$ to the first position, leaving all other vertices in their original order. The right argument is $(-1)^i(a_0\ldots a_k)$. Move its sign to the left. Summing the left arguments gives
+> For each $i$, move $a_i$ to the first position, leaving all other vertices in their original order. The right argument is $(-1)^i(a_0\ldots a_k)$. Move its sign to the left. Summing the left arguments gives
 >
 > $$
 > \sum_{i=0}^k(-1)^i x_0\wedge\cdots\wedge\widehat{x_i}\wedge\cdots\wedge x_k
@@ -47,7 +47,7 @@ $$
 >
 > A hat omits the indicated factor. Expand the right side. Every term containing $x_0$ twice vanishes. Since $x_j-x_0=a_j-a_0$, the sum on the left equals the common right argument $(a_0\ldots a_k)$. $\square$
 
-For $k=1$ the terms are $\Phi_{ab}$ and $\Phi_{ba}$. For $k=2$ they are $\Phi_{ab}\Phi_{bc}$, $\Phi_{bc}\Phi_{ca}$ and $\Phi_{ca}\Phi_{ab}$. If all vertices are selected, $\sum_{i=0}^k x_i=0$. Substituting $x_0=-\sum_{j=1}^k x_j$ in the expansion makes all signed left arguments equal. Each $F_i$ then equals $1/(k+1)$ times $[(a_0\ldots a_k)]^2$ before any measurement.
+For $k=1$ the terms are $\Phi_{ab}$ and $\Phi_{ba}$. For $k=2$ they are $\Phi_{ab}\Phi_{bc}$, $\Phi_{bc}\Phi_{ca}$ and $\Phi_{ca}\Phi_{ab}$. If all vertices are selected, $\sum_{i=0}^k x_i=0$. Substituting $x_0=-\sum_{j=1}^k x_j$ in the expansion shows that all $k+1$ signed left arguments are equal. Each $F_i$ then equals $1/(k+1)$ times $[(a_0\ldots a_k)]^2$ before any measurement.
 
 ## The full norm from the directed Gram matrix
 
@@ -65,9 +65,9 @@ Consider a digraph with nonnegative weights, its outgoing Laplacian and metric p
 > From the one-way resistance table $\mathbf r$, each Gram entry is $-\mathbf u_q^{\mathsf T}\mathbf r\,\mathbf u_p$. The column for the first argument goes on the right and the transpose for the second goes on the left. [[en/Directed Graphs/Digraph Polyforms/Computing the Directed Scalar Product of Two Vectors in a Digraph#Computing the product from the resistance table|Computing the product from the resistance table]]
 
 > [!note]- Proof by extracting a coefficient
-> **Proof.** The sum follows from the form identity and linearity of $P_M^\Sigma$. For the determinant choose left and right vectors independently. Assemble the zero-sum columns $u_p,v_p$ in $\mathbf U,\mathbf V$ and put $\mathbf D=\operatorname{diag}(t_1,\ldots,t_k)$. Let $S(\mathbf t)$ be the sum of the principal minors of order $n-1$ of $\mathbf L+\mathbf U\mathbf D\mathbf V^{\mathsf T}$. The perturbed exponential equals $M\prod_p(e+t_p[u_p,v_p])$. Each factor is linear in its parameter because repeating $u_p$ in an exterior product gives zero. Hence the coefficient of $t_1\cdots t_k$ in $S(\mathbf t)/S$ is $P_M^\Sigma(\prod_p[u_p,v_p])$.
+> **Proof.** The sum follows from the form identity and linearity of $P_M^\Sigma$. For the determinant choose left and right vectors independently. Take $u_p,v_p$ in the zero-sum space $W$. Assemble their coordinate columns in $\mathbf U,\mathbf V$ and put $\mathbf D=\operatorname{diag}(t_1,\ldots,t_k)$. Let $S(\mathbf t)$ be the sum of the principal minors of order $n-1$ of $\mathbf L+\mathbf U\mathbf D\mathbf V^{\mathsf T}$. The perturbed exponential equals $M\prod_p(e+t_p[u_p,v_p])$, where $e$ is the unit form. Each factor is linear in $t_p$ because repeating $u_p$ in an exterior product gives zero. Hence the coefficient of $t_1\cdots t_k$ in $S(\mathbf t)/S$ is $P_M^\Sigma(\prod_p[u_p,v_p])$.
 >
-> On the zero-sum space $W$, the matrix $\mathbf K=\mathbf J\mathbf L$ is invertible with determinant $S$. Here $\mathbf J$ is orthogonal projection onto $W$. The perturbation is already centered, so $S(\mathbf t)$ is the determinant on $W$ after adding $\mathbf U\mathbf D\mathbf V^{\mathsf T}$. Write $\mathbf B$ for the inverse of $\mathbf K$ on $W$. Sylvester's determinant identity gives
+> On the zero-sum space $W$, the matrix $\mathbf K=\mathbf J\mathbf L$ is invertible with determinant $S$. Here $\mathbf J$ is orthogonal projection onto $W$. The perturbation is already centered, so $S(\mathbf t)$ is the same determinant after adding $\mathbf U\mathbf D\mathbf V^{\mathsf T}$. Write $\mathbf B$ for the inverse of $\mathbf K$ on $W$. Sylvester's determinant identity gives
 >
 > $$
 > \frac{S(\mathbf t)}{S}=\det(\mathbf I_k+\mathbf D\mathbf V^{\mathsf T}\mathbf B\mathbf U)
@@ -97,9 +97,9 @@ Fix vertices $a,b,c,d$ and measure the grade-three boundary $(abcd)$. Begin with
 | $abcda$ | $1/4$ | $1/4$ | $1/4$ | $1/4$ | $1$ |
 | $abcdea$ | $1/5$ | $1/5$ | $1/5$ | $2/5$ | $1$ |
 
-Why does the numerator double at $d$? In a unit cycle on $n$ vertices, $r_{ij}$ is the number of arcs from $i$ to $j$ along the cycle divided by $n$. List the four marked vertices along the cycle as $b_0,b_1,b_2,b_3$, beginning at the start to be measured. Let $\ell_j$ count arcs from $b_j$ to the next marked vertex. The four lengths sum to $n$. [[en/Directed Graphs/Balanced graphs/One-Way Resistance and Hitting Times#Markov interpretation|Markov interpretation]]
+Why does the numerator double at $d$? In a unit cycle on $n$ vertices, $r_{ij}$ is the number of arcs from $i$ to $j$ along the cycle divided by $n$. List the four marked vertices along the cycle as $b_0,b_1,b_2,b_3$, beginning at the start to be measured. Let $\ell_j$ count arcs from $b_j$ to the next marked vertex. The four lengths $\ell_j$ sum to $n$. [[en/Directed Graphs/Balanced graphs/One-Way Resistance and Hitting Times#Markov interpretation|Markov interpretation]]
 
-In the product of the three side forms the left arguments are the centroid vectors to $b_1,b_2,b_3$, and the right arguments are successive differences. The rows of the cycle resistance table are cyclic shifts with the same mean, so the centroid correction cancels when subtracting two rows. The entry for target $b_i$ and column $b_j-b_{j-1}$ is $r(b_{j-1},b_i)-r(b_j,b_i)$, where $r(p,q)$ is the resistance from $p$ to $q$. For a target different from the start of this segment the difference is $\ell_{j-1}/n$. When the target is $b_{j-1}$ the first resistance is zero and the second path follows the rest of the cycle. The entry becomes $\ell_{j-1}/n-1$. By the mixed determinant formula the contribution from $b_0$ is
+In the product of the three side forms the left arguments are the centroid vectors to $b_1,b_2,b_3$, and the right arguments are successive differences. The rows of the cycle resistance table are cyclic shifts with the same mean, so the centroid correction cancels when subtracting two rows. The entry for target $b_i$ and column $b_j-b_{j-1}$ is $r(b_{j-1},b_i)-r(b_j,b_i)$, where $r(p,q)$ is the resistance from $p$ to $q$. For a target different from the start of this segment the difference is $\ell_{j-1}/n$. When the target is $b_{j-1}$ the first resistance is zero and the path from $b_j$ to the target follows the rest of the cycle. The entry becomes $\ell_{j-1}/n-1$. By the mixed determinant formula the contribution from $b_0$ is
 
 $$
 \det\begin{pmatrix}
@@ -110,7 +110,7 @@ $$
 =\frac{\ell_0}{n}
 $$
 
-Subtract the third row from the first two and expand along the first column. For start $d$ the first segment has length 1 in the four-cycle and length 2 in the five-cycle. This gives $1/4$ and $2/5$ in the table.
+Subtract the third row from the first two and expand along the first column. For start $d$ the first segment has length $1$ in the four-cycle and length $2$ in the five-cycle. This gives $1/4$ and $2/5$ in the table.
 
 For a direct check of the full norm, the resistance table of either cycle gives the same Gram matrix for $b-a,c-a,d-a$,
 
@@ -118,7 +118,7 @@ $$
 \begin{pmatrix}1&0&0\\1&1&0\\1&1&1\end{pmatrix}
 $$
 
-Its determinant is 1, the sum of the four contributions. Direct multiplication by each cycle polyform independently gives the table entries. The calculation also applies with zero individual rooted potentials. In the unit path $a\to b\to c\to d$ only $d$ can be the root, so $S=1$. Multiplying $[(abcd)]^2$ by any of the four vertex forms gives top coefficient 1. The full norm is 4, and since all vertices are selected each start contributes 1.
+Its determinant is $1$, the sum of the four contributions. Direct multiplication by each cycle polyform independently gives the table entries. The calculation also applies with zero individual rooted potentials. In the unit path $a\to b\to c\to d$ only $d$ can be the root, so $S=1$. Multiplying $[(abcd)]^2$ by any of the four vertex forms gives top coefficient $1$. The full norm is $4$. Since all vertices are selected, each start contributes $1$.
 
 ## Starting vertex and orientation
 

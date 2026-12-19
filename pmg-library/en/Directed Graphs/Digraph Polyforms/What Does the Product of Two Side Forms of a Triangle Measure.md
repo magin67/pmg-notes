@@ -1,8 +1,8 @@
 ---
 title: What Does the Product of Two Side Forms of a Triangle Measure?
 date: 2026-11-21
-updated: 2026-11-21
-revision: 1
+updated: 2026-12-19
+revision: 2
 translated_revision: 3
 status: published
 text_prepared_by: ChatGPT
@@ -12,11 +12,11 @@ order: 7
 description: Three products of side forms give the quadratic boundary form. Directed three- and four-cycles illustrate the Gram determinant and the choice of start.
 ---
 
-Take two successive sides of the triangular boundary $(abc)$, starting in turn at $a,b,c$. The three products add to $[(abc)]^2$ **before a metric is chosen**. Linearity then expresses the full norm as a sum of three contributions. A second calculation uses a separate fact. The coefficient of a product of two parameters in a sum of minors equals the Gram determinant of the boundary vectors. What does each contribution remember about the traversal?
+Multiply the forms of two successive sides of the triangular boundary $(abc)$, starting in turn at $a$, $b$ and $c$. The three products add to $[(abc)]^2$ **before a metric is chosen**. Linearity then expresses the full norm as a sum of three contributions. A second calculation uses a separate fact. The coefficient of a product of two parameters in a sum of minors equals the Gram determinant of the boundary vectors. What does each contribution remember about the traversal?
 
 ## Three starts give one boundary form
 
-Choose $a,b,c$ from $n\ge3$ vertices. Write $x_j$ for the vector from the centroid of **all** $n$ vertices to $j$. The form measuring $(ab)$ is $\Phi_{ab}=[x_b,b-a]$. It exists even in the absence of an arc $a\to b$. Multiplication takes exterior products separately in the two arguments. For example,
+Choose $a,b,c$ from $n\ge3$ vertices. For each vertex $j$, write $x_j$ for the vector from the centroid of **all** $n$ vertices to $j$. The form measuring $(ab)$ is $\Phi_{ab}=[x_b,b-a]$. It exists even in the absence of an arc $a\to b$. Multiplication takes exterior products separately in the two arguments. For example,
 
 $$
 \Phi_{ab}\Phi_{bc}
@@ -49,7 +49,7 @@ Reversing the traversal while keeping $a$ first changes $abc$ to $acb$. The left
 
 ## Two ways to compute the full norm
 
-Let $M=\exp L$ be the metric polyform and $S=\sum_k\tau_k>0$ the total rooted potential. For each root $a_k$ multiply $MF$ by $[a_k]^2$. Sum the coefficients of $[a_1\wedge\cdots\wedge a_n]^2$ and divide by $S$ to obtain the linear functional $P_M^\Sigma$. The form identity also holds at $S=0$. Its numerical evaluation here requires $S>0$. [[en/Directed Graphs/Digraph Polyforms/How to Normalize One-Way Resistance in an Unbalanced Digraph#One rule for every pair|One rule for every pair]]
+Let $M=\exp L$ be the metric polyform and $S=\sum_k\tau_k>0$ the total rooted potential. To measure a form $F$, multiply $MF$ by $[a_k]^2$ for each root $a_k$. Sum the coefficients of $[a_1\wedge\cdots\wedge a_n]^2$ and divide by $S$ to obtain the linear functional $P_M^\Sigma$. The form identity also holds at $S=0$. Numerical evaluation requires the positive total assumed above. [[en/Directed Graphs/Digraph Polyforms/How to Normalize One-Way Resistance in an Unbalanced Digraph#One rule for every pair|One rule for every pair]]
 
 > [!info] Full norm from side forms and from the Gram matrix
 > **Proposition.** Put $u=b-a$, $v=c-a$ and let $\beta(u,v)=P_M^\Sigma([u,v])$ be the directed scalar product. For $R_{abc}=P_M^\Sigma([(abc)]^2)$ we have
@@ -65,7 +65,7 @@ Let $M=\exp L$ be the metric polyform and $S=\sum_k\tau_k>0$ the total rooted po
 > Both argument orders occur in the Gram matrix. They can be computed from the one-way resistance table. [[en/Directed Graphs/Digraph Polyforms/Computing the Directed Scalar Product of Two Vectors in a Digraph#Computing the product from the resistance table|Computing the product from the resistance table]]
 
 > [!note]- Why the determinant gives the norm in an unbalanced digraph
-> **Proof.** The first equality follows by linearity. For the second, assemble the coordinate columns of $u,v$ in $\mathbf U=(\mathbf u,\mathbf v)$. Add $s\mathbf u\mathbf u^{\mathsf T}+t\mathbf v\mathbf v^{\mathsf T}$ to the Laplacian. Let $S(s,t)$ be the sum of the resulting principal minors of order $n-1$. The perturbed exponential is $M(e+s[u]^2)(e+t[v]^2)$, where $e$ is the unit. Hence the coefficient of $st$ in $S(s,t)/S$ is $P_M^\Sigma([u]^2[v]^2)=R_{abc}$.
+> **Proof.** The first equality follows by linearity of $P_M^\Sigma$. For the second, let $\mathbf u,\mathbf v$ be the coordinate columns of $u,v$ and set $\mathbf U=(\mathbf u,\mathbf v)$. Add $s\mathbf u\mathbf u^{\mathsf T}+t\mathbf v\mathbf v^{\mathsf T}$ to the Laplacian. Let $S(s,t)$ be the sum of the resulting principal minors of order $n-1$. The perturbed exponential is $M(e+s[u]^2)(e+t[v]^2)$, where $e$ is the unit. Hence the coefficient of $st$ in $S(s,t)/S$ is $P_M^\Sigma([u]^2[v]^2)=R_{abc}$.
 >
 > On the zero-sum space $W$ the centered Laplacian $\mathbf K=\mathbf J\mathbf L$ is invertible and $\det(\mathbf K|_W)=S$. Here $\mathbf J$ is orthogonal projection onto $W$. Both perturbations are centered, so $S(s,t)$ is likewise the perturbed determinant on $W$. With $\mathbf B$ the inverse on $W$, the identity $\det(\mathbf I+\mathbf A\mathbf C)=\det(\mathbf I+\mathbf C\mathbf A)$ gives
 >
@@ -97,7 +97,7 @@ Measure the same $(abc)$ in the unit cycle $a\to b\to c\to d\to a$. Although the
 
 ![Starting-vertex contributions in unit directed three- and four-cycles](./images/triangle-in-directed-cycles-en.svg)
 
-*Fig. 1. The arrows are unit arcs. Fractions by the vertices give the contributions from the indicated starts. Both graphs measure the same triangle. The dashed side in the four-cycle joins $a$ and $c$.*
+*Fig. 1. The arrows are unit arcs. Fractions by the vertices give the contributions from the indicated starts. The same triple $a,b,c$ is measured in both graphs. The dashed line on the right closes the triangle.*
 
 | Starting vertex | Forward order | Reverse order from the same start | Contribution in either order |
 | --- | --- | --- | --- |
@@ -105,7 +105,7 @@ Measure the same $(abc)$ in the unit cycle $a\to b\to c\to d\to a$. Although the
 | $b$ | $bca$ | $bac$ | $1/4$ |
 | $c$ | $cab$ | $cba$ | $1/2$ |
 
-Why does the last row give one half? Multiply by the cycle polyform. Before multiplication by the root form we need grade 3. The side product already has grade 2, so only $L$ contributes. In its product with $[x_b\wedge x_c,(abc)]$, the arcs $a\to b$ and $b\to c$ vanish on the right. Write $(abcd)=(b-a)\wedge(c-b)\wedge(d-c)$. The arcs $c\to d$ and $d\to a$ give $-(abcd)$ and $(abcd)$ on the right, respectively. Thus
+Why does the last row give one half? Multiply by the cycle polyform. Before multiplication by the root form we need grade 3. The side product already has grade 2, so only $L$ from $M$ contributes. In its product with $[x_b\wedge x_c,(abc)]$, the arcs $a\to b$ and $b\to c$ vanish on the right. Write $(abcd)=(b-a)\wedge(c-b)\wedge(d-c)$. The arcs $c\to d$ and $d\to a$ give $-(abcd)$ and $(abcd)$ on the right, respectively. Thus
 
 $$
 L\Phi_{ab}\Phi_{bc}=[(d-c)\wedge x_b\wedge x_c,(abcd)]
@@ -115,7 +115,7 @@ For start $a$ substitute $x_b\wedge x_c=x_b\wedge(c-b)$ and $4x_b=(b-a)+(b-c)+(b
 
 For start $b$ the left argument is $(d-c)\wedge x_c\wedge(a-c)$. Only $c-b$ survives in $4x_c=(c-a)+(c-b)+(c-d)$, again giving $1/4$. For start $c$ the left argument is $(d-c)\wedge x_a\wedge(b-a)$. Now **two** terms survive in $4x_a=(a-b)+(a-c)+(a-d)$. The difference between $a-c$ and $a-d$ lies along $d-c$, so both contribute $1/4$.
 
-Each root has one unit tree, so $S=4$. Multiplying $[(abcd)]^2$ by any root form gives top coefficient 1. Normalization preserves the coefficients just found and their sum is $1/4+1/4+1/2=1$. As a check, $r_{ij}$ is the directed distance in arcs divided by four. For $(ab),(ac)$ the Gram matrix has rows $(1,0)$ and $(1,1)$ and determinant 1.
+Each root has a single tree of weight $1$, so $S=4$. Multiplying $[(abcd)]^2$ by any root form gives top coefficient 1. Normalization preserves the coefficients just found and their sum is $1/4+1/4+1/2=1$. As a check, $r_{ij}$ is the number of arcs from $i$ to $j$ along the cycle divided by four. For $(ab),(ac)$ the Gram matrix has rows $(1,0)$ and $(1,1)$ and determinant 1.
 
 The difference between $abc$ and $cba$ in the table comes from moving the start from $a$ to $c$. Reversing traversal at the same start preserves its contribution. Splitting the full norm between starts is therefore exact. Finding two distinct areas depending only on the triangle's orientation remains open. The starting-vertex decomposition and determinant rule extend to every grade. [[en/Directed Graphs/Digraph Polyforms/Computing the Norm of a Boundary of Any Grade in a Digraph|Computing the Norm of a Boundary of Any Grade in a Digraph]]
 

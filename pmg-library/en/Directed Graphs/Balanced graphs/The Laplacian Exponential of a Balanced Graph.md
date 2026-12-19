@@ -1,8 +1,8 @@
 ---
 title: The Laplacian Exponential of a Balanced Graph
 date: 2026-10-24
-updated: 2026-12-12
-revision: 5
+updated: 2026-12-19
+revision: 6
 translated_revision: 9
 status: draft
 text_prepared_by: ChatGPT
@@ -85,7 +85,7 @@ A term of (3) is nonzero exactly when each of its two vector collections is line
 
 ### Grouping by vertices
 
-For any element $h$ of affine weight $1$, set
+For any element $h$ of unit affine weight, set
 
 $$
 v_i=\sum_j f_{ij}(a_i-a_j)=\sum_j L_{ij}a_j,\qquad
@@ -105,7 +105,7 @@ $$
 \tag{4}
 $$
 
-There are at most $n-1$ nontrivial factors, regardless of the arc count or cycle decomposition. For a connected balanced graph, $\operatorname{rank}\mathbf L=n-1$, so fewer grade-one bilinear terms cannot represent $L$.
+There are at most $n-1$ nontrivial factors, regardless of the arc count or cycle decomposition. In a connected balanced graph the rank of $\mathbf L$ is $n-1$, so fewer grade-one bilinear terms cannot represent $L$.
 
 Equation (4) reduces the factor count, but its full expansion can still be large. To compute one grade, choose only subsets of the required size; to obtain the top coefficient, a determinant is often preferable. The number of cycles alone does not determine computational effort: unlike a single $[u,v]$, the Laplacian of a whole cycle generally has a nonzero square.
 
@@ -118,7 +118,7 @@ L=\sum_{i,j=1}^d C_{ij}[b_i,b_j],\qquad
 \mathbf C=\mathbf L_{\widehat n,\widehat n}
 $$
 
-The matrix $\mathbf C$ deletes row and column $n$. For increasing indices $I=(i_1<\cdots<i_k)$, write $b_I=b_{i_1}\cdots b_{i_k}$; set $b_\varnothing=1$. The arguments are boundaries: $b_I=(a_n a_{i_1}\ldots a_{i_k})$. The two arguments may use different index sets.
+Deleting row and column $n$ from the Laplacian gives $\mathbf C$. For increasing indices $I=(i_1<\cdots<i_k)$, write $b_I=b_{i_1}\cdots b_{i_k}$. Set $b_\varnothing=1$. The arguments $b_I$ are boundaries since $b_I=(a_n a_{i_1}\ldots a_{i_k})$. The two arguments may use different index sets.
 
 > [!info] Coefficients of the exponential
 > **Theorem.** For an arbitrary matrix $\mathbf C$, without assuming symmetry,
@@ -132,14 +132,14 @@ The matrix $\mathbf C$ deletes row and column $n$. For increasing indices $I=(i_
 > Indices within $I,J$ are increasing; the determinant of the empty matrix is $1$.
 
 > [!note]- Proof of the minor formula
-> **Proof.** Expand $L^k/k!$. A repeated left or right basis vector kills the term. Fix index sets $I,J$. Ordering the left argument by $I$ leaves all bijections from its indices to those of $J$. Permutation signs in the right argument produce $\det\mathbf C_{I,J}$. Each choice occurs in $k!$ factor orders, cancelling the denominator. $\square$
+> **Proof.** Expand $L^k/k!$. A repeated left or right basis vector kills the term. Fix index sets $I,J$. Ordering the left argument by $I$ leaves all bijections from its indices to those of $J$. Permutation signs in the right argument give the determinant of $\mathbf C_{I,J}$. Each choice occurs in $k!$ factor orders, cancelling the denominator. $\square$
 
 Equation (5) is the coordinate form of the known identity that the $k$th exterior power of a bilinear form, divided by $k!$, has order-$k$ minors as coefficients [1, §2.1, equation (16)]. The proof states this identity in PMG notation.
 
 The forms $[b_I,b_J]$ form a basis in grade $k$, so these coefficients are unique. Principal minors multiply quadratic forms $[b_I]^2$; other minors multiply forms with different arguments. For a nonsymmetric Laplacian, the coefficients of $[b_I,b_J]$ and $[b_J,b_I]$ need not agree.
 
 > [!info] Grade components and minors
-> **Corollary.** The highest nonzero grade of the exponential equals $\operatorname{rank}\mathbf L$. Formula (5) is nonzero up to the largest order of a nonzero minor of $\mathbf C$, and the boundary representation gives equal ranks for $\mathbf C$ and $\mathbf L$. If there are $c$ weakly connected components, including isolated vertices, nonnegative weights give
+> **Corollary.** The highest nonzero grade of the exponential equals the rank of $\mathbf L$. Formula (5) is nonzero up to the largest order of a nonzero minor of $\mathbf C$, and the boundary representation gives equal ranks for $\mathbf C$ and $\mathbf L$. If there are $c$ weakly connected components, including isolated vertices, nonnegative weights give
 >
 > $$
 > \deg M=\operatorname{rank}\mathbf L=n-c
@@ -149,7 +149,7 @@ The forms $[b_I,b_J]$ form a basis in grade $k$, so these coefficients are uniqu
 
 ## Expansion over directed forests
 
-To retain individual arcs, use
+To keep the contribution of each arc visible, write
 
 $$
 L=\sum_{i\ne j}E_{ij}(h),\qquad
@@ -196,7 +196,7 @@ Minors and directed forests also appear in Abdesselam's Grassmann approach [3, �
 
 ### The centroid and a reference vertex
 
-For $h=(a_1+\cdots+a_n)/n$, any collection of at most $n-1$ distinct vectors $a_i-h$ is independent. Indeed, in $\sum_{i\in I}t_i(a_i-h)=0$, the coefficient of an omitted vertex is $-\sum_{i\in I}t_i/n$. It forces the coefficient sum to vanish, and then every $t_i=0$. Each forest in $\mathcal F_k$ therefore gives a nonzero term in (6).
+For $h=(a_1+\cdots+a_n)/n$, any collection of at most $n-1$ distinct vectors $a_i-h$ is independent. Indeed, in $\sum_{i\in I}t_i(a_i-h)=0$, the coefficient of an omitted vertex is $-\sum_{i\in I}t_i/n$. Thus the coefficients sum to zero, which in turn forces every $t_i$ to vanish. Each forest in $\mathcal F_k$ therefore gives a nonzero term in (6).
 
 For $h=a_r$, exactly the terms containing an outgoing arc from $a_r$ vanish. The remaining sources give distinct members of the basis $a_i-a_r$, so their terms are nonzero. Thus only forests having $a_r$ as one of their roots remain.
 
@@ -216,14 +216,14 @@ $$
 M_{n-1}=\det\mathbf L_{\widehat n,\widehat n}\,T_n
 $$
 
-All order-$(n-1)$ principal minors of a balanced Laplacian agree. Calling their common value $\tau$ gives
+All principal minors of order $n-1$ of a balanced Laplacian agree. Calling their common value $\tau$ gives
 
 $$
 \boxed{M_{n-1}=\tau T_n,\qquad L^{n-1}=(n-1)!\,\tau T_n}
 \tag{7}
 $$
 
-Connectedness and nonnegative weights imply $\tau>0$. By the directed matrix-tree theorem, it is the sum of weights of spanning trees toward any one fixed vertex. The proof and direction convention appear in [[Balanced Graphs and Spanning-Tree Potentials#The spanning-tree potential of a vertex|the spanning-tree potential note]].
+Connectedness and nonnegative weights imply $\tau>0$. By the directed matrix-tree theorem, $\tau$ is the sum of weights of spanning trees toward any one fixed vertex. The proof and direction convention appear in [[Balanced Graphs and Spanning-Tree Potentials#The spanning-tree potential of a vertex|the spanning-tree potential note]].
 
 ### A tree's contribution for an arbitrary reference element
 
@@ -270,7 +270,7 @@ $$
 L=H_a+H_b,\qquad H_a=[u,u-v],\qquad H_b=[v,v]
 $$
 
-Both $H_a^2$ and $H_b^2$ vanish, while the mixed product is
+The squares $H_a^2,H_b^2$ both vanish. The mixed product is
 
 $$
 H_aH_b=[uv,(u-v)v]=[uv]^2=[(abc)]^2
@@ -354,7 +354,7 @@ $$
 =e+c_{ij}[(a_i a_j)]^2
 $$
 
-Combining every opposite pair recovers
+Combining each pair of opposite arcs recovers the usual factorization for an undirected graph.
 
 $$
 M=\prod_{\{i,j\}\in E(G)}(e+c_{ij}[(a_i a_j)]^2)
@@ -393,7 +393,7 @@ $$
 
 This is exactly $[X,Y][U,V]=[XU,YV]$.
 
-**Terminology.** In [2, §2], elements of $\Lambda^pW\otimes\Lambda^qW$ are called double exterior vectors; double exterior forms use $W^*$ instead. Precisely, our formal forms can be viewed as double forms on the dual space $W^*$. This correspondence needs no metric. The PMG term “form” retains the definition in [[Basic Objects and Operations of Polyform Algebra]].
+**Terminology.** In [2, §2], elements of $\Lambda^pW\otimes\Lambda^qW$ are called double exterior vectors. Double exterior forms replace $W$ by $W^*$. Precisely, our formal forms can be viewed as double forms on the dual space $W^*$. This correspondence needs no metric. The PMG term “form” retains the definition in [[Basic Objects and Operations of Polyform Algebra]].
 
 ### The classical exterior exponential
 
@@ -401,7 +401,7 @@ Belkhirat and Labbi [2, §5, Proposition 5.1] explicitly consider the exponentia
 
 ## What the construction provides
 
-Balance represents $L$ by forms on boundaries. Bilinearity and the commutative product ensure closure and finite exponential factorization. Minors provide coordinates; directed forests explain the arc expansion combinatorially. None requires an initial symmetric/skew-symmetric split.
+Balance lets us represent $L$ by forms on boundaries. Bilinearity and the commutative product ensure closure and finite factorization of the exponential. Minors give its coordinates, and directed forests explain the arc expansion combinatorially. These arguments apply without first splitting $L$ into symmetric and skew-symmetric parts.
 
 Grouping forests by component sizes, reconciling normalizations with the symmetric case, and passing to the Laplacian polynomial are treated in [[Toponomes of Balanced Graphs and Directed Forests]]. Such grouping uses a fixed forest representation and does not define universal multiplication of numerical types.
 

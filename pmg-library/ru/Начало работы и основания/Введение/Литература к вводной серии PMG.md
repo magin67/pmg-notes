@@ -1,8 +1,8 @@
 ---
 title: Литература к вводной серии
 date: 2026-10-07
-updated: 2026-12-12
-revision: 3
+updated: 2026-12-19
+revision: 4
 status: draft
 text_prepared_by: ChatGPT
 translation_key: introductory-reading
@@ -17,7 +17,7 @@ aliases:
 
 [[en/Getting Started and Foundations/Introduction/Further Reading for the PMG Introductory Series|English]]
 
-Нумерация источников зависит от языка списка. Здесь под номером [9] приведена русскоязычная лекция А. Балицкого. Книга Лайонса и Переса имеет номер [10] в этом списке и [9] в английском.
+Нумерация источников зависит от языка списка. Лекция А. Балицкого имеет номер [9] здесь и [10] в английском списке. Книга Лайонса и Переса имеет номер [10] здесь и [9] в английском списке.
 
 ## С чего начать
 

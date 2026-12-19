@@ -1,8 +1,8 @@
 ---
 title: Resistance Geometry and Circulation
 date: 2026-10-24
-updated: 2026-12-12
-revision: 8
+updated: 2026-12-19
+revision: 9
 translated_revision: 10
 status: draft
 text_prepared_by: ChatGPT
@@ -66,7 +66,7 @@ The split (1) serves interpretation. Exponential calculations can still use bili
 Write $\mathbf S=(\mathbf L+\mathbf L^{\mathsf T})/2$ for the symmetrized Laplacian, with weights $(f_{ij}+f_{ji})/2$. Symmetrizing the Laplacian and then inverting it differs from first finding $\mathbf{Gr}$ and taking the symmetric part of its pairing.
 
 > [!info] Positivity of the symmetric part
-> **Theorem.** For a connected balanced graph with nonnegative weights, $g$ is positive definite on $W$. Its vertices therefore have an $(n-1)$-dimensional Euclidean realization with
+> **Theorem.** For a connected balanced graph with nonnegative weights, $g$ is positive definite on $W$. The vertices therefore admit a Euclidean realization of dimension $n-1$ in which
 >
 > $$
 > \boxed{|a_j-a_i|_g^2=R_{ij}=r_{ij}+r_{ji}}
@@ -76,7 +76,7 @@ Write $\mathbf S=(\mathbf L+\mathbf L^{\mathsf T})/2$ for the symmetrized Laplac
 > Linear distance in this realization is $\sqrt{R_{ij}}$.
 
 > [!note]- Proof
-> **Proof.** Set $\mathbf S=(\mathbf L+\mathbf L^{\mathsf T})/2$. Balance makes this the Laplacian of a connected undirected graph with conductances $(f_{ij}+f_{ji})/2$, hence positive definite on zero-sum columns.
+> **Proof.** Set $\mathbf S=(\mathbf L+\mathbf L^{\mathsf T})/2$. By balance this is the Laplacian of a connected undirected graph with conductances $(f_{ij}+f_{ji})/2$. Thus $\mathbf S$ is positive definite on the zero-sum subspace.
 >
 > For a nonzero column $\mathbf u$ in that subspace, put $\mathbf y=\mathbf{Gr}\mathbf u$. Then $\mathbf L\mathbf y=\mathbf u$, $\mathbf y\ne0$, and
 >
@@ -109,7 +109,7 @@ $$
 
 ![[images/Geometry of a Unit Directed 3-Cycle.svg]]
 
-*Left: the original unit-weight cycle. Right: its resistance geometry, an equilateral triangle of side $1$. One-way resistances sum to $1$ along the forward traversal and $2$ along the reverse; their difference $\chi_{abc}=-1$ is invisible in the side lengths. Corresponding mean traversal times are $3$ and $6$.*
+*On the left, each arc of the directed cycle has weight $1$. On the right, the resistance geometry is an equilateral triangle of side length $1$. The one-way resistances sum to $1$ in the forward direction and $2$ in reverse. The side lengths do not reveal the difference $\chi_{abc}=-1$. The corresponding mean traversal times are $3$ and $6$.*
 
 An undirected triangle with conductance $2/3$ on each edge has the same pair resistances $1$, but zero circulation norms. Equal pairwise distances therefore do not determine the full metric evaluation of a balanced graph's bilinear forms.
 
@@ -154,7 +154,7 @@ $$
 >
 > Use $\beta(u,v)=\mathbf v^{\mathsf T}\mathbf C^{-1}\mathbf u$. For $u=b-a$, $v=c-a$, this gives $\beta(u,u)=\beta(v,v)=(p+q)/\tau$, $\beta(u,v)=q/\tau$, and $\beta(v,u)=p/\tau$. Cyclic symmetry makes all pair resistances equal; subtracting the mixed values gives (3). $\square$
 
-At fixed outgoing weight $p+q=1$:
+The table compares pair resistance and circulation norm at a fixed total outgoing weight $p+q=1$.
 
 | Forward weight $p$ | Reverse weight $q$ | Each pair's total resistance | Circulation norm $\chi_{abc}$ |
 | --- | --- | --- | --- |
@@ -219,7 +219,7 @@ In this experiment, $\mathrm{out}$ denotes current excitation $u$, and $\mathrm{
 
 ![[images/Circulation and Response Reciprocity.svg]]
 
-*Both experiments use the same network. First, current enters at $b$ and leaves at $a$, while voltage is measured between $c$ and $a$. The second experiment exchanges the roles of $b,c$. The difference of the measured responses equals $\chi_{abc}$.*
+*Both experiments use the same network. First, current enters at $b$ and leaves at $a$, while voltage is measured between $c$ and $a$. The second experiment exchanges the roles of $b$ and $c$. The difference between the two responses is the circulation norm $\chi_{abc}$.*
 
 Ordinary resistor networks satisfy reciprocity because their Laplacians are symmetric. A nonsymmetric nodal law requires nonreciprocal elements or controlled sources. Electrical models of nonreversible Markov chains with additional elements appear in [2]; their specific circuits must be matched to the chosen nodal law.
 
@@ -240,7 +240,7 @@ Thus normalized differences of the perturbed digraph's rooted potentials reprodu
 
 ## Three-vertex resistance
 
-For three distinct basis vertices, define
+For three distinct basis vertices, define their resistance by
 
 $$
 R_{abc}=P_M([(abc)]^2)
@@ -273,7 +273,7 @@ This is the normalized potential of the quadratic form of a grade-two boundary. 
 > \det\begin{pmatrix}\beta(u,u)&\beta(u,v)\\\beta(v,u)&\beta(v,v)\end{pmatrix}
 > $$
 >
-> Indeed, in $\exp(L+s[u]^2+t[v]^2)=M(e+s[u]^2)(e+t[v]^2)$, extracting the spanning-tree coefficient and then the coefficient of $st$ gives $\tau(M[uv]^2)$. Computing through the reduced Laplacian instead gives $\tau(M)$ times the two-excitation determinant, whose $st$ coefficient is the displayed determinant.
+> Apply the spanning-tree functional $\tau$ to both sides of $\exp(L+s[u]^2+t[v]^2)=M(e+s[u]^2)(e+t[v]^2)$. The coefficient of $st$ is then $\tau(M[uv]^2)$. Computing through the reduced Laplacian instead gives $\tau(M)$ times the two-excitation determinant, whose $st$ coefficient is the displayed determinant.
 >
 > Using $\beta(u,v)=g(u,v)+\gamma(u,v)$ gives
 >

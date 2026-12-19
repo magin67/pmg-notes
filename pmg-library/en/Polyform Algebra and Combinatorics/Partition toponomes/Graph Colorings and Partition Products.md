@@ -1,8 +1,8 @@
 ---
 title: Graph Colorings and Partition Products
 date: 2026-10-22
-updated: 2026-12-12
-revision: 4
+updated: 2026-12-19
+revision: 5
 translated_revision: 5
 status: draft
 text_prepared_by: ChatGPT
@@ -84,7 +84,7 @@ This is an element of the partition algebra. The coefficient of a type is the nu
 
 ### Unit weights
 
-For two one-part factors of weight $1$,
+Multiplying two one-part factors of weight $1$ gives
 
 $$
 (1)*(1)=(1^2)+(2)
@@ -153,7 +153,7 @@ Thus the coefficients of a product of basis partitions can be obtained by enumer
 
 ## Seven possibilities for two edges
 
-For the product of two types $(1^2)$,
+Multiplying two copies of the type $(1^2)$ gives
 
 $$
 \boxed{
@@ -212,7 +212,7 @@ See [[en/PythonExamples/Example - Partition Toponomes#Color classes of two disjo
 
 Fix a palette of $q$ colors. A partition into $r$ nonempty classes requires distinct colors to be assigned to those classes. There are $q(q-1)\cdots(q-r+1)$ assignments when $r\leqslant q$, and none when $r>q$.
 
-For two disjoint edges, this gives:
+The table counts the colorings of two disjoint edges for each possible number of classes.
 
 | Number of classes $r$ | Partitions | Colorings at $q=2$ | Colorings at $q=3$ |
 | --- | ---: | ---: | ---: |
@@ -243,7 +243,7 @@ $$
 
 This is the graph interpretation of the [[The Second-Kind Algebra on Partitions#Powers of the part of weight one and combinatorial potentials|lemma on powers of the part of weight one]]. At $k=0$, both sides equal the unit.
 
-For example, four isolated vertices give
+For example, the partitions of four isolated vertices give
 
 $$
 (1)^4=(1^4)+6(2,1^2)+3(2^2)+4(3,1)+(4)

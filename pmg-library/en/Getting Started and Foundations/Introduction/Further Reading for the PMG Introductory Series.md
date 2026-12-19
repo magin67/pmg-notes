@@ -1,9 +1,9 @@
 ---
 title: Further Reading for the Introductory Series
 date: 2026-10-07
-updated: 2026-12-12
-revision: 3
-translated_revision: 3
+updated: 2026-12-19
+revision: 4
+translated_revision: 4
 status: draft
 text_prepared_by: ChatGPT
 translation_key: introductory-reading
@@ -14,15 +14,15 @@ aliases:
   - "en/Introduction/Further Reading for the PMG Introductory Series"
 ---
 
-This list supplements the ten introductory notes. Sources are grouped into three themes; each entry identifies recommended sections, connections to the notes, and access options. All sources below are in English.
+This list supplements the ten introductory notes. Each entry suggests what to read, which notes it supports and where to find the source. The main reading route uses English texts. An optional Russian lecture is listed as [10].
 
 [[ru/Начало работы и основания/Введение/Литература к вводной серии PMG|Русский]]
 
-Reference numbers are local to each list. The Russian list includes a Russian-language lecture by A. Balitsky as [9], so Lyons and Peres are [10] there and [9] here.
+Reference numbers are local to each list. Lyons and Peres are [9] here and [10] in Russian. Balitsky’s lecture is [10] here and [9] in Russian.
 
 ## Where to start
 
-For a first reading, follow this route:
+For a first reading, choose the topic closest to your question.
 
 1. **The Laplacian and electric networks:** Spielman [3], Chapters 1, 11, and 12. Doyle and Snell [2] provide an introduction through currents and voltages.
 2. **The geometry of effective resistance:** Devriendt [4], Section 2. This requires inner products, Gram matrices, and the pseudoinverse.
@@ -127,6 +127,16 @@ Cambridge University Press, 2016; paperback edition, 2021. These recommendations
 
 A more detailed treatment of electric networks and random spanning trees. Determinantal relations between edge-inclusion events connect tree combinatorics with electrical measurements. This source supports the probability formulas in the notes on lengths, areas and volumes, variation of a single edge, and joint variation of several couplings. The remaining topics can be left for further reading. Prerequisites: linear algebra and probability.
 
+### [10] A. Balitsky. Lindström’s Lemma and Kirchhoff’s Matrix-Tree Theorem
+
+Optional lecture in Russian from the 2022 Algebraic Combinatorics course at the Moscow Institute of Physics and Technology.
+
+[Lecture notes, video and board links](https://balit.ski/mipt2022combialg/lecture2). The page opens with an electrical network example.
+
+In a connected network, the effective resistance between two vertices is a ratio of two Laplacian minors. Read the matrix-tree theorem and its weighted version to see why the denominator counts spanning trees when all conductances are one. In general, each tree contributes the product of its edge conductances.
+
+This gives the combinatorial interpretation used in *Laplacian Exponential*. The discussion of Lindström’s lemma is optional. Readers who prefer an English introduction to the matrix-tree theorem can use Spielman [3], Section 13.4.
+
 ## Relation to the introductory notes
 
 | Note | Sources | Main topic |
@@ -135,14 +145,14 @@ A more detailed treatment of electric networks and random spanning trees. Determ
 | [[Effective Resistance and Graph Geometry]] | [2], [3], [4] | Effective resistance and its Euclidean representation |
 | [[Inner Product of Graph Vectors]] | [3], [4], [8] | Inner products and Gram matrix geometry |
 | [[Laplacian, Green Matrix, and Effective Resistance Matrix]] | [3], [4], [7] | Pseudoinverses, distance matrices, minors |
-| [[From Lengths to Areas and Volumes]] | [3], [7], [8], [9] | Gram determinants, the matrix-tree theorem, joint edge-inclusion probabilities |
-| [[Variation of a Single Edge]] | [2], [3], [5], [6], [9] | Monotonicity, rank-one perturbations, the spanning-tree coefficient, edge probabilities, separating 2-forests |
+| [[From Lengths to Areas and Volumes]] | [3], [7], [8], [9], [10] | Gram determinants, the matrix-tree theorem, joint edge-inclusion probabilities |
+| [[Variation of a Single Edge]] | [2], [3], [5], [6], [9], [10] | Monotonicity, rank-one perturbations, the spanning-tree coefficient, edge probabilities, separating 2-forests |
 | [[Varying several couplings together]] | [5], [6], [7], [8], [9] | Matrix perturbations, determinants, relations between edge-inclusion events |
 | [[Basic Objects and Operations of Polyform Algebra]] | [7], [8] | Exterior algebra, boundaries, and bilinearity of forms |
 | [[Metric of Higher-Grade Objects]] | [4], [7], [8] | Exterior powers and Gram determinants |
-| [[Laplacian Exponential]] | [1], [3], [5], [7], [8] | Forests, spanning trees, exterior algebra, and determinant identities |
+| [[Laplacian Exponential]] | [1], [3], [5], [7], [8], [10] | Forests, spanning trees, exterior algebra, and determinant identities |
 
-In [[Variation of a Single Edge]], the identity $m_{ij}=\tau R_{ij}$ for the weight of separating spanning 2-forests is proved directly by adding a coupling and applying the matrix-tree theorem. Source [3] provides the required background; [9] concerns the probabilistic interpretation of edges.
+In [[Variation of a Single Edge]], the identity $m_{ij}=\tau R_{ij}$ for the weight of separating spanning 2-forests is proved directly by adding a coupling and applying the matrix-tree theorem. Sources [3] and [10] give the background on the matrix-tree theorem. Source [9] explains the probabilistic interpretation of edges.
 
 [[From Lengths to Areas and Volumes]] gives a general proof relating the Cayley-Menger determinant to the Gram determinant. [[Laplacian Exponential]] gives a general proof of the central metric identity.
 
@@ -151,5 +161,5 @@ In [[Variation of a Single Edge]], the identity $m_{ij}=\tau R_{ij}$ for the wei
 >
 > The exponential $\exp L$ in this construction uses the product of forms. Textbook sections on the matrix exponential concern a different operation.
 
-Links and electronic-version information were checked on 7 October 2026. Version and section references for [4] and [9] were rechecked on 8 October 2026. When citing files that are updated periodically, specify the date of the version used.
+Links and electronic versions for [1]–[9] were checked on 7 October 2026. Version and section references for [4] and [9] were rechecked on 8 October 2026. The lecture page for [10] was checked on 19 December 2026. When citing files that are updated periodically, specify the date of the version used.
 

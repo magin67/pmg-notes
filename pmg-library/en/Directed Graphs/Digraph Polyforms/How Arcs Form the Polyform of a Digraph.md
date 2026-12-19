@@ -1,8 +1,8 @@
 ---
 title: How Arcs Form the Polyform of a Digraph
 date: 2026-11-21
-updated: 2026-11-21
-revision: 2
+updated: 2026-12-19
+revision: 3
 translated_revision: 7
 status: published
 text_prepared_by: ChatGPT
@@ -70,7 +70,7 @@ Multiplication takes the exterior product separately in each argument, giving $[
 > M=\exp L=\prod_{(i\to j)\in E(G)}(e+f_{ij}H_{i\to j})
 > $$
 
-Grade $M_k=L^k/k!$ is obtained by choosing the arc term from $k$ factors and $e$ from the rest. The coefficient is the product of the selected weights. In particular $M_0=e$ and $M_1=L$. All differences $a_i-a_j$ belong to the $(n-1)$-dimensional space of zero-sum vectors. The exterior product of $n$ such right arguments vanishes.
+Grade $M_k=L^k/k!$ is obtained by choosing the arc term from $k$ factors and $e$ from the rest. The coefficient is the product of the selected weights. In particular $M_0=e$ and $M_1=L$. All differences $a_i-a_j$ belong to the zero-sum space of dimension $n-1$. The exterior product of $n$ such right arguments vanishes.
 
 ## Three choices in the diagram
 
@@ -97,7 +97,7 @@ Both weights are 1. From either $a$ or $b$, following the arrows leads to $c$. H
 > **Proposition.** The nonzero terms of the arc expansion in grade $M_k$ correspond to spanning forests with $k$ arcs. In each component the arcs point toward its root. An isolated vertex is a rooted tree on one vertex. Each forest occurs once with the product of its arc weights.
 
 > [!note]- Why the conditions suffice
-> **Proof.** A surviving term has distinct tails. Following the unique chosen outgoing arc, if present, must lead to a vertex with no outgoing arc or to a cycle. A cycle would give zero. The endpoints of each chosen arc therefore lead to the same root, and the entire component has one root. In a component of $m$ vertices each of the $m-1$ nonroot vertices has one outgoing arc. A connected graph on $m$ vertices with $m-1$ edges is a tree.
+> **Proof.** A surviving term has distinct tails. Following the unique chosen outgoing arc, if present, must lead to a vertex with no outgoing arc or to a cycle. A cycle would give zero. The endpoints of each chosen arc therefore lead to the same root, and the entire component has one root. In a component of $m$ vertices each of the $m-1$ nonroot vertices has one outgoing arc. The component is connected and has $m-1$ arcs, so it is a tree.
 >
 > Conversely, in a forest directed toward its roots the left arguments are distinct basis vertices. In a linear combination of the edge differences, a leaf coordinate occurs only in the term for its incident edge. If the combination vanishes, that coefficient vanishes. Repeated leaf removal eliminates all coefficients. Both exterior products are therefore nonzero, and the arc set specifies exactly one choice of factors. $\square$
 
@@ -105,7 +105,7 @@ This expansion also holds for unbalanced digraphs and for digraphs without a spa
 
 ## A cycle and an open path in Secret Santa
 
-Partway through a Secret Santa draw, each participant has chosen at most one recipient and has been chosen at most once. The assignments form the digraph of a partial permutation, also called a Laguerre digraph. Consider the state of type $[3,\underline 1]$. Here $3$ denotes the directed 3-cycle and $\underline 1$ the open path of one arc. All arc weights are 1.
+Partway through a Secret Santa draw, each participant has chosen at most one recipient and has been chosen at most once. The assignments form the digraph of a partial permutation, also called a Laguerre digraph. Consider the state of type $[3,\underline 1]$. The first entry denotes a directed three-cycle and the underlined entry an open path of one arc. All arc weights are 1.
 
 $$
 a\to b\to c\to a \qquad x\to y
@@ -117,15 +117,15 @@ The same factor of three appears in the combinatorial potential. Give the four a
 
 ## The result for six arcs
 
-Of the 15 pairs of arcs, three share a tail and three are pairs of opposites. Nine trees remain, three per root. Those rooted at $c$ have $a\wedge b$ on the left when the right argument is $(abc)$. The path $a\to b\to c$ weighs $1\cdot1$, the two direct arcs to $c$ weigh $2\cdot1$, and $b\to a\to c$ weighs $2\cdot2$. The coefficient is $1+2+4=7$. Deleting row and column $c$ of the Laplacian gives the same minor, $3\cdot3-(-1)(-2)=7$.
+Of the 15 pairs of arcs, three share a tail and three are pairs of opposites. Nine trees remain, three per root. For the trees rooted at $c$, the left argument is $a\wedge b$. The path $a\to b\to c$ has weight $1\cdot1$, the two arcs $a\to c$ and $b\to c$ give $2\cdot1$, and the path $b\to a\to c$ gives $2\cdot2$. The coefficient of $[a\wedge b,(abc)]$ is $1+2+4=7$. Deleting row and column $c$ of the Laplacian gives the same value for the principal minor, $3\cdot3-(-1)(-2)=7$.
 
-The trees $b\to a\leftarrow c$, $c\to b\to a$ and $b\to c\to a$ give $2+2+1=5$ at $a$. At $b$, the trees $a\to b\leftarrow c$, $c\to a\to b$ and $a\to c\to b$ give $1+1+2=4$. Higher grades vanish, so the full polyform is
+The trees $b\to a\leftarrow c$, $c\to b\to a$ and $b\to c\to a$ give $2+2+1=5$ at $a$. At $b$, the trees $a\to b\leftarrow c$, $c\to a\to b$ and $a\to c\to b$ give $1+1+2=4$. All grades above the second vanish. Adding the second grade to the unit $e$ and the Laplacian form $L$ gives
 
 $$
 \boxed{M=e+L+[5\,b\wedge c+4\,c\wedge a+7\,a\wedge b,\,(abc)]}
 $$
 
-All nine trees can use the same oriented right argument $(abc)=a\wedge b+b\wedge c+c\wedge a$. The missing vertex in the left argument identifies the root. Multiplication by its vertex form extracts the corresponding coefficient. [[en/Directed Graphs/Digraph Polyforms/Computing a Rooted Spanning-Tree Potential from a Digraph Polyform|Computing a Rooted Spanning-Tree Potential from a Digraph Polyform]]
+All nine trees can use the same oriented right argument $(abc)=a\wedge b+b\wedge c+c\wedge a$. The missing vertex in the left argument identifies the root. Multiplication by its vertex form extracts the corresponding coefficient. For root $b$ see [[en/Directed Graphs/Digraph Polyforms/Computing a Rooted Spanning-Tree Potential from a Digraph Polyform|Computing a Rooted Spanning-Tree Potential from a Digraph Polyform]]
 
 The unit directed cycle gives a direct comparison of the arc form and the measurement form. [[en/Directed Graphs/Digraph Polyforms/The Arc Form and the One-Way Resistance Form|The Arc Form and the One-Way Resistance Form]]
 

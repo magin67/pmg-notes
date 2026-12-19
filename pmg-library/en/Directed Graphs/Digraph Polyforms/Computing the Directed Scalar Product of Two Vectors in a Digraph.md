@@ -1,8 +1,8 @@
 ---
 title: Computing the Directed Scalar Product of Two Vectors in a Digraph
 date: 2026-11-21
-updated: 2026-11-21
-revision: 1
+updated: 2026-12-19
+revision: 2
 translated_revision: 3
 status: published
 text_prepared_by: ChatGPT
@@ -29,7 +29,7 @@ Consider a loopless digraph with nonnegative weights and Laplacian rows indexed 
 >
 > Here $M=\exp L$ denotes the exponential in the polyform algebra. For each root $a_k$ take the coefficient of $[a_1\wedge\cdots\wedge a_n]^2$ in $M[u,v][a_k]^2$. Sum the coefficients and divide by $S$.
 
-The two vectors occupy the two slots of **one** grade-one form. Exchanging roles gives $[v,u]$. Multiplying two segment measurement forms produces a grade-two form, which is used for a triangle. [[en/Directed Graphs/Digraph Polyforms/How to Normalize One-Way Resistance in an Unbalanced Digraph#One rule for every pair|One rule for every pair]]
+The two vectors occupy the two slots of **one** grade-one form. Exchanging roles replaces $[u,v]$ by $[v,u]$. Multiplying two segment measurement forms produces a grade-two form, which is used for a triangle. [[en/Directed Graphs/Digraph Polyforms/How to Normalize One-Way Resistance in an Unbalanced Digraph#One rule for every pair|One rule for every pair]]
 
 Write $x_j$ for the vector from the centroid of all vertices to $a_j$ and $a_{ij}=a_j-a_i$. The ordered-pair form is $\Phi_{ij}=[x_j,a_{ij}]$, giving $r_{ij}=\beta(x_j,a_{ij})$. Using $a_{ij}$ in both slots instead gives the symmetric pair resistance.
 
@@ -51,7 +51,7 @@ The last equality follows from $\Phi_{ij}+\Phi_{ji}=[a_{ij}]^2$. For the same pa
 > Multiply the table on the right by the first vector's column and on the left by the transpose of the second vector's column. Negate the result.
 
 > [!note]- Proof from the ordered-pair forms
-> **Proof.** Let $u_j,v_i$ be the vertex coefficients. Since $\sum_j u_j=\sum_i v_i=0$, they also give $u=\sum_j u_jx_j$ and $v=\sum_i v_ix_i$ in centroid vectors. As $a_{ij}=x_j-x_i$, substitute $r_{ij}=\beta(x_j,x_j)-\beta(x_j,x_i)$ into the matrix product to get
+> **Proof.** Let $u_j,v_i$ be the coefficients of $u,v$ in the vertex basis. Since $\sum_j u_j=\sum_i v_i=0$, they also give $u=\sum_j u_jx_j$ and $v=\sum_i v_ix_i$ in centroid vectors. As $a_{ij}=x_j-x_i$, substitute $r_{ij}=\beta(x_j,x_j)-\beta(x_j,x_i)$ into the matrix product to get
 >
 > $$
 > -\sum_{i,j}v_i r_{ij}u_j
@@ -67,11 +67,11 @@ For a connected balanced graph this is $\mathbf v^{\mathsf T}\mathbf L^+\mathbf 
 
 ![The weighted digraph on a, b and c](./images/weighted-unbalanced-digraph.svg)
 
-*Fig. 1. The arcs $a\to c$ and $b\to a$ have weight 2 and the other four have weight 1. We measure $(ab)$ and $(ac)$ in both orders.*
+*Fig. 1. The arcs $a\to c$ and $b\to a$ have weight $2$ and the other four have weight $1$. We measure $(ab)$ and $(ac)$ in both orders.*
 
 Here $(\tau_a,\tau_b,\tau_c)=(5,4,7)$ and $S=16$. Put $u=b-a$, $v=c-a$. For three vertices only the first grade of $M$, namely $L$, contributes to the top grade of $M[u,v][a_k]^2$. In $L[u,v]$ each arc $i\to j$ contributes $f_{ij}[a_i\wedge u,(a_i-a_j)\wedge v]$.
 
-Write $(abc)=(b-a)\wedge(c-a)$. For $v=c-a$ the arcs between $a$ and $c$ vanish on the right. For $a\to b,b\to a,b\to c,c\to b$ the right factors are respectively $-(abc),(abc),(abc),-(abc)$. With their weights, the left argument becomes $(-a+3b-c)\wedge u$. In the reverse order the arcs between $a$ and $b$ vanish, leaving $(2a+b-2c)\wedge v$. Expanding gives
+Denote the boundary $(b-a)\wedge(c-a)$ by $(abc)$. For $v=c-a$ the arcs between $a$ and $c$ vanish on the right. For the arcs $a\to b$, $b\to a$, $b\to c$ and $c\to b$, the right factors are $-(abc)$, $(abc)$, $(abc)$ and $-(abc)$, respectively. With their weights, the left argument becomes $(-a+3b-c)\wedge u$. In the reverse order the arcs between $a$ and $b$ vanish, leaving $(2a+b-2c)\wedge v$. Expanding gives
 
 $$
 \begin{aligned}
@@ -94,7 +94,7 @@ $$
 \mathbf r=\frac1{16}\begin{pmatrix}0&4&4\\3&0&5\\4&4&0\end{pmatrix}
 $$
 
-Each coordinate column has just two nonzero entries. Since $r_{aa}=0$, each matrix product uses three table entries.
+The coordinate columns of $(ab)$ and $(ac)$ each have just two nonzero entries. Since $r_{aa}=0$, each matrix product uses three table entries.
 
 $$
 \begin{aligned}
@@ -121,7 +121,7 @@ $$
 
 A cyclic change of start preserves both sums. Reversing the traversal exchanges them and gives $\chi_{acb}=-1/8$. Circulation distinguishes traversals in grade one. The norm of the boundary $(abc)$ is a grade-two measurement. [[en/Directed Graphs/Balanced graphs/Resistance Geometry and Circulation#What circulation measures|What circulation measures]]
 
-Polarization guarantees symmetry of $g$. To test positivity, take the path $a\to b\to c$ with weights 1 and 20 and the zero-sum vector $z=-a+3b-2c$. Its only tree ends at $c$ and weighs 20. In $\mathbf L+t\mathbf z\mathbf z^{\mathsf T}$, the principal minors omitting $a,b,c$ are $-40t$, $4t$ and $20+26t$. Their linear coefficients are the root contributions of $[z]^2$. Thus $g(z,z)=\beta(z,z)=(-40+4+26)/20=-1/2$ despite positive arc weights. [[en/Directed Graphs/Digraph Polyforms/How to Normalize One-Way Resistance in an Unbalanced Digraph#Computing the coefficients with minors|Computing the coefficients with minors]]
+Polarization guarantees symmetry of $g$. To test positivity, take the path $a\to b\to c$ with weights $1$ and $20$ and the zero-sum vector $z=-a+3b-2c$. Its only tree is directed toward $c$ and has weight $20$. In $\mathbf L+t\mathbf z\mathbf z^{\mathsf T}$, the principal minors omitting $a,b,c$ are $-40t$, $4t$ and $20+26t$. The coefficients of $t$ are the root contributions of $[z]^2$. Thus $g(z,z)=\beta(z,z)=(-40+4+26)/20=-1/2$ despite positive arc weights. [[en/Directed Graphs/Digraph Polyforms/How to Normalize One-Way Resistance in an Unbalanced Digraph#Computing the coefficients with minors|Computing the coefficients with minors]]
 
 For a triangle, the full directed scalar product gives a Gram determinant. The same boundary norm can be evaluated by summing three products of side forms. [[en/Directed Graphs/Digraph Polyforms/What Does the Product of Two Side Forms of a Triangle Measure|What Does the Product of Two Side Forms of a Triangle Measure?]]
 

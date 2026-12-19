@@ -1,8 +1,8 @@
 ---
 title: The Bilinear Laplacian of a Balanced Graph
 date: 2026-10-24
-updated: 2026-12-12
-revision: 4
+updated: 2026-12-19
+revision: 5
 translated_revision: 6
 status: draft
 text_prepared_by: ChatGPT
@@ -33,7 +33,7 @@ $$
 
 The matrix is $\mathbf L$, its scalar entries are $L_{ij}$, and the polyform is $L$. Connectedness is not needed for these algebraic representations.
 
-The contribution of arc $i\to j$ is
+The contribution of one arc $i\to j$ to the Laplacian form is
 
 $$
 f_{ij}[a_i,a_i-a_j]=f_{ij}[a_i,a_i]-f_{ij}[a_i,a_j]
@@ -50,7 +50,7 @@ This holds for every directed graph of the specified kind, without using balance
 
 ### A short example before centering
 
-Let $a\to b\to c\to a$ be the unit directed cycle. Choose reference element $h=c$ and put $u=a-c$, $v=b-c$. Then
+Give each arc of the directed cycle $a\to b\to c\to a$ weight $1$. Choose reference element $h=c$ and put $u=a-c$, $v=b-c$. Then
 
 $$
 L=[a,a-b]+[b,b-c]+[c,c-a]=[u,u-v]+[v,v]
@@ -106,7 +106,7 @@ $$
 \sum_i x_i=0,\qquad x_i-x_j=a_i-a_j
 $$
 
-The centroid treats all vertices equally without selecting one. Since the original $a_i$ are linearly independent and $n\ge2$, every $x_i$ is nonzero. They span $W$ but are linearly dependent.
+The centroid treats all vertices equally without selecting one. Since the original $a_i$ are linearly independent and $n\ge2$, every $x_i$ is nonzero. The vectors $x_i$ span $W$ but are linearly dependent.
 
 Here $h$ is the linear centroid, an element that need not be a local point. Its norm in the metric extension will be nonzero; the local representative of the Euclidean centroid is defined separately. This distinction is explained in [[The Gram Matrix and Directional Coordinates of a Balanced Graph#The canonical Gram matrix of local vertices|the Gram-matrix construction]].
 
@@ -187,7 +187,9 @@ $$
 v_i=\sum_j f_{ij}(a_i-a_j)=\sum_j L_{ij}a_j
 $$
 
-This is the weighted sum of source-minus-recipient differences for the outgoing arcs. Each $v_i$ belongs to $W$, and balance gives $\sum_i v_i=0$. Grouping the arc terms gives
+Each outgoing arc contributes its weight times the vector from its head back to its tail $a_i$. Each $v_i$ belongs to $W$, and balance gives $\sum_i v_i=0$.
+
+Grouping the terms of (1) by their common tail gives
 
 $$
 \boxed{L=\sum_i[a_i-h,v_i]}
@@ -217,7 +219,7 @@ $$
 L_{rr}=\sum_{i\ne r}\sum_{j\ne r}L_{ij}
 $$
 
-**Remark.** For a connected balanced graph with nonnegative weights, $n-1$ is the smallest number of grade-one terms $[u,v]$. The [[Balanced Graphs and Spanning-Tree Potentials#A balance criterion using spanning-tree potentials|balance criterion]] gives $\operatorname{rank}\mathbf L=n-1$, while one nonzero term has matrix rank $1$. Fewer than $n-1$ terms cannot attain the required rank. This concerns term count, not overall computational complexity.
+**Remark.** For a connected balanced graph with nonnegative weights, $n-1$ is the smallest number of grade-one terms $[u,v]$. The [[Balanced Graphs and Spanning-Tree Potentials#A balance criterion using spanning-tree potentials|balance criterion]] gives $\operatorname{rank}\mathbf L=n-1$, while the matrix of a single nonzero term $[u,v]$ has rank $1$. Fewer than $n-1$ terms cannot attain the required rank. The bound concerns the number of terms. It gives no bound on the overall cost of computing with them.
 
 | Representation | Number of terms | Directly visible data |
 | --- | --- | --- |
@@ -304,7 +306,7 @@ The centered representation uses vectors $(ha_i)=a_i-h$, where $h$ is usually no
 The [[Basic Objects and Operations of Polyform Algebra#Products of simplex boundaries|introductory note]] states the rules for basis vertices. The basic identity remains valid for any elements of unit affine weight, even affinely dependent ones.
 
 > [!info] A boundary through differences of arbitrary elements
-> **Lemma.** If $\varepsilon(h)=\varepsilon(b_i)=1$, then
+> **Lemma.** Let $h,b_1,\ldots,b_k$ be elements, so $\varepsilon(h)=\varepsilon(b_i)=1$. Then
 >
 > $$
 > (hb_1\ldots b_k)=(b_1-h)\cdots(b_k-h)
@@ -395,9 +397,9 @@ Both resulting arguments have grade $2$. They can be expanded in the original ve
 > H^2=[u\wedge u,v\wedge v]=0
 > $$
 
-The wedge signs in self-products distinguish them from quadratic norms. The lemma follows from alternation of the exterior product. It applies to a single grade-one form; an arbitrary sum may have a nonzero square.
+We retain the wedge symbol $\wedge$ to distinguish the exterior product of a vector with itself from its quadratic norm. The lemma follows from the alternating property of the exterior product. It applies to a single form of the indicated type. A sum of such forms can have a nonzero square.
 
-Every individual term of the arc and grouped representations has this form. Their products remain in one bilinear algebra, with grades bounded by $\dim W=n-1$. Factorization of the exponential, its grade components, and their combinatorial meaning are developed in [[The Laplacian Exponential of a Balanced Graph]]. The symmetric construction appears in [[Laplacian Exponential]].
+Every individual term of the arc and grouped representations has this form. Their products remain in one bilinear algebra, with grades bounded by the dimension of $W$, which is $n-1$. Factorization of the exponential, its grade components, and their combinatorial meaning are developed in [[The Laplacian Exponential of a Balanced Graph]]. The symmetric construction appears in [[Laplacian Exponential]].
 
 ## Connections to other notes
 

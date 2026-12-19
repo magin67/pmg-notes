@@ -1,8 +1,8 @@
 ---
 title: Core Specification
 date: 2026-10-09
-updated: 2026-12-12
-revision: 32
+updated: 2026-12-19
+revision: 33
 translated_revision: 32
 status: draft
 text_prepared_by: ChatGPT
@@ -80,9 +80,9 @@ $$
 XY=(-1)^{km}YX
 $$
 
-In particular, $x\wedge x=0$ for $x\in V$. The scalar $1\in\Lambda^0V$ is the identity for the exterior product. A nonzero product of structures of grades $k$ and $m$ has grade $k+m$.
+In particular, $x\wedge x=0$ for $x\in V$. The scalar $1\in\Lambda^0V$ is the identity for the exterior product. For structures of grades $k,m$, the product has grade $k+m$ whenever it is nonzero.
 
-An oriented simplex is written as
+We write the oriented simplex as the following exterior product.
 
 $$
 [a_{i_1}\ldots a_{i_k}]=a_{i_1}\cdots a_{i_k}
@@ -126,13 +126,13 @@ $$
 > =\ker(\partial|_{\Lambda^kV})=\Lambda^kW
 > $$
 >
-> In grade $0$, every scalar is a boundary. In grade $n$, this space is zero.
+> For $k=0$, every scalar is a boundary. For $k=n$, the boundary space is zero.
 
-Thus boundaries form a subalgebra of the exterior algebra. Nonzero boundaries have grades from $0$ to $n-1$. Affine vectors are boundaries of grade $1$.
+Thus boundaries form a subalgebra of the exterior algebra. Nonzero boundaries have grades from $0$ to $n-1$. Affine vectors are boundaries of grade one.
 
 ### Products of simplex boundaries
 
-For elements $p,a_1,\ldots,a_r$,
+For elements $p,a_1,\ldots,a_r$, the boundary can be written as a product of differences.
 
 $$
 (pa_1\ldots a_r)=(a_1-p)\cdots(a_r-p)
@@ -286,7 +286,7 @@ $$
 > \tag{3}
 > $$
 
-This inner product is positive definite on $W$. In the electrical interpretation, when unit current enters at vertex $i$ and leaves at $j$, one has $R_{ij}=\varphi_i-\varphi_j$, where $\varphi_i$ is the electrical potential at vertex $i$.
+This inner product is positive definite on $W$. In the electrical interpretation, let $\varphi_i$ denote the potential at a vertex. When a unit current enters at $i$ and leaves at $j$, the voltage drop is $R_{ij}=\varphi_i-\varphi_j$.
 
 For the centroid $h=n^{-1}\sum_i a_i$, the identity $\mathbf{Gr}\mathbf1=0$ gives
 
@@ -409,7 +409,7 @@ The multiplier $e+c_{ij}[a_{ij}]^2$ is called an edge factor. The form $[a_{ij}]
 
 ### Addition, deletion, and the inverse exponential
 
-For $p=[a_{ij}]^2$, we have $p^2=0$, so
+The quadratic form $p=[a_{ij}]^2$ satisfies $p^2=0$, so
 
 $$
 (e+cp)^{-1}=e-cp,\qquad
@@ -471,7 +471,7 @@ Sources: [[Laplacian Exponential#The exponential in the algebra of forms|the exp
 > \tag{5}
 > $$
 
-The functional is linear. If the grade-$(n-1)$ component is absent, its value is zero. The form $T_n$ is fixed by the original vertex set and is not replaced when passing from $P$ to another polyform or product.
+The functional is linear. Its value is zero when the component of grade $n-1$ is absent. The form $T_n$ is fixed by the original vertex set and is not replaced when passing from $P$ to another polyform or product.
 
 > [!info] The spanning-tree form and coefficient extraction
 > **Proposition.** For a graph's metric polyform,
@@ -978,7 +978,7 @@ The rooted potential $\tau_i$, form potential $u_M(F)$, and electrical potential
 
 ## Polyforms of general digraphs
 
-For a finite loopless digraph on $n\ge2$ vertices take arc weights $f_{ij}\ge0$. Row $i$ of the outgoing Laplacian has $L_{ij}=-f_{ij}$ for $j\ne i$ and $L_{ii}=\sum_j f_{ij}$. A unit arc contributes $H_{i\to j}=[a_i,a_i-a_j]$. Expanding $M=\exp L$ selects forests whose arcs point toward their roots. Write $u_s(F)$ for the coefficient of $[a_1\wedge\cdots\wedge a_n]^2$ in $MF[a_s]^2$. At $F=e$ it equals the principal minor $\tau_s$, the total weight of spanning trees rooted at $s$. This number is positive precisely when every vertex can reach $s$ along positive-weight arcs.
+For a finite loopless digraph on $n\ge2$ vertices take arc weights $f_{ij}\ge0$. Row $i$ of the outgoing Laplacian has $L_{ij}=-f_{ij}$ for $j\ne i$ and $L_{ii}=\sum_j f_{ij}$. A unit arc contributes $H_{i\to j}=[a_i,a_i-a_j]$. Expanding $M=\exp L$ selects forests whose arcs point toward their roots. Write $u_s(F)$ for the coefficient of $[a_1\wedge\cdots\wedge a_n]^2$ in $MF[a_s]^2$. At $F=e$ it equals the principal minor $\tau_s$, the total weight of spanning trees rooted at $s$. The potential $\tau_s$ is positive precisely when every vertex can reach $s$ along positive-weight arcs.
 
 Let $h$ be the centroid of all vertices, $x_j=a_j-h$ and $S=\sum_s\tau_s$. For $S>0$ the series uses the normalization
 
@@ -1462,7 +1462,7 @@ Definitions, proofs, attribution, and reproducible checks: [[Cores, Seams, and A
 | $\{X,Y\}$ | Polar form without a factor of $1/2$ |
 | $1$, $e=[1,1]$ | Identity for exterior structures and the unit form |
 | $XY$ | Exterior product of objects; the exterior self-product is written as $X\wedge X$ |
-| $X\cdot Y$, $X^2=\lVert X\rVert^2$ | Numerical inner product and quadratic norm; $\|X\|$ is the linear norm |
+| $X\cdot Y$, $X^2=\|X\|^2$ | Numerical inner product and quadratic norm. The linear norm is $\|X\|$ |
 | $c_{ij}$, $d_i$ | Conductances and vertex degrees |
 | $G$ | Graph |
 | $L$, $\mathbf L$ | Laplacian polyform and Laplacian matrix |
@@ -1556,6 +1556,7 @@ The ten notes of the [[en/Getting Started and Foundations/Introduction/PMG Intro
 
 | Revision | Date | Content |
 |---|---|---|
+| 33 | 2026-12-19 | Aligned the notation for grades, the linear norm and rooted potentials with Russian revision 32. The definitions are unchanged. |
 | 32 | 2026-12-12 | Added the criterion for resistance symmetrization of balanced graphs. |
 | 31 | 2026-12-12 | Made unit conductances and single counting of shared edges explicit in the chain recurrence. |
 | 30 | 2026-11-21 | Added conditions for normalization, reconstruction and boundary evaluation in general digraphs. |

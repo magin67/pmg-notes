@@ -1,9 +1,9 @@
 ---
 title: Controlled Shunting and Resistance Reconstruction
 date: 2026-11-15
-updated: 2026-11-15
-revision: 1
-translated_revision: 2
+updated: 2026-12-19
+revision: 2
+translated_revision: 3
 status: draft
 text_prepared_by: ChatGPT
 translation_key: electrometry-controlled-shunting
@@ -163,7 +163,7 @@ The off-diagonal entries of $\mathbf G$ account for shunt interactions. When shu
 Consider four electrodes $a,b,m,n$ connected to a single internal node through identical resistances $\alpha>0$. This is a star. When current is applied through $a,b$, the other two electrodes have the same potential, so $T_{ab,mn}=0$ for every $\alpha$.
 
 > [!example] Symmetry preserves invisibility
-> If identical shunts of conductance $t$ are connected across all six electrode pairs, every response on four distinct electrodes remains zero. In contrast, a single shunt across $a,m$ gives
+> If identical shunts of conductance $t$ are connected across all six electrode pairs, every response on four distinct electrodes remains zero. A single shunt between $a$ and $m$ gives
 >
 > $$
 > T_{ab,mn}(t)=\frac{\alpha^2t}{1+2\alpha t}>0
@@ -262,7 +262,7 @@ The [verification script](<data/Verify shunting.py>) uses the same pinned revisi
 
 All numerical data in this note are synthetic. The computation illustrates the proved formulas and their stability under the chosen error model; it does not replace an experiment with soil.
 
-- Kapitanov E. N. **Device for measuring electrical impedance in body parts.** Patent [RU2664633C2](https://patents.google.com/patent/RU2664633C2/ru), published August 21, 2018. The explanation of Fig. 3 gives $R=R_{\mathrm{sh}}(U/U_{\mathrm{sh}}-1)$: a known shunt and a voltage ratio. Separating the contact contribution in the patent relies on its own model and does not automatically extend to an arbitrary medium.
+- Kapitanov E. N. **Device for measuring electrical impedance in body parts.** Patent [RU2664633C2](https://patents.google.com/patent/RU2664633C2/ru), published August 21, 2018. The explanation of Fig. 3 uses a known shunt resistance and a voltage ratio to obtain $R=R_{\text{sh}}(U/U_{\text{sh}}-1)$. Separating the contact contribution in the patent relies on its own model and does not automatically extend to an arbitrary medium.
 - [[One Changing Edge]]: the exact finite variation for one added coupling.
 - [[Two Edges and Joint Variation]]: interacting changes, exponential factors, and the matrix formula for several couplings.
 - [[Resistance Variations in Graphs and Continuous Media]]: electrode response after eliminating internal vertices.

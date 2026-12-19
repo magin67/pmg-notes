@@ -1,8 +1,8 @@
 ---
 title: Digraph Polyforms
 date: 2026-11-21
-updated: 2026-12-12
-revision: 3
+updated: 2026-12-19
+revision: 4
 translated_revision: 12
 status: published
 text_prepared_by: ChatGPT
@@ -28,13 +28,13 @@ Three conventions run through the series. Vertex $i$ in $i\to j$ specifies a Lap
 
 **3. [[en/Directed Graphs/Digraph Polyforms/The Arc Form and the One-Way Resistance Form|The Arc Form and the One-Way Resistance Form]]** Two multiplications use the same metric on a unit directed three-cycle. The arc form gives the change in the rooted potentials when its weight increases. The measurement forms give one-way resistances $1/3$ and $2/3$.
 
-**4. [[en/Directed Graphs/Digraph Polyforms/How to Normalize One-Way Resistance in an Unbalanced Digraph|How to Normalize One-Way Resistance in an Unbalanced Digraph]]** Sum the measurement coefficients over all roots. In the graph with rooted potentials $5,4,7$, the two directions give $1/4$ and $3/16$. The quadratic form of the pair gives their sum, $7/16$. On a directed path a one-way resistance can vanish.
+**4. [[en/Directed Graphs/Digraph Polyforms/How to Normalize One-Way Resistance in an Unbalanced Digraph|How to Normalize One-Way Resistance in an Unbalanced Digraph]]** Sum the measurement coefficients over all roots. In the graph with rooted potentials $5$, $4$ and $7$, the two directions give $1/4$ and $3/16$. The quadratic form of the pair gives their sum, $7/16$. On a directed path a one-way resistance can vanish.
 
 **5. [[en/Directed Graphs/Digraph Polyforms/Can the One-Way Resistance Matrix Recover a Digraph|Can the One-Way Resistance Matrix Recover a Digraph?]]** The resistance table recovers the differences between Laplacian rows. The relative rooted potentials supply the missing row information, even for an arc along which the one-way resistance is zero.
 
 **6. [[en/Directed Graphs/Digraph Polyforms/Computing the Directed Scalar Product of Two Vectors in a Digraph|Computing the Directed Scalar Product of Two Vectors in a Digraph]]** Evaluate the mixed form $[u,v]$ with the first vector as source and the second as receiver. In the running example, exchanging $(ab)$ and $(ac)$ changes $1/4$ to $1/8$. The difference measures circulation around the triangle.
 
-**7. [[en/Directed Graphs/Digraph Polyforms/What Does the Product of Two Side Forms of a Triangle Measure|What Does the Product of Two Side Forms of a Triangle Measure?]]** Three products of side forms sum to the quadratic form of a triangular boundary. In a directed four-cycle the three starts contribute $1/4,1/4,1/2$. Their sum equals the Gram determinant of the directed scalar product.
+**7. [[en/Directed Graphs/Digraph Polyforms/What Does the Product of Two Side Forms of a Triangle Measure|What Does the Product of Two Side Forms of a Triangle Measure?]]** Three products of side forms sum to the quadratic form of a triangular boundary. In a directed four-cycle the three starting vertices contribute $1/4$, $1/4$ and $1/2$. Their sum equals the Gram determinant of the directed scalar product.
 
 **8. [[en/Directed Graphs/Digraph Polyforms/Computing the Norm of a Boundary of Any Grade in a Digraph|Computing the Norm of a Boundary of Any Grade in a Digraph]]** On $k+1$ vertices, products of consecutive pair forms give one term per starting vertex. After evaluation their sum is the Gram determinant. A tetrahedron in two cycles shows how a vertex outside the tetrahedron changes the individual contributions.
 
