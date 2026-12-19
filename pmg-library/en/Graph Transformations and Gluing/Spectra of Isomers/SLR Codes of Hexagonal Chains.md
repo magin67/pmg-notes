@@ -1,15 +1,15 @@
 ---
 title: SLR Codes of Hexagonal Chains
 date: '2026-11-02'
-updated: 2026-11-18
-revision: 4
-translated_revision: 9
+updated: 2026-12-19
+revision: 5
+translated_revision: 10
 status: draft
 text_prepared_by: ChatGPT
 lang: en
 translation_key: isomer-spectra-slr-code
 order: 3
-description: 'SLR codes for abstract hexagonal chains: seam orientations, reflection, chain reversal, and classification up to graph isomorphism.'
+description: "Seam positions, orientations and symmetries of SLR codes. Which words give the same graph and how the vertex toponome reveals a matching error."
 ---
 
 Russian version: [[ru/Преобразования и сочленения графов/Спектры изомеров/SLR-код гексагональных цепочек|SLR-код гексагональных цепочек]].
@@ -18,7 +18,7 @@ Results, their status, and reading routes: [[en/Graph Transformations and Gluing
 
 Closure of five spectral coordinates and transitions for the three output edges of a hexagon were proved in [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Transfer to a New Boundary|Spectral Transfer to a New Boundary]]. We now describe an entire chain configuration and distinguish a change of graph from a change in how it is read.
 
-An SLR code retains the sequence of straight continuations and turns. Reflection interchanges left and right turns; chain reversal changes both their order and their signs. The characteristic polynomial is preserved, but the passport at a chosen end of the chain may change.
+An SLR code records straight steps and turns. Reflection exchanges left and right turns. Reversal changes both their order and their signs. Both operations preserve the vector and vertex toponomes of the graph. The passport at a chosen end of the chain can change.
 
 > [!note] Origins and scope of the result
 > Ternary encoding of hexagonal chains is classical: Milosavljević and Stevanović [1, §2, Definition 1 and Figure 2] use $F,R,L$ and conventional end symbols. Here $F$ is replaced by $S$, and the end marker and seam vertex correspondences are specified explicitly. The proofs below concern the stated abstract open chain. Class counting uses the classical Burnside lemma; neither the encoding nor its presentation in PMG notation is claimed to be scientifically new.
@@ -268,7 +268,7 @@ For a four-core example, the three descriptions correspond as follows:
 Matrices act from right to left: $s_{SLR}=\mathbf U_S\mathbf U_R\mathbf U_Ls_1$. Reading letters from left to right therefore agrees with writing matrix factors in reverse order.
 
 > [!example] An orientation error becomes visible with four cores
-> **Computed directly.** For the rooted polynomial $P_G(t)=\det(\mathbf I_n+t\mathbf L_G)$,
+> **Direct computation.** Compare the sums of the coefficients of the [[en/Polyform Algebra and Combinatorics/Polynomial toponomes/Forest Coefficients and the Laplacian Polynomial|vertex toponome]] $P_G(t)=\det(\mathbf I_n+t\mathbf L_G)$ for two matchings of the seam endpoints.
 >
 > $$
 > P_{SLL}(1)=220348791,\qquad
@@ -276,7 +276,7 @@ Matrices act from right to left: $s_{SLR}=\mathbf U_S\mathbf U_R\mathbf U_Ls_1$.
 > \tag{11}
 > $$
 >
-> If the input endpoint order is preserved when constructing $SLL$, instead of using (2), the resulting graph is isomorphic to $SLR$. Three cores do not yet reveal this error: the initial passport is symmetric in $B,C$.
+> Keeping the input endpoints in the same order when building $SLL$ instead of applying (2) gives a graph isomorphic to $SLR$. The chains have the same vector toponome, while the sums in (11) reveal the error. Three cores cannot yet reveal it because the initial passport is symmetric in $B,C$.
 
 ### What reflection does to the passport
 
@@ -302,7 +302,7 @@ $$
 
 ### Reversal takes us to the other end
 
-Graph isomorphism under reversal implies
+Reversal preserves the graph up to isomorphism and hence its characteristic polynomial
 
 $$
 \chi_{\iota(w)}=\chi_w
@@ -340,7 +340,7 @@ The [verification program](https://github.com/magin67/pmg-notes/blob/v5/checks/i
 
 Graph isomorphism is checked without using spectral equality as a criterion. The main computations use integers and exact polynomials. The [results](https://github.com/magin67/pmg-notes/blob/v5/checks/isomer-spectra/slr-code-results.json) and [reproduction commands](https://github.com/magin67/pmg-notes/blob/v5/checks/isomer-spectra/README.md) accompany the drawing scripts.
 
-The validity of the code, the two symmetry rules, and completeness of classification (7) are proved **within the specified class of abstract open chains**. Formula (8) counts their graph isomorphism classes. Neither its proof nor the finite spectral checks establish injectivity of “code → full boundary passport,” “graph class → characteristic polynomial,” or “graph class → $P_G(1)$.” These three problems also differ in which markings and symmetries must be retained. The first problem, for the adopted terminal marking, is solved separately in [[en/Graph Transformations and Gluing/Spectra of Isomers/Rooted Forests and Decoding the Boundary State|Rooted Forests and Decoding the Boundary State]]; the two scalar conjectures are stated in [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Distinguishability of SLR Chains|Spectral Distinguishability of SLR Chains]].
+For this class of open chains, (7) gives an exact isomorphism criterion and (8) counts graph classes. The oriented word can be recovered from data on a marked pair, as proved in [[en/Graph Transformations and Gluing/Spectra of Isomers/Rooted Forests and Decoding the Boundary State|Rooted Forests and Decoding the Boundary State]]. Both the vertex toponome and the sum of its coefficients $P_G(1)$ are invariant under the two symmetries. Whether either suffices to recover the graph class is discussed in [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Distinguishability of SLR Chains|Spectral Distinguishability of SLR Chains]].
 
 Changes to one or several seam positions are considered in [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Differences of SLR Chains|Spectral Differences of SLR Chains]], using the alphabet, matrix product order, and code symmetries adopted here.
 

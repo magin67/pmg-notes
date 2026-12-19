@@ -12,10 +12,20 @@ python checks/isomer-spectra/draw_english.py
 
 This requires Matplotlib and Pillow. `figure-labels-en.json` contains the English labels, titles, and accessible descriptions. Graph geometry and numerical data are shared with the Russian illustrations. The growth plot is redrawn from `periodic-slr-results.json` with English labels and decimal points; it introduces no new computation of the underlying exact values.
 
-`python checks/isomer-spectra/verify_translation.py` checks formula parity, table numbers, proof-callout structure, language pairs, links, image paths, and unchanged geometry of the 39 translated SVG diagrams. This standard-library check supplements the mathematical checks below; translation parity is not a new proof of the shared results.
+`python checks/isomer-spectra/verify_translation.py` checks formula parity, table numbers, proof-callout structure, language pairs, links, image paths, and unchanged geometry of the 40 translated SVG diagrams. This standard-library check supplements the mathematical checks below; translation parity is not a new proof of the shared results.
 
 The Russian note is `pmg-library/ru/Преобразования и сочленения графов/Спектры изомеров/Два изомера трёх шестиугольников.md`.
 The input consists solely of the explicitly listed cycles, with shared edges counted once.
+
+## Vector and vertex toponomes
+
+Run the following command from the repository root with Python, SymPy and NetworkX.
+
+```text
+python -B checks/isomer-spectra/verify_toponomes.py
+```
+
+The script counts forest types in grades zero through four and independently computes the Laplacian characteristic polynomial. It checks paths, cycles and complete graphs on 5 through 10 vertices, and all 40 SLR words with 2 through 5 cores. It also checks the count by directed edges in the absence of triangles and four-cycles, and the change in all three coefficients of grade three in the full toponome. The proofs for arbitrary lengths are in the notes. The script writes no files.
 
 ## Reproduction
 

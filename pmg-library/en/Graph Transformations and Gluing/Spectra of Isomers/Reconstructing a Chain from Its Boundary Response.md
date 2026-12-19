@@ -1,16 +1,15 @@
 ---
 title: Reconstructing a Chain from Its Boundary Response
 date: '2026-11-02'
-updated: 2026-11-18
-revision: 4
-translated_revision: 8
+updated: 2026-12-19
+revision: 5
+translated_revision: 9
 status: draft
 text_prepared_by: ChatGPT
 lang: en
 translation_key: isomer-spectra-boundary-response
 order: 6
-description: 'Exact recovery from three rational boundary responses: dynamic, electrical, and probabilistic interpretations, error bounds, and limits of
-  stability.'
+description: "From the vertex toponome coefficient sum and four boundary counts to three exact ratios. Decoding and stability."
 ---
 
 Russian version: [[ru/Преобразования и сочленения графов/Спектры изомеров/Восстановление цепочки по граничному отклику|Восстановление цепочки по граничному отклику]].
@@ -26,7 +25,7 @@ Recovery from five integers at the spectral specialization $\xi=-1$ was proved i
 > [!info] What three exact boundary numbers determine
 > **Exact reconstruction.** Suppose it is known in advance that the graph is assembled, under the rules below, from hexagonal cores with unit edge weights. Choose an ordered pair of vertices on the free edge of the last core opposite its input seam.
 >
-> The two self-responses and one mutual spectral response of this pair give three numbers. **If known exactly, they uniquely determine the number of cores and the entire sequence of turns in the chain.** These numbers are defined below; the chain length need not be known in advance.
+> Call the vertices $x,y$ and form the matrix $\mathbf K=(\mathbf I+\mathbf L_G)^{-1}$. It suffices to know **three numbers** $K_{xx},K_{xy},K_{yy}$. Their exact values determine the number of cores and the entire sequence of turns. The chain length need not be known in advance.
 >
 > This is a theorem about the information contained in a specified passport. Obtaining that passport from physical measurements requires specifying a process and experimental conditions. A single ordinary resistance between these vertices does not determine the turns of the chain.
 
@@ -60,7 +59,7 @@ This is specifically a **marked ordered boundary**. Exchanging the contacts corr
 
 Let $\mathbf L_G$ be the Laplacian matrix in the vertex basis. Set $\mathbf H=\mathbf I_n+\mathbf L_G$, and let $I=V(G)\setminus B$ denote the internal vertices. The matrix $\mathbf H$ is positive definite.
 
-This shift arises from the spectral and forest problem: at $\xi=-1$, the determinant and consistently signed minors become positive integer counts of rooted forests. An inverse algorithm has already been proved for their transfer rule. Passing to a block of the inverse matrix asks whether recovery remains possible after normalizing these integer data. The auxiliary electrical network appears only as one realization of the resulting operator.
+The determinant of this same matrix gives the sum of the coefficients of the [[en/Polyform Algebra and Combinatorics/Polynomial toponomes/Forest Coefficients and the Laplacian Polynomial|vertex toponome]], $P_G(1)=\det\mathbf H$. At $\xi=-1$ the other four coordinates, with signs adjusted, encode conditions on the marked pair. Can we recover all five integers from just three ratios with the common denominator $P_G(1)$?
 
 > [!info] Boundary data at a unit spectral shift
 > **Definition.** The normalized spectral boundary passport and its inverse matrix are
@@ -81,7 +80,7 @@ This shift arises from the spectral and forest problem: at $\xi=-1$, the determi
 
 The superscript $(1)$ specifies the coefficient $1$ of $\mathbf I$ in the matrix $\mathbf L_G+\mathbf I$. The definition uses the original graph $G$; it requires no added vertices or edges. The relation of these data to dynamics, ordinary resistance, and an auxiliary electrical network is discussed below.
 
-Introduce integer coordinates, retaining the notation of [[en/Graph Transformations and Gluing/Spectra of Isomers/Rooted Forests and Decoding the Boundary State|Rooted Forests and Decoding the Boundary State]]:
+We keep the notation of [[en/Graph Transformations and Gluing/Spectra of Isomers/Rooted Forests and Decoding the Boundary State|Rooted Forests and Decoding the Boundary State]]. The first coordinate sums all the vertex toponome coefficients. The others incorporate conditions on the roots.
 
 $$
 \begin{aligned}
@@ -104,6 +103,8 @@ $$
 \tag{4}
 $$
 
+Thus the three observations are $b/a,d/a,c/a$. The denominator belongs to the whole graph. The numerators depend on the choice and order of contacts $x,y$. The vertex toponome itself carries no such labels.
+
 Under the spectral convention $\mathbf M_G(\xi)=\xi\mathbf I-\mathbf L_G$, we have $\mathbf M_G(-1)=-\mathbf H$. Thus the spectral Schur complement at $\xi=-1$ is $-\boldsymbol\Lambda_B^{(1)}$, while the corresponding resolvent block is $-\mathbf K_B$. Since $n$ is even, $P_G(1)=\chi_G(-1)$; the general rule is $P_G(1)=(-1)^n\chi_G(-1)$. The matrix $\mathbf H^{-1}$ also differs from the Greenian $\mathbf{Gr}=\mathbf L_G^+$.
 
 ## Why normalization retains the chain
@@ -116,7 +117,7 @@ $$
 r=K_{xx}=b/a,\qquad s=K_{yy}=c/a,\qquad h=K_{xy}=d/a
 $$
 
-They recover the fourth ratio
+Jacobi’s identity gives the fourth ratio from these three numbers
 
 $$
 k=\det\mathbf K_B=rs-h^2=e/a
@@ -155,7 +156,7 @@ $$
 > \tag{8}
 > $$
 >
-> Neither $a=P_G(1)$ nor $N$ needs to be known in advance. This establishes sufficiency of three rational data values; their minimality is not proved here.
+> The sum $a=P_G(1)$ and the number of cores $N$ need not be known in advance. Whether three values are minimal remains open.
 
 > [!note]- Proof of recovery of the scale and code
 > **Proof.** The denominators of the ratios $b/a,c/a,d/a,e/a$ divide $a$, so $D$ divides $a$. If $D<a$, integrality of $Db/a,Dc/a,Dd/a,De/a$ implies that the integer $a/D>1$ divides all five coordinates. This contradicts primitivity. Hence $D=a$, and (8) recovers the original vector.
@@ -615,7 +616,7 @@ The [reproduction commands](https://github.com/magin67/pmg-notes/blob/v5/checks/
 | A positive sufficient accuracy exists under the bound $N\le M$ | A crude bound is proved |
 | Better error bounds and an efficient reconstruction algorithm with noise | Remain research problems |
 | Minimality of three data values; other cores, seams, weights, and closures | Not established here |
-| Recovery from a single $P_G(1)$ or a single $\chi_G$ | Remains a separate open question |
+| Recovery from the sum $P_G(1)$ at known length or from all coefficients via $\chi_G$ | Open in general |
 
 The response matrix retains the boundary marking and additional information absent from a single spectral polynomial. The identification proved here therefore does not automatically solve recognition of a graph from its spectrum. Nor does it establish the practical accuracy of a particular measurement apparatus. Optimal use of complete time records, unknown heat capacities, and other physical models remain separate problems.
 

@@ -1,15 +1,15 @@
 ---
 title: 'Periodic SLR Chains: Recurrences and Spectra'
 date: '2026-11-02'
-updated: 2026-11-18
-revision: 5
-translated_revision: 7
+updated: 2026-12-19
+revision: 6
+translated_revision: 8
 status: draft
 text_prepared_by: ChatGPT
 lang: en
 translation_key: periodic-slr-chains-recurrences-and-spectra
 order: 9
-description: 'Exact recurrences for periods LR, SL, and LLS: reciprocal transfer, minimal orders, phase and end effects, and rooted-forest growth.'
+description: "Periods LR, SL and LLS. Characteristic polynomial recurrences, end effects and growth of the vertex toponome coefficient sum."
 ---
 
 Russian version: [[ru/Преобразования и сочленения графов/Спектры изомеров/Периодические SLR-цепочки - рекурсии и спектры|Периодические SLR-цепочки: рекурсии и спектры]].
@@ -21,7 +21,7 @@ A repeated turn word reduces the spectral calculation for a chain to a power of 
 > [!note] The result in plain language
 > Fix a short pattern of straight continuations and turns, and repeat it. To compute the spectral polynomial of an increasingly long chain, it suffices to retain five preceding polynomials. For the three patterns considered here, this number cannot be reduced if one requires a single homogeneous linear recurrence whose coefficients remain unchanged as the chain grows.
 >
-> The same period can start at different letters. The transfer matrices over a period are similar and retain their eigenvalues, but the end conditions of the finite chain change. For example, chains repeating LLS and LSL have different spectra for every positive number of repetitions. Nevertheless, their numbers of rooted forests grow at the same rate per core.
+> Choosing a different starting letter preserves the eigenvalues of the period matrix. The end conditions of the finite chain change. For instance, LLS and LSL give distinct vertex toponomes and distinct graph spectra for every positive number of repetitions. The coefficient sums have the same limiting growth rate per core.
 
 This note continues [[en/Graph Transformations and Gluing/Spectra of Isomers/Weaving SLR Chains and Constant Turns|Weaving SLR Chains and Constant Turns]] and [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Distinguishability of SLR Chains|Spectral Distinguishability of SLR Chains]]. Closing the chain into a ring is not considered here: it requires different boundary conditions.
 
@@ -80,12 +80,12 @@ $$
 > **Proposition 1.** For the family (1),
 >
 > $$
-> F_m^{(v)}(\xi):=\chi_{G_m^{(v)}}(\xi)
+> \chi_m^{(v)}(\xi):=\chi_{G_m^{(v)}}(\xi)
 > =\mathbf r\mathbf V_v^{\,m}\boldsymbol s_1
 > \tag{3}
 > $$
 >
-> Repeating the runner directly from an edge instead gives $\widehat F_m^{(v)}=\mathbf e_1^{\mathsf T}\mathbf V_v^{\,m}\boldsymbol s_0$.
+> Repeating the runner directly from an edge gives $\widehat\chi_m^{(v)}=\mathbf e_1^{\mathsf T}\mathbf V_v^{\,m}\boldsymbol s_0$.
 
 > [!note]- Proof of the transfer formula
 > **Proof.** The attachment sequence $Sv^mS$ maps $\boldsymbol s_0$ to $\mathbf U_S\mathbf V_v^m\mathbf U_S\boldsymbol s_0$. The first coordinate is the determinant of the whole graph, giving (3). Omitting the two end attachments gives the second formula. Each step adds four new vertices, yielding (1). $\square$
@@ -146,7 +146,7 @@ For an actual boundary state, Jacobi's identity gives $AE-BC+D^2=0$. The transit
 >
 > The spectra of $\mathbf V_v$ and $\mathbf V_v^{-1}$ coincide with multiplicities. Unpaired multipliers can only be $1$ and $-1$. The dimension is five and the determinant is one, so the multiplier $1$ must occur. Removing it leaves the reciprocal quartic (5). The coefficients (6) follow from the first two Newton identities for $\mathbf V_v$. This proof applies at every $\xi$, including values where multipliers coincide. $\square$
 
-The variable $q$ describes transfer multipliers when a whole period is added. It does not denote a Laplacian eigenvalue. The spectrum of the finite graph consists of the roots of $F_m(\xi)$ in the variable $\xi$. These two spectral questions are related by (3) but are distinct.
+The variable $q$ describes transfer multipliers when a whole period is added. It does not denote a Laplacian eigenvalue. The spectrum of the finite graph consists of the roots of $\chi_m(\xi)$ in the variable $\xi$. These two spectral questions are related by (3) but are distinct.
 
 ## A recurrence with a constant right-hand side
 
@@ -161,7 +161,7 @@ $$
 > **Proposition 3.** For every $m\ge0$, the following nonhomogeneous recurrence of order four holds:
 >
 > $$
-> F_{m+4}-aF_{m+3}+bF_{m+2}-aF_{m+1}+F_m=\kappa
+> \chi_{m+4}-a\chi_{m+3}+b\chi_{m+2}-a\chi_{m+1}+\chi_m=\kappa
 > \tag{9}
 > $$
 >
@@ -169,14 +169,14 @@ $$
 >
 > $$
 > \begin{aligned}
-> F_{m+5}-(a+1)F_{m+4}+(a+b)F_{m+3}-{}\\
-> {}-(a+b)F_{m+2}+(a+1)F_{m+1}-F_m=0
+> \chi_{m+5}-(a+1)\chi_{m+4}+(a+b)\chi_{m+3}-{}\\
+> {}-(a+b)\chi_{m+2}+(a+1)\chi_{m+1}-\chi_m=0
 > \end{aligned}
 > \tag{10}
 > $$
 
 > [!note]- Proof of the recurrences
-> **Proof.** The left-hand side of (9) equals $\mathbf r\mathbf V^mQ(\mathbf V)\boldsymbol s_1$. Since the last vector is fixed, this equals (8) for every $m$. Subtracting consecutive instances of (9) gives (10). In particular, the differences $F_{m+1}-F_m$ satisfy the homogeneous recurrence with polynomial $Q$. $\square$
+> **Proof.** The left-hand side of (9) equals $\mathbf r\mathbf V^mQ(\mathbf V)\boldsymbol s_1$. Since the last vector is fixed, this equals (8) for every $m$. Subtracting consecutive instances of (9) gives (10). In particular, the differences $\chi_{m+1}-\chi_m$ satisfy the homogeneous recurrence with polynomial $Q$. $\square$
 
 The coefficients $a,b$ are determined by the period. The quantity $\kappa$ and the initial values also depend on the end cores. For the family starting from an edge, replace $\mathbf r,\boldsymbol s_1$ by $\mathbf e_1^{\mathsf T},\boldsymbol s_0$ in (8).
 
@@ -184,10 +184,10 @@ The coefficients $a,b$ are determined by the period. The quantity $\kappa$ and t
 
 See [[en/PythonExamples/Example - Spectra of Isomers#Transfer for a periodic word|the notebook calculation]].
 
-The rooted polynomial is $P_G(t)=\det(\mathbf I_n+t\mathbf L_G)$. It counts spanning forests with a chosen root in each component, unlike the ordinary forest polynomial. Since $n$ in (1) is even,
+For a graph $G$ with Laplacian matrix $\mathbf L_G$ the [[en/Polyform Algebra and Combinatorics/Polynomial toponomes/Forest Coefficients and the Laplacian Polynomial|vertex toponome]] is $P_G(t)=\det(\mathbf I_n+t\mathbf L_G)$. At $t=1$ we obtain its coefficient sum, the number of spanning forests with one chosen root per component. The number of vertices $n$ in (1) is even, so
 
 $$
-c_m^{(v)}:=P_{G_m^{(v)}}(1)=(-1)^nF_m^{(v)}(-1)=F_m^{(v)}(-1)
+c_m^{(v)}:=P_{G_m^{(v)}}(1)=(-1)^n\chi_m^{(v)}(-1)=\chi_m^{(v)}(-1)
 $$
 
 At $\xi=-1$, recurrence (9) has the following integer coefficients:
@@ -322,24 +322,24 @@ $$
 \mathbf r=(d_4,f_4,f_4,2,x^4+2x^3-2x^2-4x)
 $$
 
-The initial polynomials for (9) are specified exactly by $F_j=\mathbf r\mathbf V_v^j\boldsymbol s_1$, $j=0,1,2,3$. The common $F_0$ factors as
+The initial polynomials for (9) are specified exactly by $\chi_j=\mathbf r\mathbf V_v^j\boldsymbol s_1$, $j=0,1,2,3$. The common $\chi_0$ factors as
 
 $$
 \begin{aligned}
-F_0(\xi)={}&\xi(\xi^2-5\xi+5)^2(\xi^2-3\xi+1)\,\cdot\\
+\chi_0(\xi)={}&\xi(\xi^2-5\xi+5)^2(\xi^2-3\xi+1)\,\cdot\\
 &\cdot\,(\xi^3-9\xi^2+23\xi-14)
 \end{aligned}
 $$
 
 The fully expanded initial polynomials and results of direct Laplacian calculations are published in the [exact data](https://github.com/magin67/pmg-notes/blob/v5/checks/isomer-spectra/periodic-slr-results.json).
 
-## Rooted forests and the minimal order
+## The coefficient sum and the minimal order
 
 > [!info] The minimal homogeneous order
-> **Proposition 4.** For each of the periods LR, SL, and LLS, the minimal order of a homogeneous linear recurrence with coefficients constant in $m$ is five, both over $\mathbb Q(\xi)$ for $F_m(\xi)$ and over $\mathbb Q$ for $c_m$.
+> **Proposition 4.** For each of the periods LR, SL, and LLS, the minimal order of a homogeneous linear recurrence with coefficients constant in $m$ is five, both over $\mathbb Q(\xi)$ for $\chi_m(\xi)$ and over $\mathbb Q$ for $c_m$.
 
 > [!note]- Proof of minimality
-> **Proof.** A recurrence of order $d$ implies rank at most $d$ for the Hankel matrix $(F_{i+j})_{i,j\ge0}$: every subsequent column is a linear combination of the preceding $d$ columns. For the numbers $c_0,\ldots,c_8$ obtained by exact transfer, compute the integer determinant $H_5=\det(c_{i+j})_{i,j=0}^4$. Its residues provide short certificates that it is nonzero:
+> **Proof.** A recurrence of order $d$ implies rank at most $d$ for the Hankel matrix $(\chi_{i+j})_{i,j\ge0}$: every subsequent column is a linear combination of the preceding $d$ columns. For the numbers $c_0,\ldots,c_8$ obtained by exact transfer, compute the integer determinant $H_5=\det(c_{i+j})_{i,j=0}^4$. Its residues provide short certificates that it is nonzero:
 >
 > | Period | $H_5\pmod{101}$ |
 > |---|---:|
@@ -347,7 +347,7 @@ The fully expanded initial polynomials and results of direct Laplacian calculati
 > | SL | 61 |
 > | LLS | 51 |
 >
-> Hence $H_5\ne0$. The corresponding polynomial determinant formed from $F_j(\xi)$ is also not identically zero, since it is nonzero at $\xi=-1$. Thus the order is at least five. Recurrence (10) gives the opposite bound. The full integer determinants and underlying sequences are recorded in the results file. $\square$
+> Hence $H_5\ne0$. The corresponding polynomial determinant formed from $\chi_j(\xi)$ is also not identically zero, since it is nonzero at $\xi=-1$. Thus the order is at least five. Recurrence (10) gives the opposite bound. The full integer determinants and underlying sequences are recorded in the results file. $\square$
 
 The fourth-order recurrence (9) does not contradict this: it has a nonzero constant right-hand side. Minimality concerns homogeneous recurrences with coefficients independent of $m$. Nor does it imply minimality of five coordinates among all possible descriptions of the graph.
 
@@ -356,7 +356,7 @@ The fourth-order recurrence (9) does not contradict this: it has a nonzero const
 A cyclic shift of a period replaces $v=\beta_1\cdots\beta_p$ by $v'=\beta_2\cdots\beta_p\beta_1$. The graphs remain open: the letters of the block are cyclically permuted, rather than the chain ends being identified.
 
 > [!info] Similar transfer matrices and different finite spectra
-> **Proposition 5.** The matrices $\mathbf V_v$ and $\mathbf V_{v'}$ are similar, so their $a,b$ coincide. However, $F_m^{(v)}$ and $F_m^{(v')}$ may differ. In particular, for every $m\ge1$, chains with internal words $(LLS)^m$ and $(LSL)^m$ have different spectra.
+> **Proposition 5.** The matrices $\mathbf V_v$ and $\mathbf V_{v'}$ are similar, so their $a,b$ coincide. However, $\chi_m^{(v)}$ and $\chi_m^{(v')}$ may differ. In particular, for every $m\ge1$, chains with internal words $(LLS)^m$ and $(LSL)^m$ have different spectra.
 
 > [!note]- Proof of phase dependence
 > **Proof.** By (7), all $\mathbf U_\beta$ are invertible even at special values of $\xi$. Permuting the factors gives
@@ -374,7 +374,7 @@ A cyclic shift of a period replaces $v=\beta_1\cdots\beta_p$ by $v'=\beta_2\cdot
 > s_6(G_m^{(LLS)})-s_6(G_m^{(LSL)})=6
 > $$
 >
-> Newton's identities give, for the rooted coefficients,
+> For the coefficients of the vertex toponome, Newton’s identities give
 >
 > $$
 > p_j(G_m^{(LLS)})=p_j(G_m^{(LSL)})\quad(0\le j\le5)
@@ -402,16 +402,16 @@ For phase LSL, the right-hand side of (9) at $\xi=-1$ is $-85698$, even though t
 
 ## A special parameter and a drop in order
 
-The generic order over $\mathbb Q(\xi)$ cannot automatically be assigned to every numerical value of $\xi$. At $\xi=0$, all $F_m$ vanish. A more informative example occurs at $\xi=2$.
+The generic order over $\mathbb Q(\xi)$ cannot automatically be assigned to every numerical value of $\xi$. At $\xi=0$, all $\chi_m$ vanish. A more informative example occurs at $\xi=2$.
 
 > [!info] The value at $\xi=2$
 > **Proposition 6.** For every $m\ge0$,
 >
 > $$
 > \begin{aligned}
-> F_m^{(LR)}(2)=F_m^{(SL)}(2)&=-4(m+1)(m+2)\\
-> F_m^{(LLS)}(2)=F_m^{(SLL)}(2)&=-8(m+1)^2\\
-> F_m^{(LSL)}(2)&=-4(2m+1)(m+2)
+> \chi_m^{(LR)}(2)=\chi_m^{(SL)}(2)&=-4(m+1)(m+2)\\
+> \chi_m^{(LLS)}(2)=\chi_m^{(SLL)}(2)&=-8(m+1)^2\\
+> \chi_m^{(LSL)}(2)&=-4(2m+1)(m+2)
 > \end{aligned}
 > \tag{17}
 > $$
@@ -434,28 +434,28 @@ The generic order over $\mathbb Q(\xi)$ cannot automatically be assigned to ever
 > \tag{18}
 > $$
 >
-> By the Cayley–Hamilton theorem, these five zeros imply the same equality for all $j\ge0$. Thus the third finite difference of the sequence $F_m(2)$ vanishes identically. The first three values determine a polynomial in $m$; substitution gives (17). Its second difference is nonzero, so the minimal homogeneous annihilator is $(q-1)^3$. All expressions in (17) are negative for $m\ge0$, proving the absence of the eigenvalue $2$. $\square$
+> By the Cayley–Hamilton theorem, these five zeros imply the same equality for all $j\ge0$. Thus the third finite difference of the sequence $\chi_m(2)$ vanishes identically. The first three values determine a polynomial in $m$; substitution gives (17). Its second difference is nonzero, so the minimal homogeneous annihilator is $(q-1)^3$. All expressions in (17) are negative for $m\ge0$, proving the absence of the eigenvalue $2$. $\square$
 
 For example, the characteristic polynomial of $\mathbf V_{SL}(2)$ is $(q-1)^3(q+1)^2$, but the factor $q+1$ does not appear in the scalar sequence (17). The transfer matrix and the sequence observed through specified ends may have different minimal polynomials.
 
-Another check of phase dependence follows directly from (17): $F_m^{(LLS)}(2)-F_m^{(LSL)}(2)=4m$.
+Another check of phase dependence follows directly from (17): $\chi_m^{(LLS)}(2)-\chi_m^{(LSL)}(2)=4m$.
 
-## The generating function and growth of rooted forest counts
+## Generating function and growth of the coefficient sum
 
-Let $z$ mark the number of period repetitions. Define
+Let $z$ mark the number of period repetitions. We first find the generating function for the characteristic polynomials. Setting $\xi=-1$ then gives the generating function for the coefficient sums of the vertex toponomes. For the numerator we need
 
 $$
 \begin{aligned}
-R_v(z)={}&F_0+(F_1-aF_0)z+{}\\
-&{}+(F_2-aF_1+bF_0)z^2+{}\\
-&{}+(F_3-aF_2+bF_1-aF_0)z^3
+R_v(z)={}&\chi_0+(\chi_1-a\chi_0)z+{}\\
+&{}+(\chi_2-a\chi_1+b\chi_0)z^2+{}\\
+&{}+(\chi_3-a\chi_2+b\chi_1-a\chi_0)z^3
 \end{aligned}
 $$
 
 Multiplying the formal series by the denominator and applying (9) gives
 
 $$
-\sum_{m\ge0}F_mz^m=
+\sum_{m\ge0}\chi_m z^m=
 \frac{(1-z)R_v(z)+\kappa z^4}
 {(1-z)(1-az+bz^2-az^3+z^4)}
 \tag{19}
@@ -509,7 +509,7 @@ The numbers in this table are rounded; their exact definition is given by (20)�
 
 ![Growth rate of rooted forest counts per core](images/Rooted%20Forest%20Growth%20in%20Periodic%20Chains.svg)
 
-This asymptotic result concerns the total number of rooted forests of finite graphs. It does not itself describe spectral bands of an infinite chain or prove that a period can be recovered from a single growth rate.
+This rate describes growth of the coefficient sum of the vertex toponome for finite chains. Spectral bands of infinite chains and recovery of the period from a single growth rate require separate analysis.
 
 ## Exact checks and the status of the results
 

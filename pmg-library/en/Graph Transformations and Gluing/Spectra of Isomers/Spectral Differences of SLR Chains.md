@@ -2,14 +2,14 @@
 title: Spectral Differences of SLR Chains
 date: '2026-11-02'
 updated: 2026-12-19
-revision: 5
-translated_revision: 9
+revision: 6
+translated_revision: 10
 status: draft
 text_prepared_by: ChatGPT
 lang: en
 translation_key: isomer-spectra-spectral-differences
 order: 4
-description: "Differences under seam changes, the role of orientation, and growth of rooted forest coefficients when a bend is straightened."
+description: "How a bend changes the full toponome in grade three and the vertex toponome in grade four. Coefficient growth under straightening with suffix reflection."
 ---
 
 Russian version: [[ru/Преобразования и сочленения графов/Спектры изомеров/Спектральные разности SLR-цепочек|Спектральные разности SLR-цепочек]].
@@ -18,7 +18,7 @@ Results, their status, and reading routes: [[en/Graph Transformations and Gluing
 
 In [[en/Graph Transformations and Gluing/Spectra of Isomers/Two Isomers of Three Hexagons|Two Isomers of Three Hexagons]], moving one seam changed the characteristic polynomial by the square $\chi_{C_5}$. We now consider such a change inside an arbitrary open hexagonal chain. [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Transfer to a New Boundary|Spectral Transfer to a New Boundary]] separates the modified step from the surrounding fragments, while [[en/Graph Transformations and Gluing/Spectra of Isomers/SLR Codes of Hexagonal Chains|SLR Codes of Hexagonal Chains]] fixes the seam endpoint order. This yields a compact formula involving two combinations of boundary coordinates. With several changes, it matters whether they are consecutive and whether a boundary permutation is inserted between steps.
 
-We finish by comparing two operations. Changing one letter can leave all the others fixed. Switching two edges reverses the direction of every later turn. For the latter operation we can determine the sign of the change in every rooted forest coefficient.
+The full toponome detects the bend count in grade three. The vertex toponome first detects it in grade four. We explain the difference and compare two operations. Changing one letter can leave the others fixed. Switching two edges reverses every subsequent turn. For the second operation we find the sign of the change in each coefficient of the vertex toponome.
 
 > [!note] Origins and scope of the result
 > Transfer computation of determinants, expansion of a difference of products, and the Cayley-Hamilton theorem are classical methods. Transfer determinant formulas appear, for example, in Molinari [1]. Neither their use nor their expression in PMG coordinates establishes scientific priority. Below we derive the specific difference identities from the published hexagon matrices. All statements concern the specified open-chain model.
@@ -50,7 +50,7 @@ $$
 
 ![Two pairs of chains differing at one seam position](images/One%20Seam%20and%20Two%20Spectral%20Differences.svg)
 
-**One changed letter, different difference polynomials.** In the upper pair, $S$ is replaced by $L$; in the lower pair, the second $L$ is replaced by $R$. At $\xi=-1$, the differences are $14641$ and $-131769$. They are also differences of $P_G(1)$, because $n$ is even and $P_G(1)=(-1)^n\chi_G(-1)$.
+**Changing one letter gives different results.** The top pair replaces $S$ by $L$, the bottom pair the second $L$ by $R$. At $\xi=-1$ the differences are $14641$ and $-131769$. These are differences between coefficient sums $P_G(1)$ of the vertex toponomes, since $n$ is even and $P_G(1)=(-1)^n\chi_G(-1)$.
 
 Formula (1) does not yet imply that every difference between longer chains is divisible by $q^2$. An explicit counterexample to that generalization appears below.
 
@@ -129,7 +129,7 @@ $$
 \tag{6}
 $$
 
-Here $\mathbf P,\mathbf Q$ denote auxiliary rectangular matrices, not the rooted polynomial $P_G$ or the dual grades $Q_k$.
+Here $\mathbf P,\mathbf Q$ denote auxiliary rectangular matrices. We reserve $P_G$ for the vertex toponome and $Q_k$ for the dual grades.
 
 > [!info] A two-dimensional local difference
 > **Proposition.** The matrix $\boldsymbol\Delta$ has rank $2$ for every $\xi$. In formula (4) for $S/L$, the old passport enters only through
@@ -355,7 +355,7 @@ $$
 
 ## How the number of bends appears in the coefficients
 
-Write the rooted polynomial and its associated characteristic polynomial as
+Write the vertex toponome and the characteristic polynomial of the same graph in terms of their shared coefficients
 
 $$
 \begin{aligned}
@@ -365,9 +365,9 @@ P_G(t)&=\sum_{k=0}^{n-1}p_k(G)t^k,\\
 \tag{22}
 $$
 
-Here $p_k$ are the rooted forest coefficients from [[en/Polyform Algebra and Combinatorics/Polynomial toponomes/Forest Coefficients and the Laplacian Polynomial|Forest Coefficients and the Laplacian Polynomial]], not coefficients of the ordinary forest polynomial. Let $b(G)$ be the number of letters $L,R$ in the turn word.
+The coefficient $p_k$ of the vertex toponome includes every choice of one root per component in a forest with $k$ edges. Both normalizations are derived in [[en/Polyform Algebra and Combinatorics/Polynomial toponomes/Forest Coefficients and the Laplacian Polynomial|Forest Coefficients and the Laplacian Polynomial]]. Write $b(G)$ for the number of letters $L,R$ in the interior word.
 
-> [!info] The first sensitive rooted coefficient
+> [!info] First coefficient of the vertex toponome that detects the bend count
 > **Theorem.** All chains under consideration with the same $N$ share $p_0,p_1,p_2,p_3$. For any two such graphs,
 >
 > $$
@@ -412,7 +412,7 @@ Here $p_k$ are the rooted forest coefficients from [[en/Polyform Algebra and Com
 
 ![Edges between degree-three vertices at a straight continuation and a bend](images/A%20Bend%20and%20the%20Fourth%20Rooted%20Coefficient.svg)
 
-**A bend adds one edge between seam endpoints.** The figure shows an internal core after its neighbors have been attached. Endpoints of the red seams have degree $3$. The additional blue edge occurs for $L$ or $R$ and increases the fourth spectral moment by $4$.
+**A bend brings the seams closer together.** The endpoints of the red seams have degree $3$. For $L$ or $R$ the blue edge joins endpoints of different seams. The total number of edges between degree-three vertices is $m_{33}=N-1+b$. In the figure $S\ldots S$ denotes the straight chain of the same length.
 
 Replacing $S$ by $L$ or $R$ always changes the spectrum, regardless of context: the bend count increases by one. Formula (23) gives no such conclusion for replacing $L$ by $R$. For example, $SL$ and $SR$ are isomorphic, whereas $SLL$ and $SLR$ have different spectra. In the latter case, difference (1) has degree $12=n-6$; the first difference occurs later than $p_4$.
 
@@ -423,7 +423,55 @@ $$
 \tag{24}
 $$
 
-Unlike $q^2$, this divisor is common to every pair in the stated class with the same number of cores. Formulas (22)-(24) connect spectral differences with rooted coefficients while preserving the distinction between ordinary and rooted forest data.
+The divisor $\xi^2$ is common to all pairs of the same length. Divisibility by $q^2$ depends on the surrounding chain. Formulas (22)–(24) separate the contribution of bends to the vertex toponome from the vector toponome data shared by all these chains.
+
+### Why a bend appears in grade four
+
+Orient the edges of a rooted forest toward the root of each component. A forest with $j$ edges then amounts to choosing $j$ vertices and drawing one arrow from each to a neighbor. The other vertices are roots. Directed cycles are forbidden, including a pair of opposite arrows on a single edge.
+
+For $j\le4$ only a pair of opposite arrows can form a directed cycle, since every simple cycle of the chain has at least six edges. For two arrows, the edge count suffices. For three arrows, fixing an opposite pair leaves one arrow, and the number of choices involves the **sum** of the endpoint degrees. For four arrows, two remain. This is the first time the **product** of the endpoint degrees enters, detecting adjacency between degree-three vertices.
+
+> [!note]- Direct count of the vertex toponome coefficients
+> **Proof.** Let $e_j$ be the elementary symmetric sum of degree $j$ in all vertex degrees. Without restrictions there are $e_j$ ways to choose the tails and directions. Each acyclic choice gives a unique rooted forest because the path from each nonroot ends at a unique root.
+>
+> Fix an edge $uv$ and require opposite arrows on it. The numbers of ways to place the remaining arrows with tails outside $\{u,v\}$ for $j=2,3,4$ respectively are
+>
+> $$
+> 1,\qquad e_1-d_u-d_v,\qquad
+> e_2-e_1(d_u+d_v)+d_u^2+d_v^2+d_ud_v
+> $$
+>
+> The last expression comes from removing two variables from $e_2$. Subtract these counts summed over all edges. The degree sequence determines the sums of individual endpoint degrees and their squares. Only for $j=4$ must we add back choices with two opposite pairs, which we subtracted twice. Their number is the number of disjoint edge pairs $\binom{\#E}{2}-\sum_v\binom{d_v}{2}$, also fixed.
+>
+> Thus for fixed $N$ the only variable term of $p_4$ is $-\sum_{uv\in E}d_ud_v$. Write each degree as $2$ plus one for a seam endpoint. The constant and linear terms in the product have a fixed sum. The remainder counts the edges between seam endpoints, $m_{33}=N-1+b$, where $b=b(G)$. The seams contribute $N-1$ such edges and each bend contributes one more. Thus $p_4$ decreases by one per bend. $\square$
+
+### What the full toponome retains before types are combined
+
+> [!info] Bend count in the full toponome
+> **Corollary.** In the [[en/Polyform Algebra and Combinatorics/Polynomial toponomes/Vector and Vertex Normalizations of Toponomes#One-variable toponomes|full toponome of the forest expansion]] $T_G$, the variable $x_k$ represents a tree with $k$ edges. For the straight chain $A_N$ and any chain $G$ with the same $N$ we have
+>
+> $$
+> \begin{aligned}
+> {[x_3]}T_G&=14N-8+b(G)\\
+> (T_G-T_{A_N})_{g=3}&=b(G)(x_3-2x_2x_1+x_1^3)
+> \end{aligned}
+> $$
+>
+> The notation $[x_3]$ extracts the coefficient of the single monomial $x_3$. The full toponomes agree in grades zero through two.
+
+> [!note]- Counting trees and the remaining types in grade three
+> **Proof.** The vertex and edge counts are fixed. In grade two the number of adjacent edge pairs is $\sum_v\binom{d_v}{2}$. The remaining pairs are disjoint.
+>
+> The monomial $x_3$ represents a tree with three edges and isolated vertices. There is one star per degree-three vertex, giving $2N-2$ stars. To count paths, choose the middle edge $uv$ and one extension at each end. Since there are no triangles we obtain
+>
+> $$
+> \sum_{uv\in E}(d_u-1)(d_v-1)
+> =(5N+1)+3(2N-2)+m_{33}=12N-6+b(G)
+> $$
+>
+> Adding the stars gives the first identity. Put $b=b(G)$ and let $y,z$ be the differences in the coefficients of $x_2x_1$ and $x_1^3$. Equality of $f_3$ gives $b+y+z=0$, and equality of $p_3$ gives $4b+6y+8z=0$. Hence $y=-2b$ and $z=b$. $\square$
+
+This explains the [[en/Graph Transformations and Gluing/Chains of cores/The Laplacian Exponential in Graph Weaving#Distinguishing isomers before rooted evaluation|difference for three hexagons]]. For $N=3$ the coefficient of $x_3$ rises from $34$ to $35$. In the full toponome one bend changes three coefficients by $1,-2,1$. In the vertex toponome their contributions cancel because $4-2\cdot6+8=0$. The cancellation no longer holds in grade four.
 
 ## Straightening a bend and reflecting the suffix
 
@@ -445,16 +493,16 @@ For $\alpha=L$ the input seam of the central cycle is $(0,1)$ and the output sea
 The blue seams and vertex labels stay fixed. Replace the red edges on the left with the green edges on the right. The green lines cross without creating a vertex. The bottom view redraws the switched cycle without a crossing.
 
 > [!example] The same position in a chain of five cores
-> In the interior word LLL, straightening the middle bend gives LSR. Changing only the middle letter with the surroundings held fixed as in (4) gives LSL. Writing $f(u)$ for $P_{G(Su)}(1)$, we get
+> In the interior word LLL, straightening the middle bend gives LSR. Changing only the middle letter with the surroundings held fixed as in (4) gives LSL. Write $P_{Su}(1)=P_{G(Su)}(1)$, including the initial marker. The coefficient sums change by different amounts.
 >
 > $$
 > \begin{aligned}
-> f(LSR)-f(LLL)&=138\,297\,600\\
-> f(LSL)-f(LLL)&=138\,165\,831
+> P_{SLSR}(1)-P_{SLLL}(1)&=138\,297\,600\\
+> P_{SLSL}(1)-P_{SLLL}(1)&=138\,165\,831
 > \end{aligned}
 > $$
 
-For the sign comparison it is convenient to count forests by their number of components. Since $n=4N+2$ is even, (22) gives
+For the sign comparison we read the coefficients of the vertex toponome in reverse order. A forest with $j$ edges has exactly $n-j$ components. Since $n=4N+2$ is even, (22) gives
 
 $$
 \begin{aligned}
@@ -472,7 +520,7 @@ $$
 R(z)=\det\mathbf H(z)\,(\mathbf H(z)^{-1}\mathbf 1)_t
 $$
 
-> [!info] Which forest coefficients increase
+> [!info] Which coefficients of the vertex toponome increase
 > **Theorem.** Let $G$ and $G'$ be the graphs before and after a single straightening. Then
 >
 > $$
@@ -540,7 +588,7 @@ $$
 >    Every $0\le a\le d-1$ is possible. The leading coefficient is one because at $a=d-1$ only the replacement entry in row $t$ survives. The two block sizes sum to $n-4$. Hence (26) has every degree from $2$ through $2+(d_1-1)+(d_2-1)=n-4$. Reading off $p_j$ at $z^{n-j}$ gives (25). In particular $p_4$ increases by one, as in (23). $\square$
 
 > [!info] Extremal chains at a fixed number of cores
-> **Corollary.** Up to isomorphism the straight chain uniquely maximizes each $p_j$ for $4\le j\le n-2$ and $Q_G(z)$ for each $z>0$. In particular it has the largest rooted forest count $P_G(1)$. Any minimizer of any of these quantities has no S in its interior word.
+> **Corollary.** Up to isomorphism the straight chain uniquely maximizes each $p_j$ for $4\le j\le n-2$ and $Q_G(z)$ for each $z>0$. In particular it has the largest coefficient sum $P_G(1)$. Any minimizer of any of these quantities has no S in its interior word.
 
 > [!note]- Proof of the corollary
 > **Proof.** Each straightening removes exactly one bend. Repeating the operation yields the straight chain, strictly increasing every indicated quantity at each step. If an interior S occurs, the inverse move $\ell Sr\mapsto\ell L\bar r$ strictly decreases every quantity. For $N=2$ the interior word is empty and there is only one chain. $\square$
@@ -548,6 +596,8 @@ $$
 The absence of straight steps is a necessary condition for a minimum. For example, LL and LR both have two bends but differ at $z=1$ by (1). For the comparison with fixed surroundings and the recovery of a single bend see the [[en/Graph Transformations and Gluing/Spectra of Isomers/Locating a Bend in an SLR Chain by Counting Rooted Forests#The cost of changing one letter|loss bound for changing one letter]].
 
 ## Exact checks and limits of the conclusion
+
+An [independent check](https://github.com/magin67/pmg-notes/blob/v5/checks/isomer-spectra/verify_toponomes.py) enumerates forests of grades zero through four for all $40$ interior words with $2\le N\le5$. It checks the types in grade three, the arrow count and the Laplacian characteristic polynomial coefficients.
 
 The [verification program](https://github.com/magin67/pmg-notes/blob/v5/checks/isomer-spectra/verify_spectral_differences.py) constructs graphs from cycles and vertex identifications, without using transfer to construct edges. It performs:
 
@@ -563,7 +613,7 @@ A [separate straightening check](https://github.com/magin67/pmg-notes/blob/v5/ch
 
 **Proved:** the change formula in an arbitrary context, rank $2$ of the local difference, the expansion of several changes, distinct recurrences for the two boundary conventions, the dependence of $p_4$ on the bend count, and divisibility of every pairwise difference by $\xi^2$. For straightening with suffix reflection we proved the factorization (26) and the strict inequalities in (25). Factorizations for specific pairs are also checked directly from the graph Laplacians.
 
-These results do not establish completeness of spectral data. The bend count can be recovered from the spectrum when $N$ is known, but this note does not recover the entire code. Injectivity of the full marked state at $\xi=-1$ is proved in [[en/Graph Transformations and Gluing/Spectra of Isomers/Rooted Forests and Decoding the Boundary State|Rooted Forests and Decoding the Boundary State]]. Two separate questions remain for chains with at least two bends. Does the characteristic polynomial determine the graph? Does the single value $P_G(1)$ suffice when the number of cores is known?
+Given $N$, the coefficient $p_4$ of the vertex toponome determines the bend count. For chains with two or more bends, two questions remain. Does the vertex toponome determine the graph? Does the coefficient sum $P_G(1)$ suffice at a known length? Recovery from all five coordinates at the marked pair for $\xi=-1$ is proved in [[en/Graph Transformations and Gluing/Spectra of Isomers/Rooted Forests and Decoding the Boundary State|Rooted Forests and Decoding the Boundary State]].
 
 Thematic entry points: [[en/Graph Transformations and Gluing/Graph Transformations and Gluing|Graph Transformations and Gluing]]; [[en/Invariants, Decompositions, and Spectra/Invariants, Decompositions, and Spectra|Invariants, Decompositions, and Spectra]].
 

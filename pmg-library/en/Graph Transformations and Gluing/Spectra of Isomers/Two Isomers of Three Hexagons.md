@@ -1,23 +1,22 @@
 ---
 title: Two Isomers of Three Hexagons
 date: '2026-11-02'
-updated: 2026-11-18
-revision: 4
-translated_revision: 9
+updated: 2026-12-19
+revision: 5
+translated_revision: 10
 status: draft
 text_prepared_by: ChatGPT
 lang: en
 translation_key: isomer-spectra-three-hexagons
 order: 1
-description: 'Two chains with the same matroid parameters and different spectra: exact polynomials, the first rooted-forest difference, and elimination
-  of end cores.'
+description: "Why a bend preserves the vector toponome and changes the fourth coefficient of the vertex toponome. Comparisons with paths, cycles and complete graphs."
 ---
 
 Russian version: [[ru/Преобразования и сочленения графов/Спектры изомеров/Два изомера трёх шестиугольников|Два изомера трёх шестиугольников]].
 
 Results, their status, and reading routes: [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers: Results and Open Questions]].
 
-Two chains of three hexagons can have the same ordinary forest coefficients, spanning-tree count, and resistance radius, yet different Laplacian spectra. Such a pair is specified in [[en/Graph Transformations and Gluing/Chains of cores/Cores, Seams, and Admissible Chains|Cores, Seams, and Admissible Chains]]. Here we compute both characteristic polynomials, explain the first difference between their coefficients, and derive a compact difference formula:
+The straight and bent chains of three hexagons have the same **vector toponome** $F_G(t)$. Their **vertex toponomes** $P_G(t)$ first differ at $t^4$. Why does a difference appear when the two graphs have equally many forests with four edges? For the pair in [[en/Graph Transformations and Gluing/Chains of cores/Cores, Seams, and Admissible Chains|Cores, Seams, and Admissible Chains]] we also obtain the following difference of Laplacian characteristic polynomials
 
 $$
 \chi_{\mathrm A}(\xi)-\chi_{\text{B}}(\xi)
@@ -25,9 +24,9 @@ $$
 =\chi_{C_5}(\xi)^2
 $$
 
-The question is not only whether the spectra differ. We want to understand which information about seam positions is lost in the matroid parameters and reappears in the rooted forest coefficients.
+We first track the information about seam positions retained by each normalization. We then derive the difference formula by eliminating the two end cores.
 
-Prerequisites: [[en/Graph Transformations and Gluing/Chains of cores/Why Chain Configuration Preserves Matroid Parameters|Why Chain Configuration Preserves Matroid Parameters]] explains the equality of ordinary forest data; [[en/Polyform Algebra and Combinatorics/Polynomial toponomes/Forest Coefficients and the Laplacian Polynomial|Forest Coefficients and the Laplacian Polynomial]] connects rooted forests with the spectrum; [[en/Graph Transformations and Gluing/Boundary polynomials and graph gluing/From the Forest Passport to Spectral Boundary Data|From the Forest Passport to Spectral Boundary Data]] introduces the spectral Schur complement. The necessary conventions are recalled below.
+The equality of the vector toponomes follows from [[en/Graph Transformations and Gluing/Chains of cores/Why Chain Configuration Preserves Matroid Parameters|Why Chain Configuration Preserves Matroid Parameters]]. The connection between the vertex toponome and the spectrum is proved in [[en/Polyform Algebra and Combinatorics/Polynomial toponomes/Forest Coefficients and the Laplacian Polynomial|Forest Coefficients and the Laplacian Polynomial]]. Eliminating the end cores uses the Schur complement from [[en/Graph Transformations and Gluing/Boundary polynomials and graph gluing/From the Forest Passport to Spectral Boundary Data|From the Forest Passport to Spectral Boundary Data]].
 
 > [!note] Origins of the results
 > The matrix-forest formula is a classical result of Chebotarev and Shamis [1]. Eliminating internal vertices uses the standard Schur complement. The polynomials of the specified pair are computed directly and independently checked by forest enumeration; their difference formula is derived below. This derivation does not establish scientific priority. Comparison with the known spectrum of a linear hexagonal chain appears in [[en/Graph Transformations and Gluing/Spectra of Isomers/Two Isomers of Three Hexagons#Connection with classical spectral theory|Connection with classical spectral theory]].
@@ -62,7 +61,7 @@ $$
 **One core scheme, two graphs.** The seam $v_0v_1$ is red; the other seam is blue. The highlighted vertices have degree $3$. Their induced subgraph consists of two separate edges in A and a three-edge path in B. The layouts depict abstract graphs and are not resistance embeddings.
 
 > [!info] Nonisomorphism and equal parameters
-> **Proposition.** Graphs A and B are nonisomorphic but have isomorphic cycle matroids. In particular, their ordinary forest polynomials agree, and
+> **Proposition.** Graphs A and B are nonisomorphic but have isomorphic cycle matroids. In particular, their vector toponomes agree, and
 >
 > $$
 > \tau_{\mathrm A}=\tau_{\text{B}}=204,\qquad
@@ -83,7 +82,7 @@ $$
 >
 > Both values are obtained for each graph from its own matrix in exact rational arithmetic. $\square$
 
-## Laplacians and three different polynomials
+## The Laplacian and the two normalizations of the toponome
 
 With vertices ordered as $v_0,v_1,\ldots,v_{13}$, the common part of the edge lists is
 
@@ -127,7 +126,15 @@ $$
 
 The spectrum belongs to the ordinary Laplacian operator on the vertex coordinate space. We distinguish the matrix $\mathbf L$ from the form $L=\sum_{\{i,j\}\in E}[a_{ij}]^2$ and its resistance evaluation; these correspondences are discussed in [[en/Invariants, Decompositions, and Spectra/Spectra and diagonalization in polyform algebra/Diagonal Representation of Polyforms and Duality|Diagonal Representation of Polyforms and Duality]].
 
-For a spanning forest $T$ with $g$ edges, let $\operatorname{Comp}(T)$ be its set of components, including isolated vertices. The ordinary and rooted coefficients are
+> [!info] From a polyform to two one-variable toponomes
+> In the [[en/Polyform Algebra and Combinatorics/Polynomial toponomes/Vector and Vertex Normalizations of Toponomes#One-variable toponomes|forest expansion of the Laplacian exponential]], the full toponome $T_G(\mathbf x)$ records component types. A tree with $k$ edges contributes a factor $x_k$. In one variable the grade is the total number of edges in the forest.
+>
+> - Substituting $x_k=t^k$ gives the **vector toponome** $F_G(t)$. Its coefficients $f_g$ are called ordinary forest coefficients.
+> - Substituting $x_k=(k+1)t^k$ gives the **vertex toponome** $P_G(t)$. Its coefficients $p_g$ are called rooted forest coefficients.
+>
+> For example, a tree on three vertices and a separate edge give the monomial $x_2x_1$. Its contributions in the two normalizations are $t^3$ and $3\cdot2t^3=6t^3$, respectively.
+
+For a spanning forest $T$ with $g$ edges, let $\operatorname{Comp}(T)$ be the set of its components, including isolated vertices. All conductances in our pair are one, so
 
 $$
 \begin{aligned}
@@ -137,7 +144,7 @@ p_g(G)&=\sum_{\substack{T\text{ is a forest}\\|E(T)|=g}}
 \end{aligned}
 $$
 
-In the second case, one root is selected in each component. The matrix-forest theorem of Chebotarev and Shamis [1, Theorem 5, applied to conductances multiplied by $t$] gives
+The factor in the second sum counts the ways to choose one root in each component. Applying the Chebotarev–Shamis matrix-forest theorem [1, Theorem 5] after scaling all conductances by $t$ gives
 
 $$
 \begin{aligned}
@@ -150,7 +157,7 @@ P_G(t)&=\sum_{g=0}^{13}p_g(G)t^g
 \tag{3}
 $$
 
-The last equality is a polynomial identity, including at $\xi=0$. The ordinary polynomial $F_G$, rooted polynomial $P_G$, and characteristic polynomial $\chi_G$ have different meanings. In polyform language, $p_g$ is the coordinate evaluation of grade $L^g/g!$, as in [[en/Invariants, Decompositions, and Spectra/Spectra and diagonalization in polyform algebra/Diagonal Representation of Polyforms and Duality|Diagonal Representation of Polyforms and Duality]]; equality of ordinary coefficients does not imply equality of this evaluation.
+The last line is a polynomial identity, including at $\xi=0$. For a given number of vertices, the vertex toponome $P_G$ and the characteristic polynomial $\chi_G$ determine one another. In polyform terms, $p_g$ is the coordinate evaluation of the grade component $L^g/g!$, as explained in [[en/Invariants, Decompositions, and Spectra/Spectra and diagonalization in polyform algebra/Diagonal Representation of Polyforms and Duality|Diagonal Representation of Polyforms and Duality]]. In general the vector toponome $F_G$ alone does not determine that value.
 
 ## Reading the spectrum
 
@@ -237,6 +244,8 @@ Moreover, $\gcd(\chi_{\mathrm A},\chi_{\text{B}})=\xi$: there are no shared nonz
 
 ## The first difference in rooted forests
 
+The [[en/Graph Transformations and Gluing/Chains of cores/The Laplacian Exponential in Graph Weaving#Distinguishing isomers before rooted evaluation|full toponomes of this pair already differ in grade three]]. Subtracting B from A gives $-x_3+2x_2x_1-x_1^3$. The coefficient is $-1+2-1=0$ in the vector normalization and $-4+12-8=0$ in the vertex normalization. Hence $p_3$ cannot yet detect the bend. [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Differences of SLR Chains#Why a bend appears in grade four|The same cancellation holds at every chain length]].
+
 Substituting (3) into (8) gives
 
 $$
@@ -255,7 +264,7 @@ The shortest cycle in either graph has length $6$, so every four-edge subset is 
 
 ![Component types of a four-edge forest and numbers of root choices](images/Root%20Weights%20of%20Four-Edge%20Forests.svg)
 
-**From ordinary to rooted forests.** The figure shows representatives of the five types of non-singleton component sizes. Any vertex of a component can serve as its root; the numbers of choices multiply. Isolated vertices bring the total to $14$ and contribute a factor of $1$. The shape of a tree within a component does not affect this factor.
+**Two normalizations of one table.** The figure shows the five forest types in grade four. The first column lists the sizes of their nontrivial components. Isolated vertices bring the total to $14$ and contribute a factor of $1$. A component's weight depends only on its size.
 
 | Non-singleton component sizes | Forests in A | Forests in B | Root choices |
 |---|---:|---:|---:|
@@ -265,13 +274,13 @@ The shortest cycle in either graph has length $6$, so every four-edge subset is 
 | $3,2,2$ | 888 | 880 | 12 |
 | $2,2,2,2$ | 429 | 435 | 16 |
 
-The ordinary sums of both columns are $1820$, whereas the difference of the rooted sums is
+Columns A and B both sum to $1820$, giving the same coefficient $f_4$. To compare $p_4$, multiply each row difference by the number of root choices in the last column and add the results
 
 $$
 -4\cdot5-3\cdot8+5\cdot9+8\cdot12-6\cdot16=1
 $$
 
-The matroid preserves the number of independent edge sets of each size. In general, it does not preserve the sizes of their vertex components. This is why equality of $F_G$ is compatible with different $P_G$ and spectra.
+The vector toponome $F_G$ counts independent edge sets of each size. In the vertex toponome $P_G$ the component sizes also matter. This is how the bend preserves $f_4$ and reduces $p_4$ by one.
 
 ### The same difference through spectral moments
 
@@ -317,6 +326,32 @@ $$
 $$
 
 again yields $p_4(\mathrm A)-p_4(\text{B})=1$.
+
+### What the fourth coefficient measures on other graphs
+
+For every graph with unit conductances, $p_4$ counts spanning forests with four edges, weighting each by the product of its component sizes. On six vertices such a forest has two components. Sizes $5+1$, $4+2$ and $3+3$ give weights $5$, $8$ and $9$. On a path we simply delete one edge. The two end cuts, the two next to them and the middle cut give $2\cdot5+2\cdot8+9=35$.
+
+> [!info] The same coefficient for three families
+> **Proposition.** For $n\ge5$ with unit conductances the values are
+>
+> | Graph | $p_4$ | At $n=6$ |
+> | --- | --- | ---: |
+> | Path $P_n$ | $\binom{2n-5}{4}$ | 35 |
+> | Cycle $C_n$ | $\dfrac{n}{n-4}\binom{2n-5}{4}$ | 105 |
+> | Complete graph $K_n$ | $\binom{n-1}{4}n^4$ | 6480 |
+
+Here $P_n$ denotes the path itself, while $P_G(t)$ with an argument denotes the vertex toponome of a graph. For $n<5$ a forest cannot have four edges. We derive the path and cycle formulas by counting components and use the [[en/Polyform Algebra and Combinatorics/Polynomial toponomes/Forest Coefficients and the Laplacian Polynomial#Complete graphs and Abel polynomials|known vertex toponome of the complete graph]].
+
+> [!note]- Proof of the formulas
+> **Proof.** The $m=n-4$ components of a path forest occur in a fixed order. Mark a root in each component and record how many vertices of that component lie to its left and right. This gives $2m$ nonnegative integers summing to $4$. Conversely, they specify all cuts and roots. Arranging $2m-1$ separators and four unit marks, allowing empty groups, gives $\binom{2m+3}{4}=\binom{2n-5}{4}$ choices.
+>
+> On the cycle, mark one of the $m$ deleted edges. Cutting there gives a path. Each of the $n$ possible marks yields all rooted forests of the path with four edges. Each rooted forest of the cycle is counted $m$ times, giving the factor $n/(n-4)$.
+>
+> The Laplacian of the complete graph has one zero eigenvalue and $n-1$ eigenvalues equal to $n$. Its vertex toponome is $(1+nt)^{n-1}$. Take the coefficient of $t^4$. $\square$
+
+Thus $p_4$ has a common meaning across graphs. To deduce the bend count we also use the fact that the graph is an open hexagonal chain of known length.
+
+The [check by types and by the Laplacian](https://github.com/magin67/pmg-notes/blob/v5/checks/isomer-spectra/verify_toponomes.py) compares direct forest enumeration with the characteristic polynomial for all three families at $5\le n\le10$.
 
 ## Eliminating the end cores and the squared difference
 
@@ -424,9 +459,9 @@ For $k\ne0$, block elimination gives $\chi_G=k^2\det\mathbf H_G$.
 
 The square already appears in the difference of the two reduced determinants. The factor $\chi_{C_5}$ comes from the particular expression $k(-d^2+dy+w^2-1)$ for an end hexagon. This explanation does not assume a subgraph $C_5$: both original graphs are bipartite and contain no odd cycles.
 
-## Rooted forest counts and the Kirchhoff index
+## Sum of the vertex toponome coefficients and the Kirchhoff index
 
-In general, $P_G(1)=(-1)^n\chi_G(-1)$. Here $n=14$ is even, so
+Setting $t=1$ in the vertex toponome adds its coefficients and gives the rooted forest count. In general $P_G(1)=(-1)^n\chi_G(-1)$. Here $n=14$ is even, so
 
 $$
 \begin{aligned}
@@ -438,7 +473,7 @@ $$
 
 This single number already distinguishes the specified pair. The example does not establish the same conclusion for the entire chain family.
 
-For a connected graph, the Kirchhoff index $\operatorname{Kf}(G)=\sum_{i<j}R_{ij}$ is expressed through rooted coefficients as $\operatorname{Kf}=np_{n-2}/p_{n-1}$; see [[en/Invariants, Decompositions, and Spectra/Spectra and diagonalization in polyform algebra/Eigenspaces, Projectors, and Reconstruction of Polyforms|Eigenspaces, Projectors, and Reconstruction of Polyforms]]. Hence
+For a connected graph, the Kirchhoff index $\operatorname{Kf}(G)=\sum_{i<j}R_{ij}$ is given by the two highest coefficients of the vertex toponome via $\operatorname{Kf}=np_{n-2}/p_{n-1}$; see [[en/Invariants, Decompositions, and Spectra/Spectra and diagonalization in polyform algebra/Eigenspaces, Projectors, and Reconstruction of Polyforms|Eigenspaces, Projectors, and Reconstruction of Polyforms]]. Hence
 
 $$
 \begin{aligned}
@@ -466,14 +501,14 @@ Thus the factorization for the straight configuration agrees with the known stru
 The [verification program](https://github.com/magin67/pmg-notes/blob/v5/checks/isomer-spectra/verify_three_hexagons.py) reconstructs the graphs from the cycles in (1). For each graph, it independently performs:
 
 1. Computation of $\det(\xi\mathbf I-\mathbf L)$ and its factorization in exact arithmetic.
-2. Enumeration of all $2^{16}=65536$ edge subsets: cyclic sets are discarded, ordinary forests receive weight $1$, and rooted forests weight $\prod_C|V(C)|$.
+2. Enumerate all $2^{16}=65536$ edge subsets and discard those containing a cycle. Each forest contributes $1$ to the vector toponome and $\prod_C|V(C)|$ to the vertex toponome at the corresponding power of the variable.
 3. Comparison of all coefficients, four-edge forest types, and values of $P_G(1)$.
 4. Verification of $\tau$, the radius by two rational formulas, the Kirchhoff index, and the first four spectral moments.
 5. Symbolic verification of end-block elimination, identity (13), and reconstruction of each full polynomial from $k^2\det\mathbf H_G$.
 
 The [calculation results](https://github.com/magin67/pmg-notes/blob/v5/checks/isomer-spectra/three-hexagons-results.json) retain complete matrices, edges, coefficients, and reference values. The [reproduction instructions](https://github.com/magin67/pmg-notes/blob/v5/checks/isomer-spectra/README.md) include generation of all three figures. Forest enumeration uses neither transfer matrices nor the proposed difference formula.
 
-For this pair, we have established different spectra with equal matroid parameters, explained the first difference in $p_4$, and derived the full difference (8). Sequential computation and closure on five coordinates are proved in [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Transfer to a New Boundary|Spectral Transfer to a New Boundary]]. A further question is the distinguishability of longer chains. Sufficiency of a fixed-pair passport, closure of transfer, and recovery of a configuration from one scalar polynomial are different statements; this note does not replace their proofs.
+The straight and bent chains share a vector toponome. Their vertex toponomes first differ by one in the coefficient $p_4$. [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Differences of SLR Chains#How the number of bends appears in the coefficients|At any length]], each additional bend accounts for one such unit. The calculation as a chain grows is given in [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Transfer to a New Boundary|Spectral Transfer to a New Boundary]]. Recovering a chain from the polynomial itself is a separate problem.
 
 Thematic entry points: [[en/Graph Transformations and Gluing/Graph Transformations and Gluing|Graph Transformations and Gluing]]; [[en/Invariants, Decompositions, and Spectra/Invariants, Decompositions, and Spectra|Invariants, Decompositions, and Spectra]].
 

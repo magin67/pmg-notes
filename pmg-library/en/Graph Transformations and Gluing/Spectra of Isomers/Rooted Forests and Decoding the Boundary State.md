@@ -1,15 +1,15 @@
 ---
 title: Rooted Forests and Decoding the Boundary State
 date: '2026-11-02'
-updated: 2026-11-18
-revision: 4
-translated_revision: 8
+updated: 2026-12-19
+revision: 5
+translated_revision: 9
 status: draft
 text_prepared_by: ChatGPT
 lang: en
 translation_key: isomer-spectra-rooted-decoding
 order: 5
-description: Rooted-forest meanings of five integer coordinates, invariant sectors, exact decoding, and a terminating reachability criterion.
+description: "The vertex toponome coefficient sum and four conditions on roots. Decoding the oriented word from five integers."
 ---
 
 Russian version: [[ru/Преобразования и сочленения графов/Спектры изомеров/Корневые леса и декодирование граничного состояния|Корневые леса и декодирование граничного состояния]].
@@ -18,25 +18,25 @@ Results, their status, and reading routes: [[en/Graph Transformations and Gluing
 
 A closed rule for transferring five spectral coordinates was obtained in [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Transfer to a New Boundary|Spectral Transfer to a New Boundary]], while [[en/Graph Transformations and Gluing/Spectra of Isomers/SLR Codes of Hexagonal Chains|SLR Codes of Hexagonal Chains]] fixed the letters, the ordering of seam endpoints, and the symmetries of a chain. Here we consider the inverse problem: can the sequence of attachments be recovered from the final boundary state?
 
-For open hexagonal chains, specialization at $\xi=-1$ is sufficient. With the signs chosen consistently, the five coordinates become integers that count rooted forests. They retain the entire oriented word: the signs of two linear expressions identify its last letter, and an inverse integer matrix removes one step. This statement has a general proof and is not restricted to the lengths covered by enumeration.
+The sum of the vertex toponome coefficients gives the first of five numbers. The other four arise by imposing conditions on the marked vertices when choosing roots. For open hexagonal chains these data at $\xi=-1$ suffice to recover the entire oriented word. The signs of two linear expressions identify the last letter, then an inverse integer matrix removes one step.
 
 > [!note] Which data recover the code
 > The full state contains five numbers on a **marked ordered boundary**. Its injectivity does not imply injectivity of the single number $P_G(1)$ or the characteristic polynomial $\chi_G$. These data do not retain the same boundary marking. The forest interpretations below rely on the classical matrix-forest theorems [1]; the specific algorithm for the chosen SLR transitions is proved separately. Neither a new proof nor an expression of known identities in PMG notation establishes scientific priority.
 
-## The chain, the boundary, and the rooted polynomial
+## The chain, its boundary and the vertex toponome
 
 We retain the model of [[en/Graph Transformations and Gluing/Chains of cores/Cores, Seams, and Admissible Chains|Cores, Seams, and Admissible Chains]]: cores $C_6$ form an open path, joined along edges; the two seams of an intermediate core have no common vertices; nonadjacent cores do not intersect. There are no additional identifications or closure. All conductances are one, and each shared edge is counted once. The number of cores is $N$, and the number of vertices is $n=4N+2$.
 
 For $N\ge2$, the full code has the form $w=Su$, where $u$ contains $N-2$ turn letters. The initial $S$ is a marker, not an operation on the state. For the active pair $(x,y)$, label the new core so that $(v_0,v_1)=(y,x)$; the outputs $L,S,R$ are respectively $(v_2,v_3),(v_3,v_4),(v_4,v_5)$. This convention is essential for all the matrices below.
 
-The rooted polynomial and the characteristic polynomial satisfy
+The vertex toponome and the characteristic polynomial satisfy
 
 $$
 P_G(t)=\det(\mathbf I_n+t\mathbf L_G),\qquad
 \chi_G(\xi)=\xi^nP_G(-1/\xi)
 $$
 
-For arbitrary $n$, we have $P_G(1)=(-1)^n\chi_G(-1)$. In our chains, $n$ is even, so the sign is positive. The ordinary forest polynomial $F_G(t)$ is not used here: it counts each spanning forest without multiplying by the number of choices of roots.
+For arbitrary $n$ we have $P_G(1)=(-1)^n\chi_G(-1)$. Our chains have even $n$, so the sign is positive. In the [[en/Polyform Algebra and Combinatorics/Polynomial toponomes/Vector and Vertex Normalizations of Toponomes#One-variable toponomes|vector toponome]] $F_G(t)$ each forest counts once. In the vertex toponome $P_G(t)$ the same forest counts once for each choice of roots.
 
 ## What the five coordinates count
 
@@ -48,7 +48,7 @@ $$
 
 The letters $a,b,c,d,e$ denote numerical coordinates in this note; in particular, the last coordinate $e$ does not denote the unit form of polyform algebra.
 
-> [!info] The rooted boundary state
+> [!info] Five numbers on the marked boundary
 > **Definition.** The five coordinates are defined by determinants and a cofactor:
 >
 > $$
@@ -64,7 +64,7 @@ The letters $a,b,c,d,e$ denote numerical coordinates in this note; in particular
 >
 > A hat denotes deletion of the corresponding rows and columns. The degrees of the remaining vertices are not recomputed.
 
-A spanning rooted forest contains all vertices of the graph and exactly one chosen root in each component, including isolated vertices. For unit conductances, the coordinates have the following meanings.
+A rooted spanning forest has one chosen root in every component, including isolated vertices. With unit conductances the first coordinate sums all coefficients of the vertex toponome. The other coordinates count forests subject to extra conditions.
 
 | Coordinate | Rooted forests counted |
 | --- | --- |
@@ -181,7 +181,7 @@ The initial marker $S$ in the code $Su$ and the final factor $\mathbf N_S$ in (9
 ### Jacobi's identity
 
 > [!info] A quadratic constraint
-> **Proposition.** Every rooted state satisfies
+> **Proposition.** Every boundary state in (3) satisfies
 >
 > $$
 > Q(\mathbf z):=ae-bc+d^2=0
@@ -211,7 +211,7 @@ It remains to justify why the signs always select the correct letter. The invari
 
 Invertibility of the matrices alone is insufficient to recover a word: we must first identify which matrix to invert. To do this, we find a region whose images under the three transitions are distinguished by signs.
 
-> [!info] The region of rooted states
+> [!info] Region of boundary states
 > **Definition.** Let $\mathcal K$ denote the cone defined by
 >
 > $$
@@ -422,10 +422,10 @@ The full polynomial boundary passport also distinguishes oriented words: equalit
 | --- | --- |
 | Five integer coordinates on the chosen boundary | Exact decoding and recognition of reachability for every length |
 | Five polynomial coordinates on the same boundary | Injectivity as a consequence of specialization |
-| A single characteristic polynomial $\chi_G$ | Recovery of the entire graph class is not proved |
-| A single number $P_G(1)$ | Recovery of the entire graph class is not proved |
+| The vertex toponome or, equivalently, the characteristic polynomial $\chi_G$ | Recovery of the graph class remains open in general |
+| Coefficient sum $P_G(1)$ at known length | Recovery of the graph class remains open in general |
 
-It was already shown in [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Differences of SLR Chains|Spectral Differences of SLR Chains]] that the spectrum determines the number of bends when $N$ is known. Recovering their order from a single polynomial or number remains a separate question. Minimality of the linear state and extension of this decoding method to other cores, seams, or closed chains are also open.
+As shown in [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Differences of SLR Chains|Spectral Differences of SLR Chains]], given $N$, the coefficient $p_4$ of the vertex toponome determines the number of bends. For a straight chain or a chain with one bend, [[en/Graph Transformations and Gluing/Spectra of Isomers/Locating a Bend in an SLR Chain by Counting Rooted Forests|the coefficient sum also determines the configuration]]. This remains open for arbitrary words, as do the minimal dimension of the linear state and decoding for other cores, seams or closed chains.
 
 In [[en/Graph Transformations and Gluing/Spectra of Isomers/Reconstructing a Chain from Its Boundary Response|Reconstructing a Chain from Its Boundary Response]], it is shown that the five integer coordinates can be recovered from three exact rational entries of the matrix $(\mathbf I+\mathbf L_G)^{-1}$ on the chosen boundary. Primitivity of the states restores the scale lost in normalization. That note also gives electrical and probabilistic interpretations and proves that there is no uniform positive error tolerance for chains of unbounded length.
 

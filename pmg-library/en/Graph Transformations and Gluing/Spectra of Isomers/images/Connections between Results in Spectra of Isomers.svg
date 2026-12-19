@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1040" viewBox="0 0 1200 1040" role="img" aria-labelledby="title desc">
-<title id="title">Connections between results in Spectra of Isomers</title><desc id="desc">A configuration gives matroid and boundary data. The boundary passport supports spectral calculation, boundary transfer, and decoding of the marked chain. The full integer vector at ξ=-1 is equivalent to three exact rational entries of the shifted response. Inverse problems from one polynomial or one number remain conjectural for arbitrary length.</desc>
+<title id="title">Connections between results in Spectra of Isomers</title><desc id="desc">Chains of equal length share a vector toponome. The vertex toponome determines the spectrum. Five integers at the marked end or three exact ratios recover the oriented code. Recovery from the vertex toponome or its coefficient sum remains conjectural for arbitrary lengths.</desc>
 <rect width="1200" height="1040" fill="white" />
 <g font-family="DejaVu Sans, Arial, sans-serif">
 <rect x="345" y="20" width="510" height="126" rx="16" fill="#f7f9fc" stroke="#dce4ed" />
@@ -13,9 +13,9 @@
 <rect x="20" y="240" width="330" height="165" rx="16" fill="#f7f9fc" stroke="#dce4ed" />
 <line x1="40.00" y1="260.00" x2="330.00" y2="260.00" stroke="#196bb9" stroke-width="4" stroke-linecap="round" />
 <text x="185.00" y="297.00" font-size="23" fill="#196bb9" text-anchor="middle" font-weight="bold">Matroid data</text>
-<text x="185.00" y="334.00" font-size="16.636" fill="#172b43" text-anchor="middle" font-weight="normal">Ordinary forests, spanning-tree</text>
-<text x="185.00" y="363.00" font-size="20" fill="#172b43" text-anchor="middle" font-weight="normal">count, and resistance radius</text>
-<text x="185.00" y="392.00" font-size="20" fill="#172b43" text-anchor="middle" font-weight="normal">Shared for fixed N</text>
+<text x="185.00" y="334.00" font-size="20" fill="#172b43" text-anchor="middle" font-weight="normal">Vector toponome F(t),</text>
+<text x="185.00" y="363.00" font-size="20" fill="#172b43" text-anchor="middle" font-weight="normal">tree count and radius</text>
+<text x="185.00" y="392.00" font-size="20" fill="#172b43" text-anchor="middle" font-weight="normal">Shared at fixed N</text>
 <rect x="435" y="240" width="330" height="165" rx="16" fill="#f7f9fc" stroke="#dce4ed" />
 <line x1="455.00" y1="260.00" x2="745.00" y2="260.00" stroke="#196bb9" stroke-width="4" stroke-linecap="round" />
 <text x="600.00" y="297.00" font-size="23" fill="#196bb9" text-anchor="middle" font-weight="bold">Boundary passport</text>
@@ -39,9 +39,9 @@
 <rect x="20" y="500" width="330" height="165" rx="16" fill="#f7f9fc" stroke="#dce4ed" />
 <line x1="40.00" y1="520.00" x2="330.00" y2="520.00" stroke="#196bb9" stroke-width="4" stroke-linecap="round" />
 <text x="185.00" y="557.00" font-size="20.868" fill="#196bb9" text-anchor="middle" font-weight="bold">Graph spectrum</text>
-<text x="185.00" y="594.00" font-size="20" fill="#172b43" text-anchor="middle" font-weight="normal">Characteristic polynomial</text>
-<text x="185.00" y="623.00" font-size="20" fill="#172b43" text-anchor="middle" font-weight="normal">↔ rooted polynomial</text>
-<text x="185.00" y="652.00" font-size="20" fill="#172b43" text-anchor="middle" font-weight="normal">Turns appear in the moments</text>
+<text x="185.00" y="594.00" font-size="20" fill="#172b43" text-anchor="middle" font-weight="normal">Vertex toponome P(t)</text>
+<text x="185.00" y="623.00" font-size="20" fill="#172b43" text-anchor="middle" font-weight="normal">determines χ(ξ)</text>
+<text x="185.00" y="652.00" font-size="19.350" fill="#172b43" text-anchor="middle" font-weight="normal">Bends show up in p₄</text>
 <rect x="435" y="500" width="330" height="165" rx="16" fill="#f7f9fc" stroke="#dce4ed" />
 <line x1="455.00" y1="520.00" x2="745.00" y2="520.00" stroke="#15815b" stroke-width="4" stroke-linecap="round" />
 <text x="600.00" y="557.00" font-size="23" fill="#15815b" text-anchor="middle" font-weight="bold">Full state</text>
@@ -66,10 +66,10 @@
 <polygon points="1015.00,748.00 1020.00,736.00 1010.00,736.00" fill="#172b43" />
 <rect x="20" y="760" width="330" height="175" rx="16" fill="#f7f9fc" stroke="#dce4ed" />
 <line x1="40.00" y1="780.00" x2="330.00" y2="780.00" stroke="#bc294b" stroke-width="4" stroke-linecap="round" />
-<text x="185.00" y="817.00" font-size="20" fill="#bc294b" text-anchor="middle" font-weight="bold">Scalar inverse problem</text>
-<text x="185.00" y="854.00" font-size="20" fill="#172b43" text-anchor="middle" font-weight="normal">From χ or P(1) with given N</text>
-<text x="185.00" y="883.00" font-size="20" fill="#172b43" text-anchor="middle" font-weight="normal">All lengths: conjectures</text>
-<text x="185.00" y="912.00" font-size="20" fill="#172b43" text-anchor="middle" font-weight="normal">Catalog: N ≤ 18</text>
+<text x="185.00" y="817.00" font-size="23" fill="#bc294b" text-anchor="middle" font-weight="bold">Inverse problem</text>
+<text x="185.00" y="854.00" font-size="20" fill="#172b43" text-anchor="middle" font-weight="normal">From P(t) or P(1) at fixed N</text>
+<text x="185.00" y="883.00" font-size="20" fill="#172b43" text-anchor="middle" font-weight="normal">General case open</text>
+<text x="185.00" y="912.00" font-size="20" fill="#172b43" text-anchor="middle" font-weight="normal">Checked for N ≤ 18</text>
 <rect x="435" y="760" width="745" height="175" rx="16" fill="#f7f9fc" stroke="#dce4ed" />
 <line x1="455.00" y1="780.00" x2="1160.00" y2="780.00" stroke="#15815b" stroke-width="4" stroke-linecap="round" />
 <text x="807.50" y="817.00" font-size="23" fill="#15815b" text-anchor="middle" font-weight="bold">Exact recovery of the marked chain</text>

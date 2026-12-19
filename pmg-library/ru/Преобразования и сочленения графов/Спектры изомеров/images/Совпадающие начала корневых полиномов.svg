@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="930" viewBox="0 0 1200 930" role="img" aria-labelledby="title desc">
-<title id="title">Совпадающие начала корневых полиномов</title><desc id="desc">Пара SSSL и SSLS различается в p8; пара SLSLL и SLLSR различается в p10. Предшествующие коэффициенты каждой пары совпадают.</desc>
+<title id="title">Совпадение первых коэффициентов вершинных топономов</title><desc id="desc">Пара SSSL и SSLS различается в p8; пара SLSLL и SLLSR различается в p10. Предшествующие коэффициенты каждой пары совпадают.</desc>
 <rect width="1200" height="930" fill="white"/>
 <g font-family="DejaVu Sans, Arial, sans-serif">
 <rect x="20" y="20" width="560" height="330" rx="16" fill="#f7f9fc" stroke="#dce4ed"/>

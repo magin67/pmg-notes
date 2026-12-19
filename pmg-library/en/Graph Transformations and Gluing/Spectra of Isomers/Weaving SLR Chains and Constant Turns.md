@@ -1,15 +1,15 @@
 ---
 title: Weaving SLR Chains and Constant Turns
 date: '2026-11-02'
-updated: 2026-11-18
-revision: 5
-translated_revision: 9
+updated: 2026-12-19
+revision: 6
+translated_revision: 10
 status: draft
 text_prepared_by: ChatGPT
 lang: en
 translation_key: weaving-slr-chains-and-constant-turn
 order: 7
-description: Path runners, plugs and sockets, constant SLR turns without a regular planar layout requirement, and exact spectral recurrences.
+description: "How weaving produces a straight step or a constant turn. A common vector toponome and different recurrences for characteristic polynomials."
 ---
 
 Russian version: [[ru/Преобразования и сочленения графов/Спектры изомеров/Плетение SLR-цепочек и постоянный поворот|Плетение SLR-цепочек и постоянный поворот]].
@@ -23,7 +23,7 @@ A layout of regular hexagons in one plane is not required. A spatial spiral prov
 > [!note] The result in plain language
 > Three things must be fixed for the repeated component: which contacts attach to the existing graph, where the next component attaches, and which contact is matched to which. The graph and its boundary data then grow by one fixed rule.
 >
-> Straight chains and chains with constant turns have the same spanning-tree recurrence. Their spectral recurrences differ. To compute the characteristic polynomial of the next chain, a few preceding polynomials suffice: four for a straight chain, and five for constant L or R, when the recurrence is linear and homogeneous. All these statements concern abstract graphs and require no planar layout.
+> At a given length the straight chain and the constant-turn chain have the same vector toponome. Their vertex toponomes depend on the configuration. This shows up in the characteristic polynomial recurrences. The minimal order of a homogeneous linear recurrence over $\mathbb Q(\xi)$ is four for a straight chain and five for constant L or R. These results concern abstract graphs and require no planar layout.
 
 The runner is defined in [[en/Graph Transformations and Gluing/Chains of cores/Weaving Graphs - Plug Socket and Recurrence|Weaving Graphs: Plug, Socket, and Recurrence]], the factorization law in [[en/Graph Transformations and Gluing/Chains of cores/The Laplacian Exponential in Graph Weaving|The Laplacian Exponential in Graph Weaving]], and the letter and orientation conventions in [[en/Graph Transformations and Gluing/Spectra of Isomers/SLR Codes of Hexagonal Chains|SLR Codes of Hexagonal Chains]]. Here we establish their precise correspondence and derive recurrences for the constant families.
 
@@ -107,7 +107,7 @@ P_{SLL}(1)=220348791,\qquad P_{SLR}(1)=220480560
 \tag{3}
 $$
 
-Here $P_G(t)=\det(\mathbf I+t\mathbf L_G)$ is the rooted forest polynomial. In both cases, $\tau=1189$. Equality of spanning-tree counts cannot detect an error in the contact matching.
+Here $P_G(t)=\det(\mathbf I+t\mathbf L_G)$ is the [[en/Polyform Algebra and Combinatorics/Polynomial toponomes/Forest Coefficients and the Laplacian Polynomial|vertex toponome]]. Its coefficient sums differ even though $\tau=1189$ in both cases. The spanning-tree count alone cannot detect an incorrect contact matching.
 
 The algebraic explanation uses the permutation
 
@@ -160,6 +160,8 @@ M_{G_N^{\alpha}}(t)=\mathcal W_{\alpha,t}^{\,N}\bigl(M_0(t)\bigr)
 $$
 
 The power means composition of attachment and relabeling operations. An ordinary power $M_K(t)^N$ on a fixed vertex set would give $\exp(NtL_K)$, changing conductances. New vertices are created by the growth operator itself.
+
+How does this exponential give the spectrum? Expanding the edge factors gives each forest of grade $j$ a factor $t^j$. Summing these contributions gives the vector toponome. Weighting each contribution by the product of the component sizes gives the vertex toponome. To continue weaving, we also retain [[en/Graph Transformations and Gluing/Chains of cores/The Laplacian Exponential in Graph Weaving#Rooted weights and five boundary coordinates|data at the two contacts]].
 
 ## Five coordinates and a power of one matrix
 
@@ -320,7 +322,7 @@ The subscript $1$ denotes the first coordinate; $\boldsymbol s_1=\mathbf U_S\bol
 
 ## Numerical specialization and minimality
 
-The number of vertices $n=4N+2$ is even. Hence at $\xi=-1$,
+To sum the coefficients of the vertex toponome, evaluate the characteristic polynomial at $\xi=-1$. The vertex count $n=4N+2$ is even, so
 
 $$
 c_N^\alpha:=P_{G_N^\alpha}(1)=\chi_N^\alpha(-1)
@@ -410,7 +412,7 @@ The correspondence between weaving and the SLR code, the formulas for constant f
 
 Recovery of configurations from moments and the characteristic polynomial is studied in [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Distinguishability of SLR Chains|Spectral Distinguishability of SLR Chains]]: formulas for partial recovery and insufficiency of any fixed number of leading coefficients are proved, and an exact catalog up to 18 cores is given. General distinguishability by the polynomial or by a single value remains conjectural.
 
-Continuation: [[en/Graph Transformations and Gluing/Spectra of Isomers/Periodic SLR Chains - Recurrences and Spectra|Periodic SLR Chains: Recurrences and Spectra]]. Exact recurrences are obtained for LR, SL, and LLS; the effects of end cores, cyclic shifts of the period, and growth of the number of rooted forests are discussed.
+The analysis continues in [[en/Graph Transformations and Gluing/Spectra of Isomers/Periodic SLR Chains - Recurrences and Spectra|Periodic SLR Chains: Recurrences and Spectra]]. Exact recurrences for LR, SL and LLS show how the end cores and the choice of starting point in a period affect the vertex toponome and the growth of its coefficient sum.
 
 ## Sources and related notes
 

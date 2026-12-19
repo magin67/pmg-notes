@@ -1,20 +1,20 @@
 ---
-title: "Locating a Bend in an SLR Chain by Counting Rooted Forests"
+title: "Locating an SLR Chain Bend from the Sum of the Vertex Toponome Coefficients"
 date: 2026-12-18
 updated: 2026-12-19
-revision: 2
-translated_revision: 2
+revision: 3
+translated_revision: 3
 status: draft
 text_prepared_by: ChatGPT
 lang: en
 translation_key: slr-bends-and-rooted-forests
 order: 10
-description: "At known length the rooted forest count locates a single bend in an open chain and distinguishes bend counts from zero through nine."
+description: "How the sum of the vertex toponome coefficients locates a single bend at known length and distinguishes it from two or more bends."
 ---
 
-Can one number tell us where a chain of hexagons turns? A chain of five cores has two essentially different positions for a single bend. Moving it from the second core to the third reduces the rooted forest count by $2\,092\,861$. We will see why the decrease is strict at every length and how to tell whether the chain really has just one bend.
+Can we locate a bend given only the **sum of the coefficients of the vertex toponome** and the length of the chain? A chain of five cores has two essentially different positions for a single bend. Moving it from the second core to the third decreases the sum by $2\,092\,861$. We show why the decrease is strict at every length and how to tell that there is exactly one bend.
 
-Russian version [[ru/Преобразования и сочленения графов/Спектры изомеров/Как распознать изгиб SLR-цепочки по числу корневых лесов|Как распознать изгиб SLR-цепочки по числу корневых лесов]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers series guide]]
+Russian version [[ru/Преобразования и сочленения графов/Спектры изомеров/Как распознать изгиб SLR-цепочки по числу корневых лесов|Как найти изгиб SLR-цепочки по сумме коэффициентов вершинного топонома]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers series guide]]
 
 ## What is given and what can be recovered
 
@@ -27,24 +27,24 @@ Consider an open chain of $N\ge2$ cycles $C_6$ with unit conductances. Neighbors
 
 By the [[en/Graph Transformations and Gluing/Spectra of Isomers/SLR Codes of Hexagonal Chains|classification of SLR chains]], an unmarked graph corresponds to the class $[u]$ of a word up to reversal and a simultaneous interchange of L and R. For a single bend it therefore suffices to find the unordered pair $\{m,k\}$.
 
-Let $P_G(t)=\det(\mathbf I_n+t\mathbf L_G)=\sum_j p_j(G)t^j$. By [Chebotarev and Shamis, Matrix-Forest Theorems, Theorem 5](https://arxiv.org/pdf/math/0602575#page=5) applied with conductances $t$, the coefficient $p_j(G)$ counts spanning forests with $j$ edges and one chosen root in each component. We compare the sum of all the coefficients with one particular coefficient.
+Take the [[en/Polyform Algebra and Combinatorics/Polynomial toponomes/Forest Coefficients and the Laplacian Polynomial|vertex toponome]] $P_G(t)=\det(\mathbf I_n+t\mathbf L_G)=\sum_j p_j(G)t^j$. By [Chebotarev and Shamis, Matrix-Forest Theorems, Theorem 5](https://arxiv.org/pdf/math/0602575#page=5) applied with conductances $t$, the coefficient $p_j(G)$ counts spanning forests with $j$ edges and one chosen root per component. The coefficient sum counts all such forests regardless of edge count. We can index the toponome by the full code of the chain including its marker.
 
 $$
 \begin{aligned}
-f(u)&=P_{G(Su)}(1),\qquad f_0=f(S^{N-2})\\
+P_{Su}(1)&=P_{G(Su)}(1)=\sum_j p_j(G(Su))\\
 Q_G(z)&=\det(z\mathbf I_n+\mathbf L_G)=z^nP_G(1/z)\\
 q_2(G)&=[z^2]Q_G(z)=p_{n-2}(G)
 \end{aligned}
 $$
 
-Thus $q_2$ counts rooted forests with two components. Its subscript specifies the number of components. In $P_G$ the same coefficient occurs at degree $n-2$.
+The vertex toponome $P_G$ indexes each forest by its edges and $Q_G$ by its components. Thus $q_2$ is the same coefficient as $p_{n-2}$ for forests with two components. We compare it with the sum of all coefficients. For the straight chain the sum is $P_{A_N}(1)$.
 
 ![Five cores with no bend, a bend at core two and a bend at core three](images/One%20Bend%20in%20a%20Chain%20of%20Five%20Cores.svg)
 
 The two seams of the turning core are red. The remaining shared edges are blue. The interior word appears above each chain.
 
 > [!example] Five cores, 22 vertices
-> | $u$ | Arms | $q_2$ | $f(u)$ |
+> | $u$ | Arms | $q_2$ | $P_{Su}(1)$ |
 > | --- | --- | ---: | ---: |
 > | SSS | No bend | $3\,937\,241$ | $19\,759\,932\,457$ |
 > | LSS | $1,3$ | $3\,875\,166$ | $19\,642\,931\,749$ |
@@ -52,13 +52,13 @@ The two seams of the turning core are red. The remaining shared edges are blue. 
 >
 > Among words with two or three bends the maximum is $19\,526\,619\,168$. It lies below both one-bend values. The numbers were computed directly from the Laplacians.
 
-> [!info] A single number at a known length
-> **Theorem 1.** Suppose two chains have the same number of cores $N$ and at least one of them has at most one bend. Then $f(u)=f(v)$ implies $[u]=[v]$. The number of bends in the other chain is unrestricted.
+> [!info] What the coefficient sum tells us at known length
+> **Theorem 1.** Suppose two chains have the same number of cores $N$ and at least one of them has at most one bend. Then $P_{Su}(1)=P_{Sv}(1)$ implies $[u]=[v]$. The number of bends in the other chain is unrestricted.
 
 > [!note]- Proof of Theorem 1 using two lemmas
-> **Proof.** By Lemma 1 below, the values for zero, one, and two or more bends lie in three disjoint ranges. At zero bends there is just one word. For one bend, Lemma 2 gives a strict decrease in $f$ as the bend moves from an end towards the center, so the pairs $\{m,k\}$ coincide. Reversal exchanges the arms and reflection changes the direction of the turn. $\square$
+> **Proof.** By Lemma 1 below, the values for zero, one, and two or more bends lie in three disjoint ranges. At zero bends there is just one word. For one bend, Lemma 2 gives a strict decrease in $P_{Su}(1)$ as the bend moves from an end towards the center, so the pairs $\{m,k\}$ coincide. Reversal exchanges the arms and reflection changes the direction of the turn. $\square$
 
-This proves a special case of both [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Distinguishability of SLR Chains#Two conjectures on full distinguishability|conjectures on full distinguishability]]. The characteristic polynomial $\chi_G(\xi)$ gives its degree $n$, the number of cores and the value $P_G(1)=\chi_G(-1)$ since $n$ is even. For the single number we assume that $N$ is given in advance.
+This proves a special case of both [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Distinguishability of SLR Chains#Two conjectures on full distinguishability|conjectures on full distinguishability]]. The vertex toponome of a connected graph has degree $n-1$, so it determines both the number of cores and the coefficient sum. The characteristic polynomial $\chi_G(\xi)$ gives the same sum $P_G(1)=\chi_G(-1)$ since $n$ is even. When only the sum is given, we assume $N$ is known.
 
 ## The cost of changing one letter
 
@@ -72,7 +72,7 @@ $$
 \mathbf r=(55,34,34,-2,21)\\
 \mathbf M(u)=\mathbf N_{\alpha_s}\cdots\mathbf N_{\alpha_1},\qquad
 \mathbf M(\varnothing)=\mathbf I_5\\
-\mathbf z(u)=\mathbf M(u)\mathbf z_0,\qquad f(u)=\mathbf r\mathbf z(u)
+\mathbf z(u)=\mathbf M(u)\mathbf z_0,\qquad P_{Su}(1)=\mathbf r\mathbf z(u)
 \end{gathered}
 $$
 
@@ -98,14 +98,14 @@ $$
 > **Proposition.** For any letter $\alpha$ we have
 >
 > $$
-> f(\ell\alpha r)=\mathbf x^{\mathsf T}\mathbf K\mathbf N_\alpha\mathbf y
+> P_{S\ell\alpha r}(1)=\mathbf x^{\mathsf T}\mathbf K\mathbf N_\alpha\mathbf y
 > $$
 >
 > Replacing S by L incurs the absolute loss
 >
 > $$
 > \begin{aligned}
-> &f(\ell S r)-f(\ell L r)\\
+> &P_{S\ell S r}(1)-P_{S\ell L r}(1)\\
 > &\quad=\tfrac12\big[(\mathbf p\mathbf x)(\mathbf q\mathbf y)
 > +(\mathbf q\mathbf x)(\mathbf p\mathbf y)\big]
 > \end{aligned}
@@ -145,13 +145,13 @@ $$
 > $$
 > \begin{gathered}
 > \delta_\alpha(\mathbf x,\mathbf y)=
-> \frac{f(\ell S r)-f(\ell\alpha r)}{f(\ell S r)}\\
+> \frac{P_{S\ell S r}(1)-P_{S\ell\alpha r}(1)}{P_{S\ell S r}(1)}\\
 > \frac1{210}<\delta_\alpha(\mathbf x,\mathbf y)<\frac1{120}
 > \end{gathered}
 > \tag{2}
 > $$
 >
-> The straight chain is the unique maximizer at its length. Every chain with one bend has more rooted forests than any chain of the same length with at least two bends.
+> The straight chain has the largest coefficient sum of the vertex toponome at its length. Every chain with a single bend has a larger sum than any chain of the same length with at least two bends.
 
 > [!note]- Proof of Lemma 1
 > **Proof.** Independent positive rescalings of the columns preserve the ratio in (2).
@@ -184,7 +184,7 @@ $$
 >
 >    $$
 >    \left(\frac{119}{120}\right)^b
->    <\frac{f(u)}{f_0}<
+>    <\frac{P_{Su}(1)}{P_{A_N}(1)}<
 >    \left(\frac{209}{210}\right)^b
 >    $$
 >
@@ -201,11 +201,11 @@ U_1=121,\quad U_2=10913,\quad U_3=966948
 \end{gathered}
 $$
 
-> [!info] A bend closer to the center gives fewer forests
+> [!info] The coefficient sum decreases as the bend approaches the middle
 > **Lemma 2.** For $m+k=N-1$ we have
 >
 > $$
-> f_0-P_{G_{m,k}}(1)=U_mU_k
+> P_{A_N}(1)-P_{G_{m,k}}(1)=U_mU_k
 > \tag{3}
 > $$
 >
@@ -287,11 +287,11 @@ $$
 >    Moving one core from the longer arm to the shorter one under this condition therefore increases the loss. $\square$
 
 > [!example] Reading a number from the table
-> For $N=5$ and $f(u)=19\,640\,838\,888$ we get $f_0-f(u)=119\,093\,569=10913^2$. The arms are equal, so the bend is at the third core. A bend at the second core would give a loss of $121\cdot966948=117\,000\,708$. Lemma 1 excludes any additional bends.
+> For $N=5$ and $P_{Su}(1)=19\,640\,838\,888$ we get $P_{A_N}(1)-P_{Su}(1)=119\,093\,569=10913^2$. The arms are equal, so the bend is at the third core. A bend at the second core would give a loss of $121\cdot966948=117\,000\,708$. Lemma 1 excludes any additional bends.
 
-In general, first compare the count with $f_0$, then look for the difference among the products $U_mU_{N-1-m}$ for $1\le m\le\lfloor(N-1)/2\rfloor$. If the count belongs to a chain of the given length and neither test finds a match, there are at least two bends.
+In general, first compare the count with $P_{A_N}(1)$, then look for the difference among the products $U_mU_{N-1-m}$ for $1\le m\le\lfloor(N-1)/2\rfloor$. If the count belongs to a chain of the given length and neither test finds a match, there are at least two bends.
 
-## What one coefficient of the spectral polynomial reveals
+## Locating a bend from the coefficient for two components
 
 The arm factorization has another form. It shows how the bend position affects forests with two components. Let $a_j$ count spanning trees of a straight arm including its terminal seam. By the [[en/Graph Transformations and Gluing/Chains of cores/Spanning-Tree Polynomials of Chains - Determinant and Recurrence|recurrence for chains of cycles]],
 
@@ -390,13 +390,13 @@ $$
 >
 >    It suffices that $r>5$ and $q<1/25$. Hence the positive sequence $B_j/r^j$ is strictly concave and, by the arithmetic-geometric mean inequality, strictly log-concave. Multiplication by $r^j$ preserves the latter property. As in Lemma 2, $B_{m+1}B_{k-1}>B_mB_k$ for $k\ge m+2$. By (4) the coefficient decreases. $\square$
 
-The [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Distinguishability of SLR Chains#Bends and adjacent turns in the same direction|fourth moment]], formula (7), tests the one-bend condition itself.
+Given $N$, the [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Differences of SLR Chains#How the number of bends appears in the coefficients|coefficient difference]] $p_4(A_N)-p_4(G)=b(u)$ gives the bend count directly. The same test follows from the [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Distinguishability of SLR Chains#Bends and adjacent turns in the same direction|fourth moment]] in (7).
 
 $$
 \operatorname{tr}(\mathbf L_G^4)=648N-228+4b(u)
 $$
 
-Thus, given $N$, one can use either the moment and $q_2$ or the single number $P_G(1)$. In the first case the exact bend count is available for any $b(u)$. In the second case we can sharpen the bounds on that count.
+Thus at known $N$ the two coefficients play different roles. The coefficient $p_4$ gives the bend count $b(u)$. If there is a single bend, $p_{n-2}=q_2$ locates it up to reversal. By Theorem 1 the sum $P_G(1)$ alone suffices for both tasks in this case.
 
 ## Two continuants for a straight arm
 
@@ -423,7 +423,7 @@ On each side of an arm of $m\ge1$ cores, number the $2m$ new vertices starting a
 
 The values across a rung agree in the symmetric part and have opposite signs in the antisymmetric part. Each rung therefore adds $0$ or $2$ to the respective diagonal. The terminal vertices have one fewer neighbor along their side.
 
-> [!info] An arm’s contribution to the rooted forest count
+> [!info] An arm’s contribution to the difference of coefficient sums
 > **Proposition.** Suppress the subscript $m$ on the four determinants in the table and write $A_m^{\ast}$ for twice the contribution of the arm. The star distinguishes the number from the straight chain $A_m$. Then
 >
 > $$
@@ -435,7 +435,7 @@ The values across a rung agree in the symmetric part and have opposite signs in 
 > \tag{6}
 > $$
 >
-> In particular, $f_0-P_{G_{m,k}}(1)=A_m^{\ast}A_k^{\ast}/4$. Each of $D_m^+,E_m^+$ satisfies the first recurrence below, and each of $D_m^-,E_m^-$ satisfies the second.
+> In particular, $P_{A_N}(1)-P_{G_{m,k}}(1)=A_m^{\ast}A_k^{\ast}/4$. Each of $D_m^+,E_m^+$ satisfies the first recurrence below, and each of $D_m^-,E_m^-$ satisfies the second.
 >
 > $$
 > \begin{aligned}
@@ -521,14 +521,14 @@ This explains why $U_m$ satisfies the same [[en/Graph Transformations and Gluing
 >
 >    We have $V_0=0$ and $V_m>0$ for $m\ge1$. The arithmetic mean of the neighbors is at least their geometric mean, so $V_m^2>V_{m-1}V_{m+1}$. Multiplication by $(\alpha\beta)^m/2$ preserves this inequality for $U_m$. Thus the ratios $U_{m+1}/U_m$ strictly decrease and the product in (3) grows as the arm lengths approach each other. $\square$
 
-## How many bends a single number distinguishes
+## How many bends the coefficient sum distinguishes
 
 > [!info] Ordering by bend count
 > **Theorem 3.** For chains of the same length,
 >
 > $$
 > b(u)<b(v),\ b(u)\le9
-> \implies f(u)>f(v)
+> \implies P_{Su}(1)>P_{Sv}(1)
 > $$
 >
 > Thus $N$ and $P_G(1)$ uniquely determine $\min\{b(u),10\}$. The result $10$ means “at least ten.”
@@ -572,7 +572,7 @@ This explains why $U_m$ satisfies the same [[en/Graph Transformations and Gluing
 >
 >    $$
 >    \begin{gathered}
->    \ell_b<f(u)/f_0<h_b\\
+>    \ell_b<P_{Su}(1)/P_{A_N}(1)<h_b\\
 >    \ell_b=0.99395\cdot0.99340^{b-1}\\
 >    h_b=0.99420\cdot0.99410^{b-1}
 >    \end{gathered}
@@ -589,7 +589,7 @@ This explains why $U_m$ satisfies the same [[en/Graph Transformations and Gluing
 > [!example] Where the ordering can first fail
 > For $N=13$, interior words of length 11 give the following exact values.
 >
-> | $u$ | $b(u)$ | $f(u)$ |
+> | $u$ | $b(u)$ | $P_{Su}(1)$ |
 > | --- | ---: | ---: |
 > | $L^{11}$ | 11 | $69\,655\,135\,952\,371\,258\,320\,283\,616$ |
 > | $SL^{10}$ | 10 | $70\,109\,167\,076\,258\,002\,463\,814\,957$ |

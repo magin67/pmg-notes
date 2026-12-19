@@ -1,30 +1,29 @@
 ---
 title: Spectral Distinguishability of SLR Chains
 date: '2026-11-02'
-updated: 2026-12-18
-revision: 6
-translated_revision: 10
+updated: 2026-12-19
+revision: 7
+translated_revision: 11
 status: draft
 text_prepared_by: ChatGPT
 lang: en
 translation_key: spectral-distinguishability-of-slr-chains
 order: 8
-description: Recovery of bend statistics from spectral moments, limitations of leading coefficients, an exact catalog up to 18 cores, and distinguishability
-  conjectures.
+description: "Bend and adjacent turn counts from the vertex toponome. Conjectures about reconstruction from all its coefficients and from their sum."
 ---
 
 Russian version: [[ru/Преобразования и сочленения графов/Спектры изомеров/Спектральная различимость SLR-цепочек|Спектральная различимость SLR-цепочек]].
 
 Results, their status, and reading routes: [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers: Results and Open Questions]].
 
-The Laplacian spectrum determines the number of bends in a hexagonal chain and the number of adjacent turns in the same direction. Both results have general proofs. Recovering the entire configuration from the spectrum remains a separate problem: exact enumeration up to 18 cores finds no collisions even for a single value of the rooted polynomial, but does not by itself settle the question for chains of arbitrary length.
+What does the vertex toponome tell us about an open chain? Given the length, the coefficient $p_4$ determines the bend count. Once this count is known, $p_6$ determines how many adjacent pairs turn in the same direction. We explain why a few coefficients suffice for these two conclusions and what is known about recovering the whole chain.
 
 > [!note] The result in plain language
-> The spectrum lets us count the turns in a chain and then determine how often a left turn is immediately followed by a left turn, or a right turn by a right turn. A fixed number of leading coefficients is provably insufficient to recover chains of all lengths.
+> All chains of a given length have the same vector toponome. The first few coefficients of the vertex toponome already distinguish some configurations. No fixed number of initial coefficients suffices at every length.
 >
-> The situation is different if all coefficients are used, or one exact integer obtained by summing them. Among all 16,150,725 chain classes with 2–18 cores, this integer never repeated. This is an exhaustive check of the stated range. A special case holds at every length. If the chain has at most one bend and the length is known, this number determines the entire chain up to reversal and reflection. The general conjecture remains open.
+> The coefficient sum includes every grade of the vertex toponome. Among the 16,150,725 classes of chains with 2 to 18 cores no sum occurred twice. One case is proved for every length. If the length is known and the chain has at most one bend, the sum determines the chain up to reversal and reflection. The general conjecture remains open.
 
-The problem continues [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Differences of SLR Chains|Spectral Differences of SLR Chains]] and [[en/Graph Transformations and Gluing/Spectra of Isomers/Weaving SLR Chains and Constant Turns|Weaving SLR Chains and Constant Turns]]. Recovery of an oriented word from five boundary numbers was already proved in [[en/Graph Transformations and Gluing/Spectra of Isomers/Rooted Forests and Decoding the Boundary State|Rooted Forests and Decoding the Boundary State]]. Here we study data without a marked boundary: the characteristic polynomial, its leading coefficients, and a single value.
+The comparison builds on [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Differences of SLR Chains|Spectral Differences of SLR Chains]] and [[en/Graph Transformations and Gluing/Spectra of Isomers/Weaving SLR Chains and Constant Turns|Weaving SLR Chains and Constant Turns]]. Recovery of the oriented word from five boundary values was proved in [[en/Graph Transformations and Gluing/Spectra of Isomers/Rooted Forests and Decoding the Boundary State|Rooted Forests and Decoding the Boundary State]]. Here the boundary is unmarked. We compare the initial coefficients of the vertex toponome, the whole vertex toponome and the sum of its coefficients.
 
 ## The class of chains and the meaning of distinguishability
 
@@ -52,9 +51,9 @@ An orbit may contain fewer than four words. Reflected or reversed descriptions o
 
 This is a reconstruction problem within a specified family. It is weaker than determination of a graph by its spectrum among all graphs, as studied in classical spectral theory [1, §1]. The ordinary spectrum retains neither the chosen chain end, the order of boundary contacts, nor the eigenvectors.
 
-## The spectrum, rooted coefficients, and a single number
+## The vertex toponome, the spectrum and the coefficient sum
 
-We use the Laplacian matrix $\mathbf L_G$, the characteristic polynomial $\chi_G$, and the rooted polynomial $P_G$:
+For the Laplacian matrix $\mathbf L_G$, write the characteristic polynomial $\chi_G$ and the vertex toponome $P_G$ as
 
 $$
 \chi_G(\xi)=\det(\xi\mathbf I_n-\mathbf L_G),\qquad
@@ -69,7 +68,7 @@ $$
 \tag{3}
 $$
 
-By the Chebotarev–Shamis matrix-forest theorem [2, Theorem 5], the coefficient $p_j$ counts spanning forests with $j$ edges and a chosen root in every component. A forest without chosen roots contributes the product of its component sizes. Thus $P_G$ differs from the ordinary forest polynomial, which has no such factor; see [[en/Polyform Algebra and Combinatorics/Polynomial toponomes/Forest Coefficients and the Laplacian Polynomial|Forest Coefficients and the Laplacian Polynomial]].
+In the [[en/Polyform Algebra and Combinatorics/Polynomial toponomes/Vector and Vertex Normalizations of Toponomes#One-variable toponomes|vertex normalization]], a forest with $j$ edges contributes the product of its component sizes to $p_j$. The vector normalization counts the same forest once. The identity between the vertex toponome $P_G$ and the determinant in (2) follows from the Chebotarev–Shamis matrix-forest theorem [2, Theorem 5], as explained in [[en/Polyform Algebra and Combinatorics/Polynomial toponomes/Forest Coefficients and the Laplacian Polynomial|Forest Coefficients and the Laplacian Polynomial]].
 
 Introduce the spectral moments
 
@@ -79,7 +78,7 @@ $$
 
 Here a power means matrix multiplication, not the polyform product. The Laplacian form $L_G$ and the operator with matrix $\mathbf L_G$ are related by the chosen coordinate representation, but their powers are not identified.
 
-Newton's identities relate the moments and rooted coefficients:
+Newton’s identities relate these moments to the coefficients of the vertex toponome
 
 $$
 jp_j=\sum_{k=1}^{j}(-1)^{k-1}p_{j-k}s_k
@@ -88,18 +87,18 @@ $$
 
 They follow by differentiating $\prod_i(1+t\lambda_i)$ and comparing coefficients. Thus, for the same $n$, equality of the first $r$ moments is equivalent to equality of $p_1,\ldots,p_r$. By (3), this compares characteristic-polynomial coefficients starting at the highest degrees.
 
-A separate scalar invariant is
+One can also retain just the sum of the coefficients
 
 $$
 P_G(1)=\sum_{j=0}^{n-1}p_j(G)=(-1)^n\chi_G(-1)=\chi_G(-1)
 \tag{5}
 $$
 
-The last equality uses evenness of $n=4N+2$. This is one exact integer, not a rounded numerical estimate. It involves every rooted coefficient.
+The last equality uses the fact that $n=4N+2$ is even. The sum is the total number of rooted forests. We compute it using exact integer arithmetic.
 
 ![The full boundary state, the spectrum, and a single value](images/Data%20for%20Distinguishing%20SLR%20Chains.svg)
 
-**Three reconstruction problems.** The full boundary state retains markings and admits proved decoding. For the two scalar spectral representations, a general inverse passage to the graph class remains conjectural. A value can always be computed from the polynomial; injectivity of that value on the family requires separate study.
+**Three reconstruction problems.** Five boundary values recover the oriented code. The vertex toponome and its coefficient sum are invariant under reflection and reversal. Do all the coefficients determine the chain up to these symmetries? At a given length, does their sum alone suffice?
 
 ## Bends and adjacent turns in the same direction
 
@@ -132,7 +131,7 @@ The parameters $b,h$ are invariant under all four operations (1), so they are de
 > \tag{7}
 > $$
 
-The dependence of $s_4$ on the number of bends was already established in [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Differences of SLR Chains#How the number of bends appears in the coefficients|How the number of bends appears in the coefficients]]. Below we give a general combinatorial derivation of (7), including the contribution of $h$. We use the classical method of counting closed walks through powers of the adjacency matrix [3, §1.3.3].
+The dependence of $s_4$ on the bend count and a direct count for $p_4$ appear in [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Differences of SLR Chains#How the number of bends appears in the coefficients|How the number of bends appears in the coefficients]]. We now derive (7), including the contribution of $h$, using the classical count of closed walks via powers of the adjacency matrix [3, §1.3.3].
 
 > [!note]- Proof of the moment formulas
 > **Proof.** Denote the degree of a vertex by $d_v$, the number of degree-$r$ vertices by $n_r$, and the number of edges with endpoint degrees $r,s$ by $m_{rs}$. All vertices have degree 2 or 3. The endpoints of the $N-1$ seams are distinct, so
@@ -236,6 +235,8 @@ The dependence of $s_4$ on the number of bends was already established in [[en/G
 > [!note]- Proof of the corollary
 > **Proof.** The recovery formulas follow from (7). With the same $N,b$, the values $s_1,\ldots,s_5$ coincide, so (4) gives equality of $p_1,\ldots,p_5$. Subtracting Newton's identities at $j=6$ leaves $6\Delta p_6=-\Delta s_6=-6\Delta h$. $\square$
 
+No eigenvalue computation is needed. First subtract the given chain’s $p_4$ from the straight chain’s $p_4$ at the same length to obtain $b$. Next choose a reference chain with the same $N,b$, alternating left and right bends followed by all the straight steps. It has $h=0$. By (11), its $p_6$ minus the corresponding coefficient of the given chain equals $h$.
+
 ![The same number of bends with different adjacent turn pairs](images/The%20Sixth%20Moment%20and%20Adjacent%20Turns.svg)
 
 **Two bends, different adjacencies.** In SLL, one endpoint of the middle seam has three degree-3 neighbors; SLR has no such endpoint. This local difference gives $\Delta h=1$, $\Delta s_6=6$, and $\Delta p_6=-1$. Blue marks seams; red marks degree-3 vertices and additional connections between them. The filled red vertex has three degree-3 neighbors.
@@ -334,7 +335,7 @@ For illustration, bound (14) already guarantees that some distinct classes have 
 
 For each $N$, choose the lexicographically least word in orbit (1), with letter order $S<L<R$. Then compute the integer (5), using the transfer proved in [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Transfer to a New Boundary|Spectral Transfer to a New Boundary]], specialized at $\xi=-1$ and normalized as in [[en/Graph Transformations and Gluing/Spectra of Isomers/Rooted Forests and Decoding the Boundary State|Rooted Forests and Decoding the Boundary State]].
 
-The initial state of a single hexagon is
+We start with the five boundary counts of a single hexagon
 
 $$
 \mathbf z_0=(320,144,144,56,55)^{\mathsf T}
@@ -393,28 +394,28 @@ It follows that neither the straight chain nor the helicene can share its spectr
 
 ## Two conjectures on full distinguishability
 
-> [!note] A working conjecture about the characteristic polynomial
-> **Conjecture 1.** For any two SLR chains in the specified class,
+> [!note] All coefficients of the vertex toponome
+> **Conjecture 1.** The vertex toponome determines an open SLR chain up to reflection and reversal. For any two chains in this class,
 >
 > $$
-> \chi_{G(Su)}=\chi_{G(Sv)}\quad\Longrightarrow\quad [u]=[v]
+> P_{G(Su)}=P_{G(Sv)}\quad\Longrightarrow\quad [u]=[v]
 > \tag{17}
 > $$
 >
-> Equality of the polynomials already ensures the same $n$ and the same $N$.
+> The chains are connected. The vertex toponome has degree $n-1$, so it determines both $n$ and $N$. By (3), the premise of (17) is equivalent to equality of the characteristic polynomials $\chi_G$, or of the Laplacian spectra with multiplicities.
 
-> [!note] A working conjecture about a single value
-> **Conjecture 2.** For every fixed $N$ and $|u|=|v|=N-2$,
+> [!note] The coefficient sum at a known length
+> **Conjecture 2.** Given the number of cores, the sum of the coefficients of the vertex toponome suffices. For each $N$ and $|u|=|v|=N-2$,
 >
 > $$
 > P_{G(Su)}(1)=P_{G(Sv)}(1)\quad\Longrightarrow\quad [u]=[v]
 > \tag{18}
 > $$
 
-Conjecture 2 is stronger than Conjecture 1: equal polynomials have equal values at $\xi=-1$. The converse does not follow. Equality of a single value for different, previously unknown $N$ is an even stronger question and is not included in (18).
+Conjecture 2 implies Conjecture 1. Equal vertex toponomes give the same length and the same coefficient sum. Recovering a chain from the sum without knowing $N$ would also require distinguishing graphs of different sizes. This is a separate question.
 
 > [!info] A proved case of both conjectures
-> **Corollary.** If at least one of the two chains has at most one bend, both conclusions hold at every length. Given $N$, the single value $P_G(1)$ determines the position of a single bend and rules out any additional bends. In general it determines $\min\{b,10\}$. See [[en/Graph Transformations and Gluing/Spectra of Isomers/Locating a Bend in an SLR Chain by Counting Rooted Forests|Locating a Bend in an SLR Chain by Counting Rooted Forests]] for the proofs.
+> **Corollary.** If at least one of the two chains has at most one bend, both conclusions hold at every length. Given $N$, the single value $P_G(1)$ determines the position of a single bend and rules out any additional bends. In general it determines $\min\{b,10\}$. See [[en/Graph Transformations and Gluing/Spectra of Isomers/Locating a Bend in an SLR Chain by Counting Rooted Forests|Locating an SLR Chain Bend from the Sum of the Vertex Toponome Coefficients]] for the proofs.
 
 The proved recovery of an oriented word from the full vector $\mathbf z$ proves neither (17) nor (18). Only one linear combination of the five coordinates is retained in (16). Distinct full states can have the same such combination; this must be excluded specifically on the set of admissible words, taking their orbits into account.
 
@@ -442,8 +443,8 @@ Independent construction of the Laplacian and computation of its determinant do 
 | Recovery of an oriented word from the full boundary state | Proved in a separate note for arbitrary length |
 | Given $N$, $P_G(1)$ identifies every straight or one-bend chain among all SLR chains of that length | Proved for arbitrary length |
 | $P_G(1)$ and $N$ determine $\min\{b,10\}$ | Proved. Strict ordering can fail at 10 and 11 bends |
-| Full spectral distinguishability for arbitrary length | Working Conjecture 1 |
-| Distinguishability by a single value for every fixed $N$ | Working Conjecture 2 |
+| Distinguishability by the vertex toponome at every length | Conjecture 1 |
+| Distinguishability by the coefficient sum for any fixed $N$ | Conjecture 2 |
 
 Scientific priority of the specific formulas and conjectures is not established here. The general problem of spectral determination, the moment method, Newton's identities, and the matrix-forest interpretation are classical foundations. The specific proofs and exact catalog concern the stated class of abstract SLR chains.
 

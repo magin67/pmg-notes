@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="930" viewBox="0 0 1200 930" role="img" aria-labelledby="title desc">
-<title id="title">Coinciding leading rooted coefficients</title><desc id="desc">The pair SSSL and SSLS differs at p8; the pair SLSLL and SLLSR differs at p10. Each pair shares all preceding coefficients.</desc>
+<title id="title">Matching initial coefficients of the vertex toponomes</title><desc id="desc">The pair SSSL and SSLS differs at p8; the pair SLSLL and SLLSR differs at p10. Each pair shares all preceding coefficients.</desc>
 <rect width="1200" height="930" fill="white" />
 <g font-family="DejaVu Sans, Arial, sans-serif">
 <rect x="20" y="20" width="560" height="330" rx="16" fill="#f7f9fc" stroke="#dce4ed" />

@@ -1,22 +1,22 @@
 ---
 title: Spectral Transfer to a New Boundary
 date: '2026-11-02'
-updated: 2026-11-18
-revision: 4
-translated_revision: 8
+updated: 2026-12-19
+revision: 5
+translated_revision: 9
 status: draft
 text_prepared_by: ChatGPT
 lang: en
 translation_key: isomer-spectra-boundary-transfer
 order: 2
-description: Five polynomial boundary coordinates and a closed transfer rule when a core is attached at two vertices and the active boundary changes.
+description: "What to retain beyond the vertex toponome when moving the output pair. Closure of five coordinates for attachment at two vertices."
 ---
 
 Russian version: [[ru/Преобразования и сочленения графов/Спектры изомеров/Спектральный перенос при смене границы|Спектральный перенос при смене границы]].
 
 Results, their status, and reading routes: [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers: Results and Open Questions]].
 
-In [[en/Graph Transformations and Gluing/Spectra of Isomers/Two Isomers of Three Hexagons|Two Isomers of Three Hexagons]], moving the second seam changed the characteristic polynomial while preserving the matroid parameters. To compute longer chains, we must transfer the data to a new output seam after each core is attached.
+In [[en/Graph Transformations and Gluing/Spectra of Isomers/Two Isomers of Three Hexagons|Two Isomers of Three Hexagons]], moving a seam preserved the vector toponome and changed the vertex toponome. Suppose we already know the vertex toponome of the assembled fragment. What further information do we need to compute it after attaching a new core?
 
 The five-polynomial passport and its gluing rule on a **fixed** pair are defined and proved in [[en/Graph Transformations and Gluing/Boundary polynomials and graph gluing/From the Forest Passport to Spectral Boundary Data|From the Forest Passport to Spectral Boundary Data]]. Here we prove closure of these coordinates when the pair **changes**. The essential conditions are that the new core meets the old fragment only at the input pair and that the new boundary lies in the attached core.
 
@@ -72,6 +72,8 @@ E&=\det(\mathbf M_G)_{JJ}
 $$
 
 Principal minors delete rows and columns **without recalculating the degrees of the remaining vertices**. The coordinate $D$ is an adjugate entry with its cofactor sign, not an unsigned minor. The empty determinant is $1$.
+
+The first coordinate $A$ is the characteristic polynomial of the graph. For $n$ vertices the same coefficients give the [[en/Polyform Algebra and Combinatorics/Polynomial toponomes/Forest Coefficients and the Laplacian Polynomial#Summing minors and the Laplacian polynomial|vertex toponome]] $P_G(t)=(-t)^n A(-1/t)$ after expansion. The vertices $a,b$ do not enter this formula. The other four coordinates refer to the pair retained for the next step.
 
 When $E\ne0$, the old interior is represented by the Schur complement
 
@@ -324,7 +326,7 @@ The passports $\mathbf T_3s_1$ and $\mathbf T_2s_1$ belong to the same two-hexag
 
 ![The same polynomial for two cores and different results after attaching a third](images/Spectral%20Memory%20of%20Two%20Hexagons.svg)
 
-**The difference is retained at the boundary until the next attachment.** The figure uses the numerical check $P_G(1)$, where $P_G(t)=\det(\mathbf I+t\mathbf L_G)$ is the rooted polynomial, not the ordinary forest polynomial. Equal values for two cores become different values for three after the same attachment rule is applied at the marked output.
+**Before and after attachment.** The figure compares the sums $P_G(1)$ of the coefficients of the vertex toponome $P_G(t)=\det(\mathbf I+t\mathbf L_G)$. With two cores we have one graph and one sum, but two choices of output pair. Attaching the third core by the same rule gives different sums.
 
 > [!info] From a boundary difference to a spectral difference
 > **Proposition.** Let $\mathbf r$ be the common first row of $\mathbf T_j$ in (12), and let
@@ -426,7 +428,7 @@ The Schur complement eliminates internal variables from a block linear system. I
 
 Transfer calculations of determinants are also classical. Molinari [2] expresses a block-tridiagonal determinant through the corresponding transfer matrix or a block of it. Here the specific coordinates differ: they are minors on the active pair. Polynomial closure follows from determinant multilinearity and Jacobi's identity, not from a special property of the ordinary forest passport.
 
-In PMG language, the result extends spectral boundary data and the connection between the characteristic polynomial and rooted grades. The transfer matrix itself acts on a vector of polynomials. Its product must not be identified with a product of Laplacian forms or with addition of Greenians.
+Five polynomials suffice for transfer. One gives the vertex toponome of the whole fragment. The other four retain information about the chosen contacts. Transfer matrices act on this polynomial vector. Matrix multiplication here, multiplication of Laplacian forms and addition of Greenians have different domains.
 
 ## Checks, established result, and continuation
 

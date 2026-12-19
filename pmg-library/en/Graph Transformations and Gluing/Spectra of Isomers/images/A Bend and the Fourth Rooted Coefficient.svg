@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
-<title id="title">A bend and the fourth rooted coefficient</title><desc id="desc">In an intermediate core, the endpoints of both seams have degree three. Opposite seams S have no extra edge between them. For L or R, there is exactly one such edge; m33 equals N−1+b.</desc>
+<title id="title">A bend and the fourth coefficient of the vertex toponome</title><desc id="desc">Seam endpoints have degree three. For L and R, one core edge joins endpoints of different seams. Each bend decreases the vertex toponome coefficient p₄ by one.</desc>
 <rect width="1200" height="500" fill="white" />
 <g font-family="DejaVu Sans, Arial, sans-serif">
 <rect x="20" y="20" width="360" height="390" rx="16" fill="#f7f9fc" stroke="#dce4ed" />
@@ -68,7 +68,7 @@
 <circle cx="1000.00" cy="297.00" r="7" fill="white" stroke="#bc294b" stroke-width="3" />
 <text x="1000.00" y="328.36" font-size="23" fill="#bc294b" text-anchor="middle" font-weight="normal">3</text>
 <text x="1000.00" y="369.00" font-size="23" fill="#196bb9" text-anchor="middle" font-weight="normal">Extra edges: 1</text>
-<text x="600.00" y="451.00" font-size="22" fill="#52657a" text-anchor="middle" font-weight="normal">Red edges: seams; blue: extra edge; vertex labels: degrees in the chain</text>
+<text x="600.00" y="451.00" font-size="22" fill="#52657a" text-anchor="middle" font-weight="normal">Red edges mark the seams. The blue edge joins their endpoints. Vertex labels give the degrees.</text>
 <text x="320.00" y="486.00" font-size="25" fill="#172b43" text-anchor="middle" font-weight="bold">m₃₃ = N − 1 + b</text>
-<text x="850.00" y="486.00" font-size="25" fill="#172b43" text-anchor="middle" font-weight="bold">tr(L⁴) = 648N − 228 + 4b</text>
+<text x="850.00" y="486.00" font-size="25" fill="#172b43" text-anchor="middle" font-weight="bold">p₄(S…S) − p₄(G) = b</text>
 </g></svg>
