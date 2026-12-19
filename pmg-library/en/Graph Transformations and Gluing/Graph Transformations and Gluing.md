@@ -2,8 +2,8 @@
 title: Graph Transformations and Gluing
 date: 2026-11-01
 updated: 2026-12-19
-revision: 16
-translated_revision: 16
+revision: 17
+translated_revision: 18
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -24,7 +24,7 @@ How do characteristics change when couplings vary, vertices are eliminated, or a
 - **[[en/Graph Transformations and Gluing/Laplacian, Greenian and Resistance Variations/Laplacian, Greenian and Resistance Variations|Laplacian, Greenian and Resistance Variations]]** (8 notes). Direct and inverse changes to couplings, the Greenian, and resistances; compatibility and conductance constraints.
 - **[[en/Graph Transformations and Gluing/Boundary polynomials and graph gluing/Boundary Polynomials and Graph Gluing|Boundary Polynomials and Graph Gluing]]** (6 notes). Data sufficient for contraction and gluing: the forest passport, its spanning-tree layer, and spectral data.
 - **[[en/Graph Transformations and Gluing/Chains of cores/Chains of Cores|Chains of Cores]]** (7 notes in each language). Admissible assemblies of cores, preserved parameters, weaving, the Laplacian exponential, spanning-tree recurrences, and chain closures.
-- **[[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers: Results and Open Questions]]** (10 substantive notes, a navigator, and 40 figures in each language). This continuation of Chains of Cores covers spectral transfer, SLR codes, boundary response, decoding, and periodic chains. At a known length the rooted forest count locates a single bend. General distinguishability remains open.
+- **[[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers: Results and Open Questions]]** (13 notes, a guide and 43 figures in each language). This continuation of Chains of Cores covers spectral transfer, SLR codes, toponome recurrences, boundary response, decoding and periodic chains. At known length the coefficient sum of the vertex toponome locates a single bend. For at most three bends the entire polynomial recovers the code up to reversal and reflection.
 
 ## Reading route
 

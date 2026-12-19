@@ -2,8 +2,8 @@
 title: Spectral Differences of SLR Chains
 date: '2026-11-02'
 updated: 2026-12-19
-revision: 6
-translated_revision: 10
+revision: 7
+translated_revision: 11
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -613,7 +613,7 @@ A [separate straightening check](https://github.com/magin67/pmg-notes/blob/v5/ch
 
 **Proved:** the change formula in an arbitrary context, rank $2$ of the local difference, the expansion of several changes, distinct recurrences for the two boundary conventions, the dependence of $p_4$ on the bend count, and divisibility of every pairwise difference by $\xi^2$. For straightening with suffix reflection we proved the factorization (26) and the strict inequalities in (25). Factorizations for specific pairs are also checked directly from the graph Laplacians.
 
-Given $N$, the coefficient $p_4$ of the vertex toponome determines the bend count. For chains with two or more bends, two questions remain. Does the vertex toponome determine the graph? Does the coefficient sum $P_G(1)$ suffice at a known length? Recovery from all five coordinates at the marked pair for $\xi=-1$ is proved in [[en/Graph Transformations and Gluing/Spectra of Isomers/Rooted Forests and Decoding the Boundary State|Rooted Forests and Decoding the Boundary State]].
+Given $N$, the coefficient $p_4$ of the vertex toponome determines the bend count. For [[en/Graph Transformations and Gluing/Spectra of Isomers/Recovering Two Bends from the Vertex Toponome|two]] and [[en/Graph Transformations and Gluing/Spectra of Isomers/Recovering Three Bends from the Vertex Toponome|three bends]] the whole vertex toponome determines the code up to reversal and reflection. This remains open from four bends onward. For the coefficient sum $P_G(1)$ at known length the question remains open from two bends onward. Recovery from all five coordinates at the marked pair for $\xi=-1$ is proved in [[en/Graph Transformations and Gluing/Spectra of Isomers/Rooted Forests and Decoding the Boundary State|Rooted Forests and Decoding the Boundary State]].
 
 Thematic entry points: [[en/Graph Transformations and Gluing/Graph Transformations and Gluing|Graph Transformations and Gluing]]; [[en/Invariants, Decompositions, and Spectra/Invariants, Decompositions, and Spectra|Invariants, Decompositions, and Spectra]].
 

@@ -600,5 +600,33 @@
       "Вход": "Input",
       "Выход": "Output"
     }
+  },
+  {
+    "source": "Граница и топономы гексагональной цепочки.svg",
+    "target": "Boundary and Toponomes of a Hexagonal Chain.svg",
+    "labels": {
+      "Три выхода и два значения вершинного топонома": "Three outputs and two values of the vertex toponome",
+      "На двух гексах P(1) одинаково. Выходы L и R меняют местами B и C. После добавления третьего гекса прямой выход S даёт большее значение P(1).": "On two hexagons P(1) is the same. Outputs L and R interchange B and C. After adding the third hexagon the straight output S gives a larger P(1).",
+      "Два гекса при t = 1     ·     P(1) = 28 435": "Two hexagons at t = 1     ·     P(1) = 28 435",
+      "После третьего гекса": "After the third hexagon"
+    }
+  },
+  {
+    "source": "Два изгиба и промежуток между ними.svg",
+    "target": "Two Bends and Their Separation.svg",
+    "labels": {
+      "Два изгиба на одних и тех же местах": "Two bends in the same positions",
+      "В словах SLSLS и SLSRS плечи имеют длину два. Между изгибами один прямой гекс. Синим выделены плечи, охрой выделен промежуток. Различие появляется в десятом коэффициенте.": "In SLSLS and SLSRS both arms have length two. One straight hexagon lies between the bends. The arms are blue and the gap is ochre. The first difference is in the tenth coefficient.",
+      "Одинаковые направления": "Same direction",
+      "Разные направления": "Opposite directions"
+    }
+  },
+  {
+    "source": "Три изгиба и порядок промежутков.svg",
+    "target": "Three Bends and the Order of the Gaps.svg",
+    "labels": {
+      "Какой промежуток примыкает к короткому плечу": "Which gap lies next to the shorter arm?",
+      "У слов RSLRS и RLSRS одинаковы длины плеч и набор промежутков. Порядок промежутков различен. В первом случае средний изгиб находится ровно посередине.": "The words RSLRS and RLSRS have the same arm lengths and the same set of gaps. The gaps occur in different orders. In the first chain the middle bend is exactly halfway along the chain."
+    }
   }
 ]

@@ -2,8 +2,8 @@
 title: Spectral Distinguishability of SLR Chains
 date: '2026-11-02'
 updated: 2026-12-19
-revision: 7
-translated_revision: 11
+revision: 8
+translated_revision: 12
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -416,6 +416,9 @@ Conjecture 2 implies Conjecture 1. Equal vertex toponomes give the same length a
 
 > [!info] A proved case of both conjectures
 > **Corollary.** If at least one of the two chains has at most one bend, both conclusions hold at every length. Given $N$, the single value $P_G(1)$ determines the position of a single bend and rules out any additional bends. In general it determines $\min\{b,10\}$. See [[en/Graph Transformations and Gluing/Spectra of Isomers/Locating a Bend in an SLR Chain by Counting Rooted Forests|Locating an SLR Chain Bend from the Sum of the Vertex Toponome Coefficients]] for the proofs.
+
+> [!info] What the whole polynomial gives
+> **Corollary for Conjecture 1.** It suffices that at least one chain have at most three bends. For equal vertex toponomes the degree gives the same length and $p_4$ gives the same bend count. Recovery of the positions and relative directions of turns has been proved for [[en/Graph Transformations and Gluing/Spectra of Isomers/Recovering Two Bends from the Vertex Toponome|two]] and [[en/Graph Transformations and Gluing/Spectra of Isomers/Recovering Three Bends from the Vertex Toponome|three bends]]. These cases remain open for Conjecture 2.
 
 The proved recovery of an oriented word from the full vector $\mathbf z$ proves neither (17) nor (18). Only one linear combination of the five coordinates is retained in (16). Distinct full states can have the same such combination; this must be excluded specifically on the set of admissible words, taking their orbits into account.
 
