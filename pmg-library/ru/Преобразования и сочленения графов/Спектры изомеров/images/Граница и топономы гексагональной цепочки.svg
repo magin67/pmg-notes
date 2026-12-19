@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="628" viewBox="0 0 1240 628" role="img" aria-labelledby="title desc">
+<title id="title">Три выхода и два значения вершинного топонома</title><desc id="desc">На двух гексах P(1) одинаково. Выходы L и R меняют местами B и C. После добавления третьего гекса прямой выход S даёт большее значение P(1).</desc>
+<rect width="1240" height="628" fill="white"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="620.00" y="48.00" font-size="30" fill="#172b43" text-anchor="middle" font-weight="bold">Два гекса при t = 1     ·     P(1) = 28 435</text>
+<rect x="20" y="80" width="388" height="528" rx="16" fill="#f7f9fc" stroke="#dce4ed"/>
+<text x="214.00" y="117.00" font-size="30" fill="#172b43" text-anchor="middle" font-weight="bold">L  ·  (v₂, v₃)</text>
+<polygon points="58.00,258.00 114.00,226.00 170.00,258.00 170.00,322.00 114.00,354.00 58.00,322.00" fill="#fff0d7"/>
+<polygon points="170.00,322.00 170.00,258.00 226.00,226.00 282.00,258.00 282.00,322.00 226.00,354.00" fill="#ddf4e9"/>
+<line x1="226" y1="226" x2="226" y2="162" stroke="#8495a9" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"/>
+<line x1="226" y1="162" x2="282" y2="130" stroke="#8495a9" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"/>
+<line x1="282" y1="130" x2="338" y2="162" stroke="#8495a9" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"/>
+<line x1="338" y1="162" x2="338" y2="226" stroke="#8495a9" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"/>
+<line x1="338" y1="226" x2="282" y2="258" stroke="#8495a9" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"/>
+<line x1="58.00" y1="258.00" x2="114.00" y2="226.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="114.00" y1="226.00" x2="170.00" y2="258.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="170.00" y1="258.00" x2="170.00" y2="322.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="170.00" y1="322.00" x2="114.00" y2="354.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="114.00" y1="354.00" x2="58.00" y2="322.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="58.00" y1="322.00" x2="58.00" y2="258.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="170.00" y1="322.00" x2="170.00" y2="258.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="170.00" y1="258.00" x2="226.00" y2="226.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="226.00" y1="226.00" x2="282.00" y2="258.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="282.00" y1="258.00" x2="282.00" y2="322.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="282.00" y1="322.00" x2="226.00" y2="354.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="226.00" y1="354.00" x2="170.00" y2="322.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="170.00" y1="258.00" x2="170.00" y2="322.00" stroke="#bc294b" stroke-width="7" stroke-linecap="round"/>
+<polygon points="170.00,303.00 160.00,283.00 180.00,283.00" fill="#bc294b"/>
+<line x1="226.00" y1="226.00" x2="282.00" y2="258.00" stroke="#196bb9" stroke-width="7" stroke-linecap="round"/>
+<polygon points="265.29,248.45 242.96,247.21 252.88,229.84" fill="#196bb9"/>
+<circle cx="58.00" cy="258.00" r="5" fill="white" stroke="#52657a" stroke-width="3"/>
+<circle cx="58.00" cy="322.00" r="5" fill="white" stroke="#52657a" stroke-width="3"/>
+<circle cx="114.00" cy="226.00" r="5" fill="white" stroke="#52657a" stroke-width="3"/>
+<circle cx="114.00" cy="354.00" r="5" fill="white" stroke="#52657a" stroke-width="3"/>
+<circle cx="170.00" cy="258.00" r="5" fill="white" stroke="#bc294b" stroke-width="3"/>
+<circle cx="170.00" cy="322.00" r="5" fill="white" stroke="#bc294b" stroke-width="3"/>
+<circle cx="226.00" cy="226.00" r="5" fill="white" stroke="#196bb9" stroke-width="3"/>
+<circle cx="226.00" cy="354.00" r="5" fill="white" stroke="#52657a" stroke-width="3"/>
+<circle cx="282.00" cy="258.00" r="5" fill="white" stroke="#196bb9" stroke-width="3"/>
+<circle cx="282.00" cy="322.00" r="5" fill="white" stroke="#52657a" stroke-width="3"/>
+<text x="114.00" y="299.00" font-size="26" fill="#52657a" text-anchor="middle" font-weight="bold">1</text>
+<text x="226.00" y="299.00" font-size="26" fill="#52657a" text-anchor="middle" font-weight="bold">2</text>
+<text x="282.00" y="203.00" font-size="26" fill="#52657a" text-anchor="middle" font-weight="bold">3</text>
+<text x="151.00" y="238.00" font-size="24" fill="#bc294b" text-anchor="middle" font-weight="bold">a</text>
+<text x="151.00" y="356.00" font-size="24" fill="#bc294b" text-anchor="middle" font-weight="bold">b</text>
+<text x="125.00" y="482.00" font-size="22" fill="#172b43" text-anchor="middle" font-weight="normal">B₊ = 12 331</text>
+<text x="303.00" y="482.00" font-size="22" fill="#172b43" text-anchor="middle" font-weight="normal">C₊ = 12 694</text>
+<line x1="50.00" y1="499.00" x2="378.00" y2="499.00" stroke="#d5e0ed" stroke-width="2" stroke-linecap="round"/>
+<text x="214.00" y="539.00" font-size="22" fill="#52657a" text-anchor="middle" font-weight="normal">После третьего гекса</text>
+<text x="214.00" y="582.00" font-size="28" fill="#196bb9" text-anchor="middle" font-weight="bold">P(1) = 2 504 096</text>
+<rect x="426" y="80" width="388" height="528" rx="16" fill="#f7f9fc" stroke="#dce4ed"/>
+<text x="620.00" y="117.00" font-size="30" fill="#172b43" text-anchor="middle" font-weight="bold">S  ·  (v₃, v₄)</text>
+<polygon points="464.00,258.00 520.00,226.00 576.00,258.00 576.00,322.00 520.00,354.00 464.00,322.00" fill="#fff0d7"/>
+<polygon points="576.00,322.00 576.00,258.00 632.00,226.00 688.00,258.00 688.00,322.00 632.00,354.00" fill="#ddf4e9"/>
+<line x1="688" y1="258" x2="744" y2="226" stroke="#8495a9" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"/>
+<line x1="744" y1="226" x2="800" y2="258" stroke="#8495a9" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"/>
+<line x1="800" y1="258" x2="800" y2="322" stroke="#8495a9" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"/>
+<line x1="800" y1="322" x2="744" y2="354" stroke="#8495a9" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"/>
+<line x1="744" y1="354" x2="688" y2="322" stroke="#8495a9" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"/>
+<line x1="464.00" y1="258.00" x2="520.00" y2="226.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="520.00" y1="226.00" x2="576.00" y2="258.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="576.00" y1="258.00" x2="576.00" y2="322.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="576.00" y1="322.00" x2="520.00" y2="354.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="520.00" y1="354.00" x2="464.00" y2="322.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="464.00" y1="322.00" x2="464.00" y2="258.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="576.00" y1="322.00" x2="576.00" y2="258.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="576.00" y1="258.00" x2="632.00" y2="226.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="632.00" y1="226.00" x2="688.00" y2="258.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="688.00" y1="258.00" x2="688.00" y2="322.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="688.00" y1="322.00" x2="632.00" y2="354.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="632.00" y1="354.00" x2="576.00" y2="322.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="576.00" y1="258.00" x2="576.00" y2="322.00" stroke="#bc294b" stroke-width="7" stroke-linecap="round"/>
+<polygon points="576.00,303.00 566.00,283.00 586.00,283.00" fill="#bc294b"/>
+<line x1="688.00" y1="258.00" x2="688.00" y2="322.00" stroke="#196bb9" stroke-width="7" stroke-linecap="round"/>
+<polygon points="688.00,303.00 678.00,283.00 698.00,283.00" fill="#196bb9"/>
+<circle cx="464.00" cy="258.00" r="5" fill="white" stroke="#52657a" stroke-width="3"/>
+<circle cx="464.00" cy="322.00" r="5" fill="white" stroke="#52657a" stroke-width="3"/>
+<circle cx="520.00" cy="226.00" r="5" fill="white" stroke="#52657a" stroke-width="3"/>
+<circle cx="520.00" cy="354.00" r="5" fill="white" stroke="#52657a" stroke-width="3"/>
+<circle cx="576.00" cy="258.00" r="5" fill="white" stroke="#bc294b" stroke-width="3"/>
+<circle cx="576.00" cy="322.00" r="5" fill="white" stroke="#bc294b" stroke-width="3"/>
+<circle cx="632.00" cy="226.00" r="5" fill="white" stroke="#52657a" stroke-width="3"/>
+<circle cx="632.00" cy="354.00" r="5" fill="white" stroke="#52657a" stroke-width="3"/>
+<circle cx="688.00" cy="258.00" r="5" fill="white" stroke="#196bb9" stroke-width="3"/>
+<circle cx="688.00" cy="322.00" r="5" fill="white" stroke="#196bb9" stroke-width="3"/>
+<text x="520.00" y="299.00" font-size="26" fill="#52657a" text-anchor="middle" font-weight="bold">1</text>
+<text x="632.00" y="299.00" font-size="26" fill="#52657a" text-anchor="middle" font-weight="bold">2</text>
+<text x="744.00" y="299.00" font-size="26" fill="#52657a" text-anchor="middle" font-weight="bold">3</text>
+<text x="557.00" y="238.00" font-size="24" fill="#bc294b" text-anchor="middle" font-weight="bold">a</text>
+<text x="557.00" y="356.00" font-size="24" fill="#bc294b" text-anchor="middle" font-weight="bold">b</text>
+<text x="531.00" y="482.00" font-size="22" fill="#172b43" text-anchor="middle" font-weight="normal">B₊ = 12 694</text>
+<text x="709.00" y="482.00" font-size="22" fill="#172b43" text-anchor="middle" font-weight="normal">C₊ = 12 694</text>
+<line x1="456.00" y1="499.00" x2="784.00" y2="499.00" stroke="#d5e0ed" stroke-width="2" stroke-linecap="round"/>
+<text x="620.00" y="539.00" font-size="22" fill="#52657a" text-anchor="middle" font-weight="normal">После третьего гекса</text>
+<text x="620.00" y="582.00" font-size="28" fill="#196bb9" text-anchor="middle" font-weight="bold">P(1) = 2 518 737</text>
+<rect x="832" y="80" width="388" height="528" rx="16" fill="#f7f9fc" stroke="#dce4ed"/>
+<text x="1026.00" y="117.00" font-size="30" fill="#172b43" text-anchor="middle" font-weight="bold">R  ·  (v₄, v₅)</text>
+<polygon points="870.00,258.00 926.00,226.00 982.00,258.00 982.00,322.00 926.00,354.00 870.00,322.00" fill="#fff0d7"/>
+<polygon points="982.00,322.00 982.00,258.00 1038.00,226.00 1094.00,258.00 1094.00,322.00 1038.00,354.00" fill="#ddf4e9"/>
+<line x1="1038" y1="418" x2="1038" y2="354" stroke="#8495a9" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"/>
+<line x1="1094" y1="322" x2="1150" y2="354" stroke="#8495a9" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"/>
+<line x1="1150" y1="354" x2="1150" y2="418" stroke="#8495a9" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"/>
+<line x1="1150" y1="418" x2="1094" y2="450" stroke="#8495a9" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"/>
+<line x1="1094" y1="450" x2="1038" y2="418" stroke="#8495a9" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"/>
+<line x1="870.00" y1="258.00" x2="926.00" y2="226.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="926.00" y1="226.00" x2="982.00" y2="258.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="982.00" y1="258.00" x2="982.00" y2="322.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="982.00" y1="322.00" x2="926.00" y2="354.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="926.00" y1="354.00" x2="870.00" y2="322.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="870.00" y1="322.00" x2="870.00" y2="258.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="982.00" y1="322.00" x2="982.00" y2="258.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="982.00" y1="258.00" x2="1038.00" y2="226.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="1038.00" y1="226.00" x2="1094.00" y2="258.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="1094.00" y1="258.00" x2="1094.00" y2="322.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="1094.00" y1="322.00" x2="1038.00" y2="354.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="1038.00" y1="354.00" x2="982.00" y2="322.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="982.00" y1="258.00" x2="982.00" y2="322.00" stroke="#bc294b" stroke-width="7" stroke-linecap="round"/>
+<polygon points="982.00,303.00 972.00,283.00 992.00,283.00" fill="#bc294b"/>
+<line x1="1094.00" y1="322.00" x2="1038.00" y2="354.00" stroke="#196bb9" stroke-width="7" stroke-linecap="round"/>
+<polygon points="1054.71,344.45 1067.12,325.84 1077.04,343.21" fill="#196bb9"/>
+<circle cx="870.00" cy="258.00" r="5" fill="white" stroke="#52657a" stroke-width="3"/>
+<circle cx="870.00" cy="322.00" r="5" fill="white" stroke="#52657a" stroke-width="3"/>
+<circle cx="926.00" cy="226.00" r="5" fill="white" stroke="#52657a" stroke-width="3"/>
+<circle cx="926.00" cy="354.00" r="5" fill="white" stroke="#52657a" stroke-width="3"/>
+<circle cx="982.00" cy="258.00" r="5" fill="white" stroke="#bc294b" stroke-width="3"/>
+<circle cx="982.00" cy="322.00" r="5" fill="white" stroke="#bc294b" stroke-width="3"/>
+<circle cx="1038.00" cy="226.00" r="5" fill="white" stroke="#52657a" stroke-width="3"/>
+<circle cx="1038.00" cy="354.00" r="5" fill="white" stroke="#196bb9" stroke-width="3"/>
+<circle cx="1094.00" cy="258.00" r="5" fill="white" stroke="#52657a" stroke-width="3"/>
+<circle cx="1094.00" cy="322.00" r="5" fill="white" stroke="#196bb9" stroke-width="3"/>
+<text x="926.00" y="299.00" font-size="26" fill="#52657a" text-anchor="middle" font-weight="bold">1</text>
+<text x="1038.00" y="299.00" font-size="26" fill="#52657a" text-anchor="middle" font-weight="bold">2</text>
+<text x="1094.00" y="395.00" font-size="26" fill="#52657a" text-anchor="middle" font-weight="bold">3</text>
+<text x="963.00" y="238.00" font-size="24" fill="#bc294b" text-anchor="middle" font-weight="bold">a</text>
+<text x="963.00" y="356.00" font-size="24" fill="#bc294b" text-anchor="middle" font-weight="bold">b</text>
+<text x="937.00" y="482.00" font-size="22" fill="#172b43" text-anchor="middle" font-weight="normal">B₊ = 12 694</text>
+<text x="1115.00" y="482.00" font-size="22" fill="#172b43" text-anchor="middle" font-weight="normal">C₊ = 12 331</text>
+<line x1="862.00" y1="499.00" x2="1190.00" y2="499.00" stroke="#d5e0ed" stroke-width="2" stroke-linecap="round"/>
+<text x="1026.00" y="539.00" font-size="22" fill="#52657a" text-anchor="middle" font-weight="normal">После третьего гекса</text>
+<text x="1026.00" y="582.00" font-size="28" fill="#196bb9" text-anchor="middle" font-weight="bold">P(1) = 2 504 096</text>
+</g></svg>
