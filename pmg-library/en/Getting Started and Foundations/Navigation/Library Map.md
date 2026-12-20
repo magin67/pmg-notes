@@ -2,8 +2,8 @@
 title: Library Map
 date: 2026-11-11
 updated: 2026-12-20
-revision: 23
-translated_revision: 110
+revision: 24
+translated_revision: 111
 status: published
 text_prepared_by: ChatGPT
 lang: en
@@ -20,7 +20,7 @@ The map shows which PMG directions are developed in the library, how they connec
 
 ## Library contents
 
-The library has 20 bilingual series, with 150 substantive notes in each language. Navigators, references, bibliographies, and programming examples are counted separately. The [[en/Getting Started and Foundations/Navigation/Thematic Index|Thematic Index]] provides the complete series list and search by tags.
+The library has 21 bilingual series, with 158 substantive notes in each language. Navigators, references, bibliographies, and programming examples are counted separately. The [[en/Getting Started and Foundations/Navigation/Thematic Index|Thematic Index]] provides the complete series list and search by tags.
 
 Definitions and conventions are recorded in [[en/Getting Started and Foundations/Foundations/Core specification|Core Specification]] and [[en/Getting Started and Foundations/Foundations/PMG terminology|Terminology]]. Series navigators give reading order and prerequisites.
 
@@ -83,6 +83,7 @@ One direction can span several series, and a series can cover several directions
 | С07 | **Spectra and diagonalization.** Operators, eigenspaces, diagonal grades, duality, reconstruction, cones, and projections. | [[en/Invariants, Decompositions, and Spectra/Spectra and diagonalization in polyform algebra/Spectra and Diagonalization in Polyform Algebra\|Spectra and Diagonalization in Polyform Algebra]] |
 | С08 | **Boundary polynomials and graph gluing.** Full forest states, contraction tests, pairing, coordinate reduction, and the passage to spectral data. | [[en/Graph Transformations and Gluing/Boundary polynomials and graph gluing/Boundary Polynomials and Graph Gluing\|Boundary Polynomials and Graph Gluing]] |
 | С09 | **Infinite lattices and limits.** A research direction. Models, limiting objects, and the possible PMG contribution require separate justification. | [[#Research ideas\|Research ideas]] |
+| С10 | **Hexagonal assemblies.** At cycle rank two, the degree, value and first derivative at $-1$ recover the vector toponome of the core graph without length bounds. At rank three, ten hexagons suffice for a counterexample through the second derivative. | [[en/Graph Transformations and Gluing/Hexagonal Assemblies/Hexagonal Assemblies\|Hexagonal Assemblies]] |
 
 ## Connections between directions
 
@@ -164,6 +165,8 @@ These questions extend beyond the agreed scope of the published series. “Plann
 **Directed-forest types (А03, А06).** Determine root and direction data sufficient for toponome products and study the full toponome under arc reversal. Investigate directed matroid inequalities and data realizability. Transpose invariance of the Laplacian polynomial is already proved. To investigate. [[en/Directed Graphs/Balanced graphs/Toponomes of Balanced Graphs and Directed Forests|Toponomes of Balanced Graphs and Directed Forests]]
 
 ### Gluing, chains, and limits
+
+**Hexagonal assemblies (С10).** [[en/Graph Transformations and Gluing/Hexagonal Assemblies/Three Cycles - How Many Derivatives Suffice|The derivative bounds]] at rank three cover at most 24 distinct edges on cycles and an arbitrary number of bridges. Does order three still suffice without the bound, and does order one suffice without twists? The [[en/Graph Transformations and Gluing/Hexagonal Assemblies/Three Cycles - A Counterexample on Ten Hexagons|ten-hexagon example]] leaves open recovery from the full vector toponome.
 
 **Spectral distinguishability and new cores (С01, С04, С08).** For open SLR chains, reconstruction from the full marked boundary state is proved. At each fixed size up to and including 18 cores, exhaustive enumeration found that $P_G(1)$ distinguishes the chains. For any given $N$ one value determines $\min\{b,10\}$, where $b$ counts bends, and identifies [[en/Graph Transformations and Gluing/Spectra of Isomers/Locating a Bend in an SLR Chain by Counting Rooted Forests|straight and one-bend chains]] among all chains of that length. The vertex toponome determines the code up to reversal and reflection for at most three bends. It remains open whether the entire polynomial suffices from four bends onward and whether the sum $P_G(1)$ at known length suffices from two bends onward. [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Distinguishability of SLR Chains|Spectral Distinguishability of SLR Chains]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Reconstructing a Chain from Its Boundary Response|Reconstructing a Chain from Its Boundary Response]]
 
