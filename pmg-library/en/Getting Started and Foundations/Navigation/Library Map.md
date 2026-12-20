@@ -1,9 +1,9 @@
 ---
 title: Library Map
 date: 2026-11-11
-updated: 2026-12-19
-revision: 22
-translated_revision: 109
+updated: 2026-12-20
+revision: 23
+translated_revision: 110
 status: published
 text_prepared_by: ChatGPT
 lang: en
@@ -20,7 +20,7 @@ The map shows which PMG directions are developed in the library, how they connec
 
 ## Library contents
 
-The library has 20 bilingual series, with 149 substantive notes in each language. Navigators, references, bibliographies, and programming examples are counted separately. The [[en/Getting Started and Foundations/Navigation/Thematic Index|Thematic Index]] provides the complete series list and search by tags.
+The library has 20 bilingual series, with 150 substantive notes in each language. Navigators, references, bibliographies, and programming examples are counted separately. The [[en/Getting Started and Foundations/Navigation/Thematic Index|Thematic Index]] provides the complete series list and search by tags.
 
 Definitions and conventions are recorded in [[en/Getting Started and Foundations/Foundations/Core specification|Core Specification]] and [[en/Getting Started and Foundations/Foundations/PMG terminology|Terminology]]. Series navigators give reading order and prerequisites.
 
@@ -77,7 +77,7 @@ One direction can span several series, and a series can cover several directions
 | С01 | **Chains of cores.** Admissible seams, boundary transfer, matroid invariance, spanning-tree recurrences, closures, and weaving. | [[en/Graph Transformations and Gluing/Chains of cores/Chains of Cores\|Chains of Cores]] |
 | С02 | **Matroid parameters and forest characteristics.** Cycle matroid, forest coefficients, power-sum parameters, edge characteristics, radius, and gluing laws. | [[en/Invariants, Decompositions, and Spectra/Matroid parameters and forest characteristics of graphs/Matroid Parameters and Forest Characteristics of Graphs\|Matroid Parameters and Forest Characteristics of Graphs]] |
 | С03 | **Spectra of paths and cycles.** Eigenmodes, projectors, and the Chebyshev relation between paths and cycles are developed in С07. | [[en/Invariants, Decompositions, and Spectra/Spectra and diagonalization in polyform algebra/Eigenmodes of Paths and Cycles\|Eigenmodes of Paths and Cycles]]<br>[[en/Invariants, Decompositions, and Spectra/Spectra and diagonalization in polyform algebra/Chebyshev Transformations of the Laplacian - From Path to Cycle\|Chebyshev Transformations of the Laplacian: From Path to Cycle]] |
-| С04 | **Spectra of isomers.** SLR classification, spectral transfer, decoding, boundary response, and periodic chains. [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Differences of SLR Chains#Straightening a bend and reflecting the suffix\|Straightening with suffix reflection]] increases all rooted forest coefficients $p_j$ for $4\le j\le n-2$. At a known length the coefficient sum of the vertex toponome [[en/Graph Transformations and Gluing/Spectra of Isomers/Locating a Bend in an SLR Chain by Counting Rooted Forests#Two continuants for a straight arm\|locates a single bend]]. For [[en/Graph Transformations and Gluing/Spectra of Isomers/Recovering Two Bends from the Vertex Toponome\|two]] and [[en/Graph Transformations and Gluing/Spectra of Isomers/Recovering Three Bends from the Vertex Toponome\|three bends]] the whole vertex toponome recovers the code up to reversal and reflection. | [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions\|Spectra of Isomers: Results and Open Questions]] |
+| С04 | **Spectra of isomers.** SLR classification, spectral transfer, decoding, boundary response, and periodic chains. [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Differences of SLR Chains#Straightening a bend and reflecting the suffix\|Straightening with suffix reflection]] increases all rooted forest coefficients $p_j$ for $4\le j\le n-2$. At a known length the coefficient sum of the vertex toponome [[en/Graph Transformations and Gluing/Spectra of Isomers/Locating a Bend in an SLR Chain by Counting Rooted Forests#Two continuants for a straight arm\|locates a single bend]]. For [[en/Graph Transformations and Gluing/Spectra of Isomers/Recovering Two Bends from the Vertex Toponome\|two]] and [[en/Graph Transformations and Gluing/Spectra of Isomers/Recovering Three Bends from the Vertex Toponome\|three bends]] the whole vertex toponome recovers the code up to reversal and reflection. If every interior hexagon bends and direction changes at most twice, the [[en/Graph Transformations and Gluing/Spectra of Isomers/Subwords of the SLR Code and Coefficients of the Vertex Toponome#A bend at every step and at most two changes of direction\|vertex toponome evaluated at 5]] suffices at known $N$. | [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions\|Spectra of Isomers: Results and Open Questions]] |
 | С05 | **Bipartite spectra and mutual projections.** A spectral continuation of Г01. The underlying projections, induced couplings, and shared spanning-tree parameter are developed. | [[en/Resistance Geometry and Duality/Spaces/Couplings Within One Part of a Bipartite Graph\|Couplings Within One Part of a Bipartite Graph]] |
 | С06 | **Metric characteristics and centralities.** Graph and vertex parameters, degree potential, density, compactness, and two forms of vertex removal. A joint series with Г03-Г04. | [[en/Resistance Geometry and Duality/Metric parameters/Metric Parameters of Graphs\|Metric Parameters of Graphs]] |
 | С07 | **Spectra and diagonalization.** Operators, eigenspaces, diagonal grades, duality, reconstruction, cones, and projections. | [[en/Invariants, Decompositions, and Spectra/Spectra and diagonalization in polyform algebra/Spectra and Diagonalization in Polyform Algebra\|Spectra and Diagonalization in Polyform Algebra]] |

@@ -628,5 +628,15 @@
       "Какой промежуток примыкает к короткому плечу": "Which gap lies next to the shorter arm?",
       "У слов RSLRS и RLSRS одинаковы длины плеч и набор промежутков. Порядок промежутков различен. В первом случае средний изгиб находится ровно посередине.": "The words RSLRS and RLSRS have the same arm lengths and the same set of gaps. The gaps occur in different orders. In the first chain the middle bend is exactly halfway along the chain."
     }
+  },
+  {
+    "source": "Два кратчайших пути в LRL.svg",
+    "target": "Two Shortest Paths in LRL.svg",
+    "labels": {
+      "Два кратчайших пути в LRL": "Two shortest paths in LRL",
+      "От x до y пять рёбер. Слева путь идёт по длинной стороне среднего гекса. Справа он дважды переходит по шву и проходит короткую сторону каждого гекса.": "Both paths from x to y have five edges. The left path takes the long side of the middle hexagon. The right path switches sides twice at the seams and takes each short side.",
+      "Два перехода между сторонами": "Switching sides twice",
+      "Вдоль одной стороны": "Staying on one side"
+    }
   }
 ]

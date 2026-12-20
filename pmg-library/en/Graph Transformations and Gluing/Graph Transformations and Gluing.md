@@ -2,8 +2,8 @@
 title: Graph Transformations and Gluing
 date: 2026-11-01
 updated: 2026-12-20
-revision: 18
-translated_revision: 19
+revision: 19
+translated_revision: 20
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -24,7 +24,7 @@ How do characteristics change when couplings vary, vertices are eliminated, or a
 - **[[en/Graph Transformations and Gluing/Laplacian, Greenian and Resistance Variations/Laplacian, Greenian and Resistance Variations|Laplacian, Greenian and Resistance Variations]]** (8 notes). Direct and inverse changes to couplings, the Greenian, and resistances; compatibility and conductance constraints.
 - **[[en/Graph Transformations and Gluing/Boundary polynomials and graph gluing/Boundary Polynomials and Graph Gluing|Boundary Polynomials and Graph Gluing]]** (6 notes). Data sufficient for contraction and gluing: the forest passport, its spanning-tree layer, and spectral data.
 - **[[en/Graph Transformations and Gluing/Chains of cores/Chains of Cores|Chains of Cores]]** (7 notes in each language). Admissible assemblies of cores, preserved parameters, weaving, the Laplacian exponential, spanning-tree recurrences, and chain closures.
-- **[[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers: Results and Open Questions]]** (13 notes in three parts, one guide and 43 figures in each language). This series continues Chains of Cores. An SLR code lets us compute the [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions#Part I. Toponomes and spectra of chains|toponomes and spectra of chains]]. The two inverse problems ask how to [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions#Part II. Reconstruction from boundary data|recover the code from boundary data]] and how to [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions#Part III. Spectral distinguishability of chains|distinguish chains by their vertex toponomes]].
+- **[[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions|Spectra of Isomers: Results and Open Questions]]** (14 notes in three parts, one guide and 44 figures in each language). This series continues Chains of Cores. An SLR code lets us compute the [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions#Part I. Toponomes and spectra of chains|toponomes and spectra of chains]]. The two inverse problems ask how to [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions#Part II. Reconstruction from boundary data|recover the code from boundary data]] and how to [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions#Part III. Spectral distinguishability of chains|distinguish chains by their vertex toponomes]].
 
 ## Reading route
 

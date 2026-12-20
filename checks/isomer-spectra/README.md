@@ -12,7 +12,7 @@ python checks/isomer-spectra/draw_english.py
 
 This requires Matplotlib and Pillow. `figure-labels-en.json` contains the English labels, titles, and accessible descriptions. Graph geometry and numerical data are shared with the Russian illustrations. The growth plot is redrawn from `periodic-slr-results.json` with English labels and decimal points; it introduces no new computation of the underlying exact values.
 
-`python checks/isomer-spectra/verify_translation.py` checks formula parity, table numbers, proof-callout structure, language pairs, links, image paths, and unchanged geometry of the 43 translated SVG diagrams. This standard-library check supplements the mathematical checks below; translation parity is not a new proof of the shared results.
+`python checks/isomer-spectra/verify_translation.py` checks formula parity, table numbers, proof-callout structure, language pairs, links, image paths, and unchanged geometry of the 44 translated SVG diagrams. This standard-library check supplements the mathematical checks below; translation parity is not a new proof of the shared results.
 
 The Russian note is `pmg-library/ru/Преобразования и сочленения графов/Спектры изомеров/Два изомера трёх шестиугольников.md`.
 The input consists solely of the explicitly listed cycles, with shared edges counted once.
@@ -453,7 +453,7 @@ straight and single-bend words for 8–14 cores, and the three examples
 with 13 cores that disprove strict ordering beyond nine bends.
 The verification writes no output files. The two drawing commands regenerate
 the five-core diagram and the English figures respectively. The current
-series contains thirteen notes, a guide and 43 figures per language.
+series contains fourteen notes, a guide and 44 figures per language.
 
 ## Straightening a bend and the two straight-arm recurrences
 
@@ -493,4 +493,46 @@ python -B checks/isomer-spectra/verify_slr_multiple_bends.py
 
 The first check compares the vector and vertex recurrences with forest enumeration, boundary minors and Laplacians. The second checks the transfer identities and formal series used in the two proofs. It constructs the graphs independently and compares the predicted first unequal coefficients for every pair of inequivalent words of the same length with the same bend count through twelve hexagons. The finite comparisons check examples and do not replace the proofs.
 
-To rebuild the three pairs of diagrams run `draw_slr_toponome_recurrences.py` and `draw_slr_multiple_bends.py` in this directory, followed by `draw_english.py` for all English figures. Run `verify_translation.py` to check the thirteen notes and guide in both languages.
+To rebuild the three pairs of diagrams run `draw_slr_toponome_recurrences.py` and `draw_slr_multiple_bends.py` in this directory, followed by `draw_english.py` for all English figures. Run `verify_translation.py` to check the fourteen notes and guide in both languages.
+
+## Subwords of the SLR code
+
+Run from the repository root with the usual NetworkX and SymPy dependencies.
+
+~~~sh
+python -B checks/isomer-spectra/verify_slr_subwords.py
+python -B checks/isomer-spectra/verify_translation.py
+~~~
+
+Words omit the leading marker. The empty string denotes two hexagons and
+Python `None` denotes one. The verifier uses the matrices of
+`verify_slr_toponome_recurrences.py` and the separate unit-edge constructor
+of `verify_slr_code.py`. It reads no private files and writes no results.
+
+- Compare the logarithmic expansion through degree 14 on 2,562 nonempty
+  symmetry classes through length 8. Compute the first two coefficients
+  of each local weight independently by shortest paths on the inner graph
+  and polynomial arithmetic on 7,564 classes through length 9.
+- For four example pairs, compare all coefficients with the characteristic
+  polynomial of the negative graph Laplacian and the value at 5 with a
+  direct determinant. Check the first difference and value at 5 on 819
+  two-run and 97,097 three-run pairs through length 28. Check 2,880 pairs
+  of positions with one longer run, 3 to 18 runs, ordinary lengths 1 to 4
+  and increases 1 to 3.
+- The finite calculations used **in the proofs** are separate.
+  `shift_certificate` verifies the second compound matrix and ten initial
+  congruences, `size_certificate` verifies the pairing and rational bounds
+  on the 16 corners, and `last_case` verifies the recurrence test at 1
+  and the initial residues for the exceptional carry.
+
+Some evaluations pack coefficients in base 2 raised to a fixed bit width.
+Each coefficient is at most P(1) by nonnegativity, and P(1) is at most
+4 raised to the vertex count by Hadamard's inequality for the positive
+definite matrix I+L. The code checks this bound for products and scalar
+factors before extracting signed digits. This argument does not assume
+that base-five digits recover polynomial coefficients.
+
+To regenerate the Russian diagram, run `draw_slr_subwords.py` in this
+directory. Then run `draw_english.py` for the English SVGs. Both use
+the same geometry for the two shortest paths and translate the labels,
+title, and accessible description.

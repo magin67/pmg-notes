@@ -1,9 +1,9 @@
 ---
 title: Thematic Index
 date: 2026-11-01
-updated: 2026-12-19
-revision: 31
-translated_revision: 32
+updated: 2026-12-20
+revision: 32
+translated_revision: 33
 status: published
 text_prepared_by: ChatGPT
 lang: en
@@ -36,7 +36,7 @@ This index groups series by their main question. Each series has one primary hom
 
 ## Primary home of each series
 
-The library has 20 bilingual series, with 149 substantive notes in each language. Navigators, references, bibliographies, and programming examples are counted separately.
+The library has 20 bilingual series, with 150 substantive notes in each language. Navigators, references, bibliographies, and programming examples are counted separately.
 
 | Series | Section | Notes |
 | --- | --- | ---: |
@@ -57,7 +57,7 @@ The library has 20 bilingual series, with 149 substantive notes in each language
 | [[en/Graph Transformations and Gluing/Laplacian, Greenian and Resistance Variations/Laplacian, Greenian and Resistance Variations\|Laplacian, Greenian and Resistance Variations]] | [[en/Graph Transformations and Gluing/Graph Transformations and Gluing\|Graph Transformations and Gluing]] | 8 |
 | [[en/Graph Transformations and Gluing/Boundary polynomials and graph gluing/Boundary Polynomials and Graph Gluing\|Boundary Polynomials and Graph Gluing]] | [[en/Graph Transformations and Gluing/Graph Transformations and Gluing\|Graph Transformations and Gluing]] | 6 |
 | [[en/Graph Transformations and Gluing/Chains of cores/Chains of Cores\|Chains of Cores]] | [[en/Graph Transformations and Gluing/Graph Transformations and Gluing\|Graph Transformations and Gluing]] | 7 |
-| [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions\|Spectra of Isomers]] | [[en/Graph Transformations and Gluing/Graph Transformations and Gluing\|Graph Transformations and Gluing]] | 13 |
+| [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions\|Spectra of Isomers]] | [[en/Graph Transformations and Gluing/Graph Transformations and Gluing\|Graph Transformations and Gluing]] | 14 |
 | [[en/Directed Graphs/Balanced graphs/Balanced Graphs\|Balanced Graphs]] | [[en/Directed Graphs/Directed Graphs\|Directed Graphs]] | 13 |
 | [[en/Directed Graphs/Digraph Polyforms/Digraph Polyforms\|Digraph Polyforms]] | [[en/Directed Graphs/Directed Graphs\|Directed Graphs]] | 8 |
 

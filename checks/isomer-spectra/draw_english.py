@@ -1,4 +1,4 @@
-"""Reproduce the 43 English SVGs without changing graph or numerical data.
+"""Reproduce the 44 English SVGs without changing graph or numerical data.
 
 Native SVG text is translated from the reviewed Russian figures. Font sizes
 may be reduced to keep translated labels within the original text width.
@@ -94,8 +94,8 @@ def main():
             growth_plot(entry)
         else:
             translate_svg(entry)
-    assert len(LABELS) == 43
-    print('PASS: 43 English SVGs; translated labels and accessible descriptions; shared exact data.')
+    assert len(LABELS) == 44
+    print('PASS: 44 English SVGs; translated labels and accessible descriptions; shared exact data.')
 
 
 if __name__ == '__main__':
