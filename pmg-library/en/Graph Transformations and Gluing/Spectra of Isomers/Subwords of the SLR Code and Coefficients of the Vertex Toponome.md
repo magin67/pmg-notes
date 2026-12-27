@@ -1,9 +1,9 @@
 ---
 title: "Subwords of the SLR Code and Coefficients of the Vertex Toponome"
 date: 2026-12-20
-updated: 2026-12-20
-revision: 1
-translated_revision: 1
+updated: 2026-12-27
+revision: 2
+translated_revision: 2
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -425,6 +425,7 @@ $$
 
 The counts are constrained. For example, $n_u(v)-\sum_{\alpha\in\{S,L,R\}}n_u(v\alpha)$ is 1 if $v$ ends the word and 0 otherwise. Thus merely comparing the number of equations with the number of counts does not settle the problem. General injectivity of $P_G(t)$ and sufficiency of $P_G(5)$ alone at known $N$ remain open.
 
+When the words differ by reflection of one symmetric interval, [[en/Graph Transformations and Gluing/Spectra of Isomers/How Many Vertex Toponome Coefficients Determine the SLR Code#Reflecting a symmetric interval|cancellation of contributions]] can be tracked through the first difference. For distinct classes it occurs no later than $p_{4N-10}$. The same shortest path count explains [[en/Graph Transformations and Gluing/Spectra of Isomers/How Many Vertex Toponome Coefficients Determine the SLR Code#How the number 12 depends on the core size|the role of cycle size]] in the two-bend example.
 ## Provenance and verification
 
 Expansion (1) follows by telescoping differences over intervals of the word. Formulas (2) and (3) are derived here from traces of Laplacian powers. The recovery proofs use this expansion and the vertex toponome recurrence from the first part of the series. Scientific priority has not been investigated separately.

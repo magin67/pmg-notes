@@ -651,5 +651,16 @@
       "Шов отражения": "Reflection seam",
       "Хвост": "Suffix"
     }
+  },
+  {
+    "source": "Кратчайший путь и степень разности.svg",
+    "target": "Shortest Path and Degree of the Difference.svg",
+    "labels": {
+      "Кратчайший путь между крайними швами": "Shortest path between the outer seams",
+      "У двух одинаковых поворотов кратчайший путь проходит по обеим коротким сторонам. В трёх примерах его длина равна 2, 4 и 2.": "For two turns in the same direction, the shortest path takes both short sides. Its length in the three examples is 2, 4 and 2.",
+      "Крайние швы": "Outer seams",
+      "Общий шов": "Shared seam",
+      "Кратчайший путь": "Shortest path"
+    }
   }
 ]

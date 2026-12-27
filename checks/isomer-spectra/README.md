@@ -567,3 +567,40 @@ These finite tests do not establish recovery from one value at 1 for two
 bends of arbitrary length. The proof using the difference requires both
 graphs. To regenerate the new diagram run `draw_slr_reflection.py` here,
 then `draw_english.py` to translate all figures.
+
+## Initial coefficients of the vertex toponome
+
+From the repository root, with NumPy, SymPy and NetworkX installed:
+
+    python -B checks/isomer-spectra/verify_slr_prefix.py
+    python -B checks/isomer-spectra/verify_slr_prefix.py --max-n 20
+
+The first invocation checks the catalogue through 13 cores and runs the
+proof checks. The second extends the catalogue to 20 (allow at least
+2 GB of available RAM). Neither invocation writes files. The expected
+counts in slr-prefix-results.json are checked against recomputed rows.
+
+* Direct construction uses reversed seam endpoints and unit edges. It
+  checks adjacent and nonadjacent contacts, sizes, connectivity via a
+  nonzero linear coefficient, the examples, affine ranks for N = 7 and
+  30 pairs of even cycles of lengths 6, 8, 10 and 12 with all allowed
+  shifts and 0, 1 or 2 straight cycles between the two bends.
+* For marked symmetric intervals the first signed difference predicted
+  from the surrounding letters is compared with the recurrence on 630625
+  occurrences (internal lengths 1 through 10, leftmost marked letter L).
+  Four-bend tests cover the 14056 normalized cases with gap orders
+  (d,d,e) and (d,e,d), d < e, opposite short-gap signs, all three signs
+  changed and N-1 <= 25. In 706 cases the difference moves to grade 4e+4.
+  The straight-end proof uses symbolic matrix identities. The search
+  at k = 4h and h = 1 through 4 is only an additional check.
+* In the catalogue, each word is assembled from two halves using the
+  pairing K. Self-adjointness and the terminal row are checked exactly.
+  A shared prefix through D = 4N-10 implies equal P(2) modulo
+  2**min(64,D+1). All repeated residues are resolved by comparing
+  the exact coefficients packed in base 2**(8N+8). Only the filtering
+  step uses uint64 arithmetic. The 145307288 classes cover 4 <= N <= 20
+  with comparisons within a fixed length. This is distinct from the
+  P(1) catalogue and does not prove the conjecture for larger N.
+
+Run draw_slr_prefix.py in this directory to regenerate the Russian SVG.
+Its translated labels are in figure-labels-en.json for draw_english.py.

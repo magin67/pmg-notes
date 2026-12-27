@@ -2,8 +2,8 @@
 title: "Suffix Reflection and Extremal Vertex Toponomes"
 date: 2026-12-27
 updated: 2026-12-27
-revision: 1
-translated_revision: 1
+revision: 2
+translated_revision: 2
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -263,6 +263,26 @@ $$
 > By (1), removing any change of direction strictly decreases $P_w(t)$ for $t>0$. The reverse operation strictly increases it. For $p_j$ in the stated range the step is strict exactly when $4g+6\le j$. Thus every prescribed choice is necessary, and once these choices are made the remaining ones can be varied without affecting the coefficient. $\square$
 
 For example, in grade six only the last pair of turns matters in LSLL and LSRR. Both chains minimize $p_6$ at these bend positions. In grade ten both pairs count, and of the two chains only LSLL still attains the minimum.
+
+## Recovering directions from the gaps
+
+Suppose the bend positions are known. Let $f_i$ indicate whether two successive turns agree. It is 1 for equal directions and 0 for opposite directions. There are $g_i$ straight hexagons between these turns.
+
+> [!info] First difference at prescribed bend positions
+> **Corollary.** Compare two words at these positions with labels $f_i$ and $f'_i$. If the label lists differ, put
+>
+> $$
+> g=\min_{f_i\ne f'_i}g_i,\qquad c=\sum_{g_i=g}(f_i-f'_i)
+> $$
+>
+> The coefficients agree below grade $4g+6$. At that grade $p_{4g+6}(w')-p_{4g+6}(w)=c$. For pairwise distinct $g_i$, the first $4N-10$ coefficients suffice to recover all directions up to global reflection for any number of bends.
+
+> [!note]- Proof and reconstruction procedure
+> **Proof.** Change the differing labels one at a time by suffix reflection. By (1) each step has first term $(f_i-f'_i)t^{4g_i+6}$. Sum the differences. For distinct lengths a single contribution remains at the lowest degree. Since $g\le N-4$, the index is at most $4N-10$.
+>
+> Order the gaps by increasing $g_i$. At each step retain the known labels and temporarily set the remaining ones to zero. Compare the calculated coefficient $p_{4g_i+6}$ with the given one. Equality means the current label is zero. If the given coefficient is one smaller, the label is one. The longer gaps cannot yet affect this coefficient. Choosing the first turn now determines all the others. $\square$
+
+For LSLL and LSRR first check the last pair of turns using $p_6$, then the first pair using $p_{10}$. Equal lengths allow cancellation. When $c=0$, [[en/Graph Transformations and Gluing/Spectra of Isomers/How Many Vertex Toponome Coefficients Determine the SLR Code#Reflecting a symmetric interval|subword contributions]] and the [[en/Graph Transformations and Gluing/Spectra of Isomers/How Many Vertex Toponome Coefficients Determine the SLR Code#Four bends at prescribed positions|four-bend comparison]] can resolve some cases.
 
 ## When only the number of hexagons is fixed
 

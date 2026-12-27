@@ -1,9 +1,9 @@
 ---
 title: Spectral Distinguishability of SLR Chains
 date: '2026-11-02'
-updated: 2026-12-20
-revision: 9
-translated_revision: 13
+updated: 2026-12-27
+revision: 10
+translated_revision: 14
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -327,7 +327,7 @@ $$
 
 The theorem concerns a fixed number of coefficients counted from $p_1$. It does not assert that cospectral chains exist: the number of coefficients of the full polynomial grows with $N$. Nor does it exclude distinguishability by $P_G(1)$, which sums coefficients of every order and itself grows in digit length.
 
-For illustration, bound (14) already guarantees that some distinct classes have the same first ten moments at $N=152$. This is a crude sufficient bound, not a minimal size. Unlike the table of explicit pairs, the proof does not exhibit the colliding words.
+Bound (14) guarantees a pair with the same first ten moments at $N=152$. An [[en/Graph Transformations and Gluing/Spectra of Isomers/How Many Vertex Toponome Coefficients Determine the SLR Code#A pair attaining the bound|explicit construction]] gives a stronger result. For the words $LS^gL$ and $LS^gR$ without the initial marker, with $g=N-4$, the first difference occurs at $p_{4N-10}$. Already at $N=6$ the internal words LSSL and LSSR share their first thirteen coefficients. Whether $p_1,\ldots,p_{4N-10}$ suffice for all chains at every length $N\ge4$ is a [[en/Graph Transformations and Gluing/Spectra of Isomers/How Many Vertex Toponome Coefficients Determine the SLR Code#The initial segment|separate conjecture]].
 
 ## An exact catalog up to 18 cores
 
@@ -417,6 +417,8 @@ Conjecture 2 implies Conjecture 1. Equal vertex toponomes give the same length a
 
 > [!info] What the whole polynomial gives
 > **Corollary for Conjecture 1.** It suffices that at least one chain have at most three bends. For equal vertex toponomes the degree gives the same length and $p_4$ gives the same bend count. Recovery of the positions and relative directions of turns has been proved for [[en/Graph Transformations and Gluing/Spectra of Isomers/Recovering Two Bends from the Vertex Toponome|two]] and [[en/Graph Transformations and Gluing/Spectra of Isomers/Recovering Three Bends from the Vertex Toponome|three bends]]. These cases remain open for Conjecture 2.
+
+For $N\ge4$ [[en/Graph Transformations and Gluing/Spectra of Isomers/How Many Vertex Toponome Coefficients Determine the SLR Code#At most three bends|the initial coefficients]] $p_1,\ldots,p_{4N-10}$ suffice for at most three bends. With four bends the bound is proved for [[en/Graph Transformations and Gluing/Spectra of Isomers/How Many Vertex Toponome Coefficients Determine the SLR Code#Four bends at prescribed positions|recovering directions at prescribed positions]]. A [[en/Graph Transformations and Gluing/Spectra of Isomers/How Many Vertex Toponome Coefficients Determine the SLR Code#Exact computation and the open question|separate enumeration]] verifies sufficiency for all chains with $4\le N\le20$. The coefficient sum catalogue above ends at 18 cores.
 
 The proved recovery of an oriented word from the full vector $\mathbf z$ proves neither (17) nor (18). Only one linear combination of the five coordinates is retained in (16). Distinct full states can have the same such combination; this must be excluded specifically on the set of admissible words, taking their orbits into account.
 

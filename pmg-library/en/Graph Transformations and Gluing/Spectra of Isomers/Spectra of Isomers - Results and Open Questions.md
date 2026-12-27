@@ -2,8 +2,8 @@
 title: 'Spectra of Isomers: Results and Open Questions'
 date: '2026-11-02'
 updated: 2026-12-27
-revision: 13
-translated_revision: 14
+revision: 14
+translated_revision: 15
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -23,7 +23,7 @@ For open chains with a fixed number of hexagons, the **vector toponome** $F_G(t)
 
 ## Contents and reading routes
 
-The series has 15 notes. Choose a part by the data you have.
+The series has 16 notes. Choose a part by the data you have.
 
 - [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions#Part I. Toponomes and spectra of chains|I. The SLR code is known]]. How do we compute the toponomes and the spectrum?
 - [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectra of Isomers - Results and Open Questions#Part II. Reconstruction from boundary data|II. Data at a marked boundary are known]]. How do we recover the code and the length of the chain?
@@ -68,6 +68,7 @@ Neither end of the chain is marked. The aim is to recover the code up to reversa
 | [[en/Graph Transformations and Gluing/Spectra of Isomers/Recovering Three Bends from the Vertex Toponome\|Recovering Three Bends from the Vertex Toponome]] | How to recover the order of the gaps and the directions of the turns |
 | [[en/Graph Transformations and Gluing/Spectra of Isomers/Subwords of the SLR Code and Coefficients of the Vertex Toponome\|Subwords of the SLR Code and Coefficients of the Vertex Toponome]] | When a subword first appears and how to recover a chain with many bends but few changes of direction |
 | [[en/Graph Transformations and Gluing/Spectra of Isomers/Suffix Reflection and Extremal Vertex Toponomes\|Suffix Reflection and Extremal Vertex Toponomes]] | How to compare turn directions and find the chains with the smallest and largest coefficients |
+| [[en/Graph Transformations and Gluing/Spectra of Isomers/How Many Vertex Toponome Coefficients Determine the SLR Code\|How Many Vertex Toponome Coefficients Determine the SLR Code?]] | The bound $4N-10$, the origin of degree 12 and checks through 20 hexagons |
 
 **Why the fourth coefficient?** On [[en/Graph Transformations and Gluing/Spectra of Isomers/Two Isomers of Three Hexagons#What the fourth coefficient measures on other graphs|paths, cycles and complete graphs]] it counts four-edge forests by the same rule. For chains, a [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Differences of SLR Chains#Why a bend appears in grade four|direct count]] explains why adjacency between endpoints of two seams first matters here. In the full toponome the types are still separate and [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Differences of SLR Chains#What the full toponome retains before types are combined|a bend is already visible in grade three]].
 
@@ -80,7 +81,7 @@ At fixed bend positions, [[en/Graph Transformations and Gluing/Spectra of Isomer
 > [!note] What can already be recovered
 > At a given length, each bend reduces the coefficient $p_4$ of the vertex toponome by one relative to the straight chain. Once the bend count is known, $p_6$ gives the number of adjacent pairs turning in the same direction. Straightening a bend and reflecting the suffix strictly increases every $p_j$ for $4\le j\le n-2$, where $n$ is the vertex count.
 >
-> Given the length, the coefficient sum $P_G(1)$ alone identifies a straight chain or locates a single bend. Taken together, the coefficients recover the code of every chain with at most three bends up to reversal and reflection.
+> Given the length, the coefficient sum $P_G(1)$ alone identifies a straight chain or locates a single bend. For $N\ge4$ [[en/Graph Transformations and Gluing/Spectra of Isomers/How Many Vertex Toponome Coefficients Determine the SLR Code#At most three bends|the initial coefficients]] $p_1,\ldots,p_{4N-10}$ recover the code of any chain with at most three bends up to reversal and reflection.
 >
 > If every interior hexagon bends and direction changes at most twice, $P_G(5)$ recovers the code among all chains of the given length. This theorem places no bound on the number of bends.
 
@@ -188,6 +189,11 @@ The response can be obtained by processing dynamics on the original graph: two i
 | The full toponome coefficient $[x_3]T_G=14N-8+b$ gives the number of bends $b$ at fixed $N$ | Proved for open SLR chains | [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Differences of SLR Chains#What the full toponome retains before types are combined\|Grade three]] |
 | For a fixed number of cores, $p_4$ gives the bend count and together with $p_6$ also the number of adjacent LL or RR pairs | Proved using the fourth and sixth moments | [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Distinguishability of SLR Chains\|Spectral Distinguishability of SLR Chains]] |
 | No fixed number of initial vertex toponome coefficients suffices for all sufficiently long chains | Proved for each fixed number of coefficients | [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Distinguishability of SLR Chains\|Spectral Distinguishability of SLR Chains]] |
+| At each $N\ge4$ some pairs first differ at $p_{4N-10}$ | Proved at each length | [[en/Graph Transformations and Gluing/Spectra of Isomers/How Many Vertex Toponome Coefficients Determine the SLR Code#A pair attaining the bound\|Two-bend pair]] |
+| The first $4N-10$ coefficients determine a code with at most three bends | Proved for $N\ge4$ | [[en/Graph Transformations and Gluing/Spectra of Isomers/How Many Vertex Toponome Coefficients Determine the SLR Code#At most three bends\|At most three bends]] |
+| With positions given the same bound suffices for the directions | Proved for four bends or pairwise distinct gaps | [[en/Graph Transformations and Gluing/Spectra of Isomers/How Many Vertex Toponome Coefficients Determine the SLR Code#Four bends at prescribed positions\|Repeated gaps]] |
+| The same bound suffices for words $uS^k$ with $k\ge4\lvert u\rvert$ | Proved within the family | [[en/Graph Transformations and Gluing/Spectra of Isomers/How Many Vertex Toponome Coefficients Determine the SLR Code#A long straight end\|Straight end]] |
+| At every $4\le N\le20$ the first $4N-10$ coefficients suffice | Exact enumeration of 145 307 288 classes | [[en/Graph Transformations and Gluing/Spectra of Isomers/How Many Vertex Toponome Coefficients Determine the SLR Code#Exact computation and the open question\|Initial segment check]] |
 | Given $N$, $P_G(1)$ identifies straight and one-bend chains among all chains of that length | Proved for arbitrary length | [[en/Graph Transformations and Gluing/Spectra of Isomers/Locating a Bend in an SLR Chain by Counting Rooted Forests\|One bend]] |
 | $N$ and $P_G(1)$ determine $\min\{b,10\}$, where $b$ counts bends | Proved. Strict ordering of values can fail at 10 and 11 bends | [[en/Graph Transformations and Gluing/Spectra of Isomers/Locating a Bend in an SLR Chain by Counting Rooted Forests\|Bounding the bend count]] |
 | The vertex toponome determines the code up to reversal and reflection for two or three bends | Proved for arbitrary length | [[en/Graph Transformations and Gluing/Spectra of Isomers/Recovering Two Bends from the Vertex Toponome\|Two bends]] · [[en/Graph Transformations and Gluing/Spectra of Isomers/Recovering Three Bends from the Vertex Toponome\|Three bends]] |
@@ -241,6 +247,7 @@ The mathematical foundations are determinants and minors, the Schur complement, 
 | Reconstruction from the first difference | Expansion in substitutions for straight steps and series for arms and gaps | [[en/Graph Transformations and Gluing/Spectra of Isomers/Recovering Two Bends from the Vertex Toponome\|Two turns]] and [[en/Graph Transformations and Gluing/Spectra of Isomers/Recovering Three Bends from the Vertex Toponome\|three turns]] at any length | Derived from the transfer matrices, no priority claim |
 | [[en/Graph Transformations and Gluing/Spectra of Isomers/Subwords of the SLR Code and Coefficients of the Vertex Toponome\|Subword expansion]] | Telescoping over suffixes, traces of Laplacian powers and transfer matrices | From seam geometry to the first difference and code recovery | Derived in this series, priority not investigated |
 | [[en/Graph Transformations and Gluing/Spectra of Isomers/Suffix Reflection and Extremal Vertex Toponomes\|Suffix reflection]] | Dot’s observation for two bends, seam minors and the straightening theorem | Signs of differences and extrema with any number of bends | Derived in this series, priority not investigated |
+| [[en/Graph Transformations and Gluing/Spectra of Isomers/How Many Vertex Toponome Coefficients Determine the SLR Code#The initial segment\|Initial segment bound]] | First-difference tables, shortest paths and transfer matrices | Number of coefficients needed for recovery | Special cases proved and a finite search, general case open |
 
 Precise references and comparisons of assumptions appear alongside the results in the linked notes. General transfer theory, such as Molinari's work on determinants of block tridiagonal matrices, is not claimed as a source of specific SLR coefficients or a proof of their injectivity.
 
@@ -252,6 +259,7 @@ Precise references and comparisons of assumptions appear alongside the results i
 
 **Reconstruction from the vertex toponome.** Prove or disprove the two conjectures in [[en/Graph Transformations and Gluing/Spectra of Isomers/Spectral Distinguishability of SLR Chains|Spectral Distinguishability of SLR Chains]]. A counterexample with all coefficients equal would require the same number of bends in both chains, at least four. A counterexample for the coefficient sum alone would require at least two bends in each chain. If either has at most nine, the bend counts must agree. Compare words up to reflection and reversal. Recovery of an unknown length from $P_G(1)$ goes beyond the conjecture for fixed $N$. For arbitrary codes, [[en/Graph Transformations and Gluing/Spectra of Isomers/Subwords of the SLR Code and Coefficients of the Vertex Toponome#What remains open|cancellation of subword contributions]] and the sufficiency of $P_G(5)$ at known $N$ also remain open. For two bends the sufficiency of one sum for arbitrary known $N$ remains open. Recovery from a difference uses two graphs.
 
+**Length of the initial segment.** For distinct classes of the same length $N\ge4$, is the [[en/Graph Transformations and Gluing/Spectra of Isomers/How Many Vertex Toponome Coefficients Determine the SLR Code#The initial segment|degree of the difference]] $Q_u-Q_v$ always at least 12? A counterexample would require $N\ge21$. With four bends, the positions themselves would have to differ even after reversal.
 **Other cores and larger boundaries.** Determine which families combine closed transfer with an injective decoder, and which data are needed for boundaries of three or more vertices. Sufficiency of a fixed-boundary passport, closure under boundary transfer, and minimality of the number of coordinates require separate statements.
 
 **Closures and infinite chains.** A ring requires retaining the initial boundary and explicitly specifying the final contact matching. An infinite model requires a definition of the operator, boundary conditions, and the meaning of the limit. Growth of rooted forest counts in finite graphs does not replace a theory of spectral bands of an infinite chain.

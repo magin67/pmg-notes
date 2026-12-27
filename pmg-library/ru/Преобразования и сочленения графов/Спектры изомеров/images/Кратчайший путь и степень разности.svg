@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1136" height="497" viewBox="0 0 1136 497" role="img" aria-labelledby="title desc">
+<title id="title">Кратчайший путь между крайними швами</title><desc id="desc">У двух одинаковых поворотов кратчайший путь проходит по обеим коротким сторонам. В трёх примерах его длина равна 2, 4 и 2.</desc>
+<rect width="1136" height="497" fill="white"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="12" y="10" width="360" height="416" rx="16" fill="#f7f9fc" stroke="#dce4ed"/>
+<text x="192.00" y="51.00" font-size="26" fill="#172b43" text-anchor="middle" font-weight="bold">M = 6     a = 1</text>
+<polygon points="52.00,116.00 192.00,116.00 192.00,222.00 145.33,251.00 98.67,251.00 52.00,222.00" fill="#e3edfc"/>
+<line x1="52.00" y1="116.00" x2="192.00" y2="116.00" stroke="#15815b" stroke-width="7" stroke-linecap="round"/>
+<line x1="52.00" y1="222.00" x2="98.67" y2="251.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="98.67" y1="251.00" x2="145.33" y2="251.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="145.33" y1="251.00" x2="192.00" y2="222.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="98.67" cy="251.00" r="5" fill="#172b43" stroke="none" stroke-width="2"/>
+<circle cx="145.33" cy="251.00" r="5" fill="#172b43" stroke="none" stroke-width="2"/>
+<text x="122.00" y="180.00" font-size="28" fill="#196bb9" text-anchor="middle" font-weight="bold">L</text>
+<polygon points="192.00,116.00 332.00,116.00 332.00,222.00 285.33,251.00 238.67,251.00 192.00,222.00" fill="#e3edfc"/>
+<line x1="192.00" y1="116.00" x2="332.00" y2="116.00" stroke="#15815b" stroke-width="7" stroke-linecap="round"/>
+<line x1="192.00" y1="222.00" x2="238.67" y2="251.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="238.67" y1="251.00" x2="285.33" y2="251.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="285.33" y1="251.00" x2="332.00" y2="222.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="238.67" cy="251.00" r="5" fill="#172b43" stroke="none" stroke-width="2"/>
+<circle cx="285.33" cy="251.00" r="5" fill="#172b43" stroke="none" stroke-width="2"/>
+<text x="262.00" y="180.00" font-size="28" fill="#196bb9" text-anchor="middle" font-weight="bold">L</text>
+<line x1="52.00" y1="116.00" x2="52.00" y2="222.00" stroke="#bc294b" stroke-width="5" stroke-linecap="round"/>
+<circle cx="52.00" cy="116.00" r="6" fill="white" stroke="#bc294b" stroke-width="3"/>
+<circle cx="52.00" cy="222.00" r="6" fill="white" stroke="#bc294b" stroke-width="3"/>
+<line x1="192.00" y1="116.00" x2="192.00" y2="222.00" stroke="#196bb9" stroke-width="5" stroke-linecap="round"/>
+<circle cx="192.00" cy="116.00" r="6" fill="white" stroke="#196bb9" stroke-width="3"/>
+<circle cx="192.00" cy="222.00" r="6" fill="white" stroke="#196bb9" stroke-width="3"/>
+<line x1="332.00" y1="116.00" x2="332.00" y2="222.00" stroke="#bc294b" stroke-width="5" stroke-linecap="round"/>
+<circle cx="332.00" cy="116.00" r="6" fill="white" stroke="#bc294b" stroke-width="3"/>
+<circle cx="332.00" cy="222.00" r="6" fill="white" stroke="#bc294b" stroke-width="3"/>
+<text x="192.00" y="308.00" font-size="24" fill="#15815b" text-anchor="middle" font-weight="bold">d = 1 + 1 = 2</text>
+<text x="192.00" y="353.00" font-size="23" fill="#52657a" text-anchor="middle" font-weight="normal">j = 6      n = 18</text>
+<text x="192.00" y="397.00" font-size="26" fill="#172b43" text-anchor="middle" font-weight="bold">n − j = 12</text>
+<rect x="388" y="10" width="360" height="416" rx="16" fill="#f7f9fc" stroke="#dce4ed"/>
+<text x="568.00" y="51.00" font-size="26" fill="#172b43" text-anchor="middle" font-weight="bold">M = 8     a = 1</text>
+<polygon points="428.00,116.00 498.00,92.00 568.00,116.00 568.00,222.00 533.00,251.00 498.00,251.00 463.00,251.00 428.00,222.00" fill="#e3edfc"/>
+<line x1="428.00" y1="116.00" x2="498.00" y2="92.00" stroke="#15815b" stroke-width="7" stroke-linecap="round"/>
+<line x1="498.00" y1="92.00" x2="568.00" y2="116.00" stroke="#15815b" stroke-width="7" stroke-linecap="round"/>
+<circle cx="498.00" cy="92.00" r="5" fill="#172b43" stroke="none" stroke-width="2"/>
+<line x1="428.00" y1="222.00" x2="463.00" y2="251.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="463.00" y1="251.00" x2="498.00" y2="251.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="498.00" y1="251.00" x2="533.00" y2="251.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="533.00" y1="251.00" x2="568.00" y2="222.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="463.00" cy="251.00" r="5" fill="#172b43" stroke="none" stroke-width="2"/>
+<circle cx="498.00" cy="251.00" r="5" fill="#172b43" stroke="none" stroke-width="2"/>
+<circle cx="533.00" cy="251.00" r="5" fill="#172b43" stroke="none" stroke-width="2"/>
+<text x="498.00" y="180.00" font-size="28" fill="#196bb9" text-anchor="middle" font-weight="bold">L</text>
+<polygon points="568.00,116.00 638.00,92.00 708.00,116.00 708.00,222.00 673.00,251.00 638.00,251.00 603.00,251.00 568.00,222.00" fill="#e3edfc"/>
+<line x1="568.00" y1="116.00" x2="638.00" y2="92.00" stroke="#15815b" stroke-width="7" stroke-linecap="round"/>
+<line x1="638.00" y1="92.00" x2="708.00" y2="116.00" stroke="#15815b" stroke-width="7" stroke-linecap="round"/>
+<circle cx="638.00" cy="92.00" r="5" fill="#172b43" stroke="none" stroke-width="2"/>
+<line x1="568.00" y1="222.00" x2="603.00" y2="251.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="603.00" y1="251.00" x2="638.00" y2="251.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="638.00" y1="251.00" x2="673.00" y2="251.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="673.00" y1="251.00" x2="708.00" y2="222.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="603.00" cy="251.00" r="5" fill="#172b43" stroke="none" stroke-width="2"/>
+<circle cx="638.00" cy="251.00" r="5" fill="#172b43" stroke="none" stroke-width="2"/>
+<circle cx="673.00" cy="251.00" r="5" fill="#172b43" stroke="none" stroke-width="2"/>
+<text x="638.00" y="180.00" font-size="28" fill="#196bb9" text-anchor="middle" font-weight="bold">L</text>
+<line x1="428.00" y1="116.00" x2="428.00" y2="222.00" stroke="#bc294b" stroke-width="5" stroke-linecap="round"/>
+<circle cx="428.00" cy="116.00" r="6" fill="white" stroke="#bc294b" stroke-width="3"/>
+<circle cx="428.00" cy="222.00" r="6" fill="white" stroke="#bc294b" stroke-width="3"/>
+<line x1="568.00" y1="116.00" x2="568.00" y2="222.00" stroke="#196bb9" stroke-width="5" stroke-linecap="round"/>
+<circle cx="568.00" cy="116.00" r="6" fill="white" stroke="#196bb9" stroke-width="3"/>
+<circle cx="568.00" cy="222.00" r="6" fill="white" stroke="#196bb9" stroke-width="3"/>
+<line x1="708.00" y1="116.00" x2="708.00" y2="222.00" stroke="#bc294b" stroke-width="5" stroke-linecap="round"/>
+<circle cx="708.00" cy="116.00" r="6" fill="white" stroke="#bc294b" stroke-width="3"/>
+<circle cx="708.00" cy="222.00" r="6" fill="white" stroke="#bc294b" stroke-width="3"/>
+<text x="568.00" y="308.00" font-size="24" fill="#15815b" text-anchor="middle" font-weight="bold">d = 2 + 2 = 4</text>
+<text x="568.00" y="353.00" font-size="23" fill="#52657a" text-anchor="middle" font-weight="normal">j = 10      n = 26</text>
+<text x="568.00" y="397.00" font-size="26" fill="#172b43" text-anchor="middle" font-weight="bold">n − j = 16</text>
+<rect x="764" y="10" width="360" height="416" rx="16" fill="#f7f9fc" stroke="#dce4ed"/>
+<text x="944.00" y="51.00" font-size="26" fill="#172b43" text-anchor="middle" font-weight="bold">M = 8     a = 2</text>
+<polygon points="804.00,116.00 944.00,116.00 944.00,222.00 916.00,251.00 888.00,251.00 860.00,251.00 832.00,251.00 804.00,222.00" fill="#e3edfc"/>
+<line x1="804.00" y1="116.00" x2="944.00" y2="116.00" stroke="#15815b" stroke-width="7" stroke-linecap="round"/>
+<line x1="804.00" y1="222.00" x2="832.00" y2="251.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="832.00" y1="251.00" x2="860.00" y2="251.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="860.00" y1="251.00" x2="888.00" y2="251.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="888.00" y1="251.00" x2="916.00" y2="251.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="916.00" y1="251.00" x2="944.00" y2="222.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="832.00" cy="251.00" r="5" fill="#172b43" stroke="none" stroke-width="2"/>
+<circle cx="860.00" cy="251.00" r="5" fill="#172b43" stroke="none" stroke-width="2"/>
+<circle cx="888.00" cy="251.00" r="5" fill="#172b43" stroke="none" stroke-width="2"/>
+<circle cx="916.00" cy="251.00" r="5" fill="#172b43" stroke="none" stroke-width="2"/>
+<text x="874.00" y="180.00" font-size="28" fill="#196bb9" text-anchor="middle" font-weight="bold">L</text>
+<polygon points="944.00,116.00 1084.00,116.00 1084.00,222.00 1056.00,251.00 1028.00,251.00 1000.00,251.00 972.00,251.00 944.00,222.00" fill="#e3edfc"/>
+<line x1="944.00" y1="116.00" x2="1084.00" y2="116.00" stroke="#15815b" stroke-width="7" stroke-linecap="round"/>
+<line x1="944.00" y1="222.00" x2="972.00" y2="251.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="972.00" y1="251.00" x2="1000.00" y2="251.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="1000.00" y1="251.00" x2="1028.00" y2="251.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="1028.00" y1="251.00" x2="1056.00" y2="251.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<line x1="1056.00" y1="251.00" x2="1084.00" y2="222.00" stroke="#52657a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="972.00" cy="251.00" r="5" fill="#172b43" stroke="none" stroke-width="2"/>
+<circle cx="1000.00" cy="251.00" r="5" fill="#172b43" stroke="none" stroke-width="2"/>
+<circle cx="1028.00" cy="251.00" r="5" fill="#172b43" stroke="none" stroke-width="2"/>
+<circle cx="1056.00" cy="251.00" r="5" fill="#172b43" stroke="none" stroke-width="2"/>
+<text x="1014.00" y="180.00" font-size="28" fill="#196bb9" text-anchor="middle" font-weight="bold">L</text>
+<line x1="804.00" y1="116.00" x2="804.00" y2="222.00" stroke="#bc294b" stroke-width="5" stroke-linecap="round"/>
+<circle cx="804.00" cy="116.00" r="6" fill="white" stroke="#bc294b" stroke-width="3"/>
+<circle cx="804.00" cy="222.00" r="6" fill="white" stroke="#bc294b" stroke-width="3"/>
+<line x1="944.00" y1="116.00" x2="944.00" y2="222.00" stroke="#196bb9" stroke-width="5" stroke-linecap="round"/>
+<circle cx="944.00" cy="116.00" r="6" fill="white" stroke="#196bb9" stroke-width="3"/>
+<circle cx="944.00" cy="222.00" r="6" fill="white" stroke="#196bb9" stroke-width="3"/>
+<line x1="1084.00" y1="116.00" x2="1084.00" y2="222.00" stroke="#bc294b" stroke-width="5" stroke-linecap="round"/>
+<circle cx="1084.00" cy="116.00" r="6" fill="white" stroke="#bc294b" stroke-width="3"/>
+<circle cx="1084.00" cy="222.00" r="6" fill="white" stroke="#bc294b" stroke-width="3"/>
+<text x="944.00" y="308.00" font-size="24" fill="#15815b" text-anchor="middle" font-weight="bold">d = 1 + 1 = 2</text>
+<text x="944.00" y="353.00" font-size="23" fill="#52657a" text-anchor="middle" font-weight="normal">j = 6      n = 26</text>
+<text x="944.00" y="397.00" font-size="26" fill="#172b43" text-anchor="middle" font-weight="bold">n − j = 20</text>
+<line x1="50.00" y1="463.00" x2="94.00" y2="463.00" stroke="#bc294b" stroke-width="6" stroke-linecap="round"/>
+<text x="110.00" y="471.00" font-size="22" fill="#172b43" text-anchor="start" font-weight="normal">Крайние швы</text>
+<line x1="383.00" y1="463.00" x2="427.00" y2="463.00" stroke="#196bb9" stroke-width="6" stroke-linecap="round"/>
+<text x="443.00" y="471.00" font-size="22" fill="#172b43" text-anchor="start" font-weight="normal">Общий шов</text>
+<line x1="720.00" y1="463.00" x2="764.00" y2="463.00" stroke="#15815b" stroke-width="6" stroke-linecap="round"/>
+<text x="780.00" y="471.00" font-size="22" fill="#172b43" text-anchor="start" font-weight="normal">Кратчайший путь</text>
+</g></svg>
