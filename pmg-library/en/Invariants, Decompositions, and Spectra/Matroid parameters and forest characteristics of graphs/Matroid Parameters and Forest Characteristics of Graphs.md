@@ -1,9 +1,9 @@
 ---
 title: "Matroid Parameters and Forest Characteristics of Graphs"
 date: 2026-10-28
-updated: 2026-11-11
-revision: 7
-translated_revision: 8
+updated: 2026-12-27
+revision: 8
+translated_revision: 9
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -21,6 +21,8 @@ aliases:
 ---
 
 When the same graph parts are glued together, some characteristics are preserved even though vertex distances and positions change. This series explains which of these invariances follow from the **cycle matroid**: the edge independence structure in which precisely the forests are independent. It then provides ways to compute the corresponding parameters and derives their gluing laws separately.
+
+[[ru/Инварианты, разложения и спектры/Матроидные параметры и лесные характеристики графов/Матроидные параметры и лесные характеристики графов|Русский]]
 
 In PMG, the starting connection is algebraic: edges correspond to vectors, forests to nonzero exterior products, and cycles make those products vanish. Forest sums occur in the Laplacian exponential and, after passing to the complementary grade, in the cut representation of the Greenian exponential. Matroid parameters are therefore considered on both sides of the duality.
 
@@ -131,5 +133,3 @@ Boundary data and graph assembly are developed in the published series:
 These results apply to the assembly models specified in the notes. A full classification of gluings along arbitrary seams remains an open problem.
 
 Higher forest scales do not yet have a general geometric realization. Formulas for undirected graphs are not automatically extended to balanced graphs.
-
-Russian edition: [[ru/Инварианты, разложения и спектры/Матроидные параметры и лесные характеристики графов/Матроидные параметры и лесные характеристики графов|Русская версия]].

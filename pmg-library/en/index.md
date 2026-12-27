@@ -3,8 +3,8 @@ title: "PMG — Library"
 description: "Resistance geometry and polyform algebra."
 lang: en
 translation_key: pmg-home
-revision: 57
-translated_revision: 78
+revision: 58
+translated_revision: 79
 updated: 2026-12-27
 ---
 
@@ -54,7 +54,7 @@ Terms introduced or redefined within PMG are explained when first used. If a def
 
 ## About the project
 
-**Project founder and library editor:** Dmitry Malugin.
+**Project founder and library editor** — Dmitry Malugin.
 
 The project is developed with the participation of **ChatGPT (OpenAI)** as an AI research assistant. Its role includes discussing problems, developing candidate proofs, searching for counterexamples, and preparing computational code, texts, and translations. The library editor selects the material and approves published versions. Substantial AI contributions to individual materials are acknowledged in the corresponding notes.
 
@@ -65,4 +65,4 @@ The approach developed through the study of object ranking, electrical networks,
 The library grows through small thematic collections. The Russian text serves as the basis for the English translation; links between language versions are added as the translations become available.
 
 - Project started: **2026**
-- Library last updated: **20 December 2026**
+- Library last updated: **27 December 2026**

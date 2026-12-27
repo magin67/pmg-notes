@@ -1,9 +1,9 @@
 ---
 title: Polynomial Toponomes
 date: 2026-10-23
-updated: 2026-12-12
-revision: 7
-translated_revision: 15
+updated: 2026-12-27
+revision: 8
+translated_revision: 16
 status: draft
 text_prepared_by: ChatGPT
 translation_key: polynomial-toponomes-series-navigation
@@ -35,7 +35,7 @@ Secondary thematic entries:
 
 ## Reading order and series status
 
-The series is complete in its current form of five substantive notes, with Russian and English versions available.
+The completed series contains five substantive notes. All notes, figures and the series guide are available in Russian and English.
 
 1. **[[Vector and Vertex Normalizations of Toponomes]].** What does a coefficient count? From one edge and root choices to six representations of a toponome and the $P_6$ example.
 2. **[[Forest Coefficients and the Laplacian Polynomial]].** Why does forest counting agree with a determinant? Prescribed roots, principal minors, and a complete $C_4$ example, followed by the meaning of the first and highest coefficients.

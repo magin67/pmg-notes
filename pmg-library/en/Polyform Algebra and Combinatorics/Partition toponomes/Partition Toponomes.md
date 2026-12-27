@@ -1,8 +1,8 @@
 ---
 title: Partition Toponomes
 date: 2026-10-22
-updated: 2026-12-12
-revision: 8
+updated: 2026-12-27
+revision: 9
 translated_revision: 11
 status: draft
 text_prepared_by: ChatGPT
@@ -92,7 +92,7 @@ $$
 (1^2)*(1^2)=(1^4)+4(2,1^2)+2(2^2)
 $$
 
-For every integer $k\geqslant0$,
+The following identity holds for every integer $k\geqslant0$
 
 $$
 (1)^k=\sum_{\lambda\vdash k}s_2(\lambda)\lambda

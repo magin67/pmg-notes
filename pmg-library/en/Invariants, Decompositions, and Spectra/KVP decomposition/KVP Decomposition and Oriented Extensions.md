@@ -1,9 +1,9 @@
 ---
 title: KVP Decomposition and Oriented Extensions
 date: 2026-10-26
-updated: 2026-12-12
-revision: 6
-translated_revision: 7
+updated: 2026-12-27
+revision: 7
+translated_revision: 8
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -43,7 +43,7 @@ Secondary thematic entries:
 - **Applications:** the KVP definitions, then [[Applications of KVP Decomposition - Electrometry and Pair Data Analysis]]. The electrical part requires [[KVP Decomposition of the Green Matrix and Resistances]] first; the interaction example uses a pair table directly.
 - **Forests and toponomes:** [[Forest Toponomes of KVP Components]] after the KVP definition and the basic constructions of [[en/Polyform Algebra and Combinatorics/Partition toponomes/Partition Toponomes|Partition Toponomes]] and [[en/Polyform Algebra and Combinatorics/Polynomial toponomes/Polynomial Toponomes|Polynomial Toponomes]]. The metric notes are not prerequisites for defining pure toponomes.
 
-![[images/Routes through the KVP series.svg]]
+![Reading routes after the KVP definition for graph examples, directed data, metrics and forest toponomes](images/Routes%20through%20the%20KVP%20series.svg)
 
 *Numbers refer to the contents table. After the KVP definition, choose graph examples, directed data, metric topics, or forest toponomes. Electrical applications require the resistance transformation first; the interaction example in note 6 is accessible directly after note 1.*
 
@@ -137,4 +137,4 @@ Coefficient orthogonality must not be transferred to the PMG metric inner produc
 
 The general conjecture on P-toponome ranks remains open; exact witnesses establish equality with the proved upper bound for grades 2-4. Further work on directed toponomes concerns types and interactions of O and U: the balanced-graph exponential has already been constructed. General invariant operators, centroid factorizations, coupling concentration, resistance sensitivities, higher potentials, and experimental electrometry are recorded in the [[en/Getting Started and Foundations/Navigation/Library Map#Deferred questions and continuations|map of further topics]].
 
-The main notation is recorded in [[Core specification]] and [[PMG terminology]]. The series and its navigator are available in Russian and English; corresponding notes share a translation key.
+The [[Core specification|core specification]] and [[PMG terminology]] define the main notation. All notes in the series and the guide are available in Russian and English.

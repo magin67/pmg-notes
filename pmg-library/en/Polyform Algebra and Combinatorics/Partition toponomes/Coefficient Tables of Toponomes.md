@@ -1,9 +1,9 @@
 ---
 title: Coefficient Tables of Toponomes
 date: 2026-10-22
-updated: 2026-12-12
-revision: 7
-translated_revision: 13
+updated: 2026-12-27
+revision: 8
+translated_revision: 14
 status: draft
 text_prepared_by: ChatGPT
 translation_key: coefficient-tables-of-toponomes
@@ -126,7 +126,7 @@ r\le k,
 k+r\le n
 $$
 
-The admissible columns in row $r$ are therefore
+These inequalities give the following column indices for row $r$
 
 $$
 k=r,r+1,\ldots,n-r
@@ -148,7 +148,7 @@ For $n=6$:
 | $2$ | $2,3,4$ | $3$ |
 | $3$ | $3$ | $1$ |
 
-For arbitrary $n$, there are at most $\lfloor n/2\rfloor$ rows. The last admissible row has one position when $n$ is even and two when $n$ is odd.
+For $n\ge2$ there are at most $\lfloor n/2\rfloor$ rows with positive indices. The last admissible row has one position if $n$ is even and two if $n$ is odd.
 
 These bounds concern possible types: for every admissible pair $(k,r)$, take the type $(k-r+1,1^{r-1})$ and add $n-k-r$ singleton vertices. For a particular graph, some coefficients inside the triangle may be zero. For example, every nonempty edge subset of a star has one nontrivial component, so only the first row is filled:
 
@@ -364,7 +364,7 @@ This explains the integer entries for $n=11$. For composite $n$, some edge sets 
 | $\circ$ | Independent forest choices in disjoint graphs | $u_{1,1}\circ u_{1,1}=u_{2,2}$ |
 | $*$ | All partial matchings of components | $u_{1,1}*u_{1,1}=u_{2,2}+u_{2,1}$ |
 
-Here $u_{k,r}$ denotes a table with a single $1$ in cell $(k,r)$. The extra term in the $*$ row comes from merging two parts. No such merging occurs in a disjoint union of forests.
+In the table $u_{k,r}$, cell $(k,r)$ contains $1$ and all other cells contain zeros. The second term in the $*$ row comes from merging two parts. In a disjoint union of forests the parts remain separate.
 
 Grouping by $(k,r)$ is compatible with the product in [[The Second-Kind Algebra on Partitions|the second-kind algebra on partitions]], provided that the tables use the induced product.
 

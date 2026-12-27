@@ -1,9 +1,9 @@
 ---
 title: "Weaving Graphs: Plug, Socket, and Recurrence"
 date: 2026-11-02
-updated: 2026-11-18
-revision: 4
-translated_revision: 7
+updated: 2026-12-27
+revision: 5
+translated_revision: 8
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -48,7 +48,7 @@ The plug consists of the path endpoints $(p_0,p_1)$; the socket is the middle pa
 
 **Exactly what is added.** The plug consists of two vertices with no edge between them in the runner. The existing socket edge remains in the assembled graph. Each step adds two vertices and three edges. After $k$ steps, we obtain a ladder of $k$ squares with $2k+2$ vertices and $3k+1$ edges.
 
-Its spanning-tree counts begin as follows:
+For $k=0,1,\ldots,5$ the spanning-tree counts of the ladder are
 
 $$
 1,\ 4,\ 15,\ 56,\ 209,\ 780

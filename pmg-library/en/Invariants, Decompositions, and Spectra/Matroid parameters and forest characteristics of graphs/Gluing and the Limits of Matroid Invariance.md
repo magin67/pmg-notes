@@ -1,9 +1,9 @@
 ---
 title: "Gluing and the Limits of Matroid Invariance"
 date: 2026-10-28
-updated: 2026-11-11
-revision: 4
-translated_revision: 6
+updated: 2026-12-27
+revision: 5
+translated_revision: 7
 status: draft
 text_prepared_by: ChatGPT
 translation_key: gluings-and-limits-of-matroid-invariance
@@ -239,13 +239,13 @@ For two parts satisfying (2) with exactly two shared vertices, compatibility is 
 
 There is no correction for the number of identified vertices in (6), because the exponent of $t$ counts edges. When passing to corank, one must account for $d=d_1+d_2-1$. Substituting the one-point law (4) here would be an error.
 
-In the $P_4$ example, the full polynomial is the same: $F_{P_4}=(1+t)^3$. But for the two endpoints,
+Both ways of marking the path $P_4$ give $F_{P_4}=(1+t)^3$. Connecting the endpoints requires all three edges. Hence
 
 $$
 F_{P_4}^{\mathrm{con}}=t^3
 $$
 
-whereas for vertices at distance two edges,
+If the marked vertices are two edges apart, both intervening edges are required and the third is optional. This gives
 
 $$
 F_{P_4}^{\mathrm{con}}=t^2(1+t)
