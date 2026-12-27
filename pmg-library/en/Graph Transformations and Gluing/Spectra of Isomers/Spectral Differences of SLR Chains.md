@@ -1,9 +1,9 @@
 ---
 title: Spectral Differences of SLR Chains
 date: '2026-11-02'
-updated: 2026-12-20
-revision: 8
-translated_revision: 12
+updated: 2026-12-27
+revision: 9
+translated_revision: 13
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -591,7 +591,7 @@ $$
 > [!note]- Proof of the corollary
 > **Proof.** Each straightening removes exactly one bend. Repeating the operation yields the straight chain, strictly increasing every indicated quantity at each step. If an interior S occurs, the inverse move $\ell Sr\mapsto\ell L\bar r$ strictly decreases every quantity. For $N=2$ the interior word is empty and there is only one chain. $\square$
 
-The absence of straight steps is a necessary condition for a minimum. For example, LL and LR both have two bends but differ at $z=1$ by (1). For the comparison with fixed surroundings and the recovery of a single bend see the [[en/Graph Transformations and Gluing/Spectra of Isomers/Locating a Bend in an SLR Chain by Counting Rooted Forests#The cost of changing one letter|loss bound for changing one letter]].
+Comparing turn directions gives the [[en/Graph Transformations and Gluing/Spectra of Isomers/Suffix Reflection and Extremal Vertex Toponomes#When only the number of hexagons is fixed|exact condition for a minimum]] for each coefficient. For example, LL and LR both have two bends but differ at $z=1$ by (1). For the comparison with fixed surroundings and the recovery of a single bend see the [[en/Graph Transformations and Gluing/Spectra of Isomers/Locating a Bend in an SLR Chain by Counting Rooted Forests#The cost of changing one letter|loss bound for changing one letter]].
 
 ## Exact checks and limits of the conclusion
 

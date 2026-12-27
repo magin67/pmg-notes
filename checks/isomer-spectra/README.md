@@ -12,7 +12,7 @@ python checks/isomer-spectra/draw_english.py
 
 This requires Matplotlib and Pillow. `figure-labels-en.json` contains the English labels, titles, and accessible descriptions. Graph geometry and numerical data are shared with the Russian illustrations. The growth plot is redrawn from `periodic-slr-results.json` with English labels and decimal points; it introduces no new computation of the underlying exact values.
 
-`python checks/isomer-spectra/verify_translation.py` checks formula parity, table numbers, proof-callout structure, language pairs, links, image paths, and unchanged geometry of the 44 translated SVG diagrams. This standard-library check supplements the mathematical checks below; translation parity is not a new proof of the shared results.
+`python checks/isomer-spectra/verify_translation.py` checks formula parity, table numbers, proof-callout structure, language pairs, links, image paths, and unchanged geometry of the 45 translated SVG diagrams. This standard-library check supplements the mathematical checks below; translation parity is not a new proof of the shared results.
 
 The Russian note is `pmg-library/ru/Преобразования и сочленения графов/Спектры изомеров/Два изомера трёх шестиугольников.md`.
 The input consists solely of the explicitly listed cycles, with shared edges counted once.
@@ -453,7 +453,7 @@ straight and single-bend words for 8–14 cores, and the three examples
 with 13 cores that disprove strict ordering beyond nine bends.
 The verification writes no output files. The two drawing commands regenerate
 the five-core diagram and the English figures respectively. The current
-series contains fourteen notes, a guide and 44 figures per language.
+series contains fifteen notes, a guide and 45 figures per language.
 
 ## Straightening a bend and the two straight-arm recurrences
 
@@ -493,7 +493,7 @@ python -B checks/isomer-spectra/verify_slr_multiple_bends.py
 
 The first check compares the vector and vertex recurrences with forest enumeration, boundary minors and Laplacians. The second checks the transfer identities and formal series used in the two proofs. It constructs the graphs independently and compares the predicted first unequal coefficients for every pair of inequivalent words of the same length with the same bend count through twelve hexagons. The finite comparisons check examples and do not replace the proofs.
 
-To rebuild the three pairs of diagrams run `draw_slr_toponome_recurrences.py` and `draw_slr_multiple_bends.py` in this directory, followed by `draw_english.py` for all English figures. Run `verify_translation.py` to check the fourteen notes and guide in both languages.
+To rebuild the three pairs of diagrams run `draw_slr_toponome_recurrences.py` and `draw_slr_multiple_bends.py` in this directory, followed by `draw_english.py` for all English figures. Run `verify_translation.py` to check the fifteen notes and guide in both languages.
 
 ## Subwords of the SLR code
 
@@ -536,3 +536,34 @@ To regenerate the Russian diagram, run `draw_slr_subwords.py` in this
 directory. Then run `draw_english.py` for the English SVGs. Both use
 the same geometry for the two shortest paths and translate the labels,
 title, and accessible description.
+
+## Suffix reflection and extremal vertex toponomes
+
+Run from the repository root with SymPy and NetworkX installed.
+
+    python -B checks/isomer-spectra/verify_slr_reflection.py
+    python -B checks/isomer-spectra/verify_translation.py
+
+The first command checks the two-bend gap observed by Dot, the reduction to
+a one-bend loss, and the extension to arbitrary left and right fragments.
+The internal word omits the initial S marker. The two-bend sweep counts
+straight letters on the outside, so add one on each side to obtain the
+two arm lengths in the note.
+
+* The exact recurrence evaluates both choices of the second turn separately.
+  It checks 212,850 classes with exactly two bends, comparing within each
+  length from 4 through 110. The differences distinguish 2,916 unordered
+  pairs of arm lengths. The first binary64 tie is at 11 hexagons.
+* The script builds graph Laplacians directly for the numerical examples,
+  11 two-bend distance triples, and 12 suffix reflections with three or
+  four bends. It checks the seam determinants and the identities for the
+  transfer matrices symbolically.
+* Through 10 hexagons the script tests 6,560 differences of terminal
+  minors, 39,376 reflections and the coefficient extrema for all 9,837
+  words of lengths 2 through 8, including ties at fixed bend positions.
+  The coefficient packing uses the same Hadamard bound as above.
+
+These finite tests do not establish recovery from one value at 1 for two
+bends of arbitrary length. The proof using the difference requires both
+graphs. To regenerate the new diagram run `draw_slr_reflection.py` here,
+then `draw_english.py` to translate all figures.

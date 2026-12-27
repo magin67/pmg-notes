@@ -638,5 +638,18 @@
       "Два перехода между сторонами": "Switching sides twice",
       "Вдоль одной стороны": "Staying on one side"
     }
+  },
+  {
+    "source": "Отражение хвоста цепочки LSLL.svg",
+    "target": "Suffix Reflection in LSLL.svg",
+    "labels": {
+      "Отражение хвоста цепочки LSLL": "Suffix reflection in LSLL",
+      "После прямого гекса S хвост LL заменяется на RR. Отмеченный шов и все гексы слева от него сохранены.": "After the straight hexagon S, the suffix LL becomes RR. The marked seam and all hexagons to its left stay in place.",
+      "До отражения": "Before reflection",
+      "После отражения": "After reflection",
+      "Сохранённая часть": "Fixed part",
+      "Шов отражения": "Reflection seam",
+      "Хвост": "Suffix"
+    }
   }
 ]
