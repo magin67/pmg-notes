@@ -1,8 +1,8 @@
 ---
 title: "Symmetric Polyforms of the Complete Graph"
 date: 2026-10-19
-updated: 2026-12-12
-revision: 8
+updated: 2026-12-27
+revision: 9
 translated_revision: 9
 status: draft
 text_prepared_by: ChatGPT
@@ -326,7 +326,7 @@ E_n[2,1]=3(n-4)E_n[3],\qquad
 E_n[1,1,1]=(n-4)(n-5)E_n[3]
 $$
 
-The corresponding numerical identity is
+The corresponding identity for the numerical coefficients is
 
 $$
 16+9(n-4)+(n-4)(n-5)=n^2

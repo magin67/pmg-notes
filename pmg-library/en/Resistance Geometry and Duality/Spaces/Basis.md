@@ -1,9 +1,9 @@
 ---
 title: Basis
 date: 2026-10-12
-updated: 2026-12-12
-revision: 7
-translated_revision: 7
+updated: 2026-12-27
+revision: 8
+translated_revision: 8
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -27,7 +27,7 @@ This is the first note in the series “Spaces”. It uses the definitions in [[
 
 Consider the path on three vertices $a,b,c$, with unit coupling strengths on $ab$ and $bc$. Select the two end vertices $a,c$.
 
-![Subspace](<images/Subspace.svg>)
+![A path on three vertices and the line through its endpoints in the resistance embedding](<images/Subspace.svg>)
 
 *The left panel shows the graph's couplings; the positions of the vertices in this diagram are arbitrary. The right panel shows its resistance geometry. The blue points $a,c$ determine an affine line, whose extensions are dashed. The blue segment in the right panel does not represent an additional graph coupling.*
 

@@ -3,7 +3,7 @@ title: Resistance Radius and Diameter of a Graph
 date: 2026-10-15
 updated: 2026-12-12
 revision: 8
-translated_revision: 8
+translated_revision: 9
 status: draft
 text_prepared_by: ChatGPT
 lang: en

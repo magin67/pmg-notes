@@ -1,8 +1,8 @@
 ---
 title: "The Cycle Matroid and Exterior Products of Edges"
 date: 2026-10-28
-updated: 2026-11-18
-revision: 4
+updated: 2026-12-27
+revision: 5
 translated_revision: 8
 status: draft
 text_prepared_by: ChatGPT
@@ -147,7 +147,7 @@ Linear and cycle matroids are examples of the general construction. The definiti
 
 The notation $\mathsf M(G)$ is distinct from the polyform $M=\exp L$.
 
-Four concepts suffice for what follows.
+We will use the following four concepts throughout.
 
 | Concept | Graph interpretation | Vector-system interpretation |
 | --- | --- | --- |
@@ -201,7 +201,7 @@ Such a bijection preserves bases, cycles, and the ranks of all sets. It need not
 > P(G,c)=P(H,c')
 > $$
 >
-> Here $\psi$ is the isomorphism, and $c,c'$ are the conductances of the two graphs. In the unweighted case they all equal $1$. For example, rank and the number of independent sets of each size are matroid parameters directly from the definition; the corresponding claims for weighted forest sums and metric characteristics require justification.
+> Here $\psi$ is the isomorphism, and $c$ and $c'$ are the conductances of the two graphs. In the unweighted case they all equal $1$. For example, rank and the number of independent sets of each size are matroid parameters directly from the definition; the corresponding claims for weighted forest sums and metric characteristics require justification.
 
 For a family indexed by individual edges, values are preserved under the same correspondence: $P_{\psi(\ell)}(H,c')=P_\ell(G,c)$. This is the meaning of matroid invariance for edge resistances proved below. It supplies no correspondence between all vertex pairs.
 

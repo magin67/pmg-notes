@@ -1,8 +1,8 @@
 ---
 title: The Circulation Form
 date: 2026-10-24
-updated: 2026-12-12
-revision: 4
+updated: 2026-12-27
+revision: 5
 translated_revision: 4
 status: draft
 text_prepared_by: ChatGPT
@@ -68,7 +68,7 @@ See [[en/PythonExamples/Example - Balanced Graphs#The circulation form|the noteb
 
 ## Definition and geometric properties
 
-Work over $\mathbb R$. Let $V$ be the formal vertex space, $\varepsilon$ its affine-weight functional, and $W=\ker\varepsilon$ the vector space of grade-one boundaries. An element has $\varepsilon(a)=1$, while $\varepsilon(b-a)=0$.
+Work over $\mathbb R$. Let $V$ be the formal vertex space, $\varepsilon$ its affine-weight functional, and $W=\ker\varepsilon$ the vector space of grade-one boundaries. An element $a$ satisfies $\varepsilon(a)=1$, while $\varepsilon(b-a)=0$.
 
 > [!info] A skew-symmetric form on two vectors
 > **Definition.** For $u,v\in W$, set
@@ -228,7 +228,7 @@ Triangular circulations therefore describe the entire skew-symmetric sector of g
 
 ### Why this need not be a graph Laplacian
 
-In the original vertex basis, the coefficient matrix of such a polyform satisfies
+In the original vertex basis, the coefficient matrix $\mathbf C$ of such a polyform satisfies
 
 $$
 \mathbf C^{\mathsf T}=-\mathbf C,\qquad
@@ -247,9 +247,9 @@ $$
 \end{pmatrix}
 $$
 
-A graph Laplacian with nonnegative weights has nonpositive off-diagonal entries. Combined with $C_{ji}=-C_{ij}$, this would force every entry to vanish. Thus **a nonzero pure circulation is not the Laplacian of a graph with nonnegative weights**.
+A graph Laplacian with nonnegative weights has nonpositive off-diagonal entries. Combined with $C_{ji}=-C_{ij}$, this would force every entry of $\mathbf C$ to vanish. Thus **a nonzero pure circulation is not the Laplacian of a graph with nonnegative weights**.
 
-Allowing signed weights permits a Laplacian representation: take $f_{ij}=-C_{ij}$ for $i\ne j$. Outgoing and incoming weight sums then vanish, as does the diagonal. Another graph interpretation treats $C_{ij}$ as a signed divergence-free flow. The restriction concerns nonnegative graph Laplacians, not the existence of the PMG form.
+Allowing signed weights permits a Laplacian representation: take $f_{ij}=-C_{ij}$ for $i\ne j$. Outgoing and incoming weight sums then vanish, as does the diagonal of $\mathbf C$. Another graph interpretation treats $C_{ij}$ as a signed divergence-free flow. The restriction concerns nonnegative graph Laplacians, not the existence of the PMG form.
 
 ### What happens under multiplication
 

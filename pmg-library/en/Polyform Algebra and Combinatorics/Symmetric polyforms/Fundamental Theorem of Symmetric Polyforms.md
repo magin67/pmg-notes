@@ -1,8 +1,8 @@
 ---
 title: "Fundamental Theorem of Symmetric Polyforms"
 date: 2026-10-19
-updated: 2026-12-12
-revision: 9
+updated: 2026-12-27
+revision: 10
 translated_revision: 13
 status: draft
 text_prepared_by: ChatGPT
@@ -111,7 +111,7 @@ The potential $s_2(\boldsymbol k)$ counts partitions of an auxiliary $k$-element
 
 ## Outline of the proof
 
-The main proof has three steps.
+The main argument consists of three steps.
 
 1. **A quadratic identity under a zero-sum condition.** By bilinearity of forms, the sum of squares of subset sums can be expressed using the sum of squares of the individual arguments. The zero-sum condition eliminates the polar terms and gives the binomial coefficient in (2).
 2. **Merging two blocks.** Identity (2) is applied to oriented boundaries of faces whose sum is zero because $\partial^2=0$. This gives formula (3), replacing a sum of forms with two blocks by a sum of forms with one larger block and a singleton vertex.

@@ -1,9 +1,9 @@
 ---
 title: Toponomes of Balanced Graphs and Directed Forests
 date: 2026-10-24
-updated: 2026-12-12
-revision: 4
-translated_revision: 4
+updated: 2026-12-27
+revision: 5
+translated_revision: 5
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -23,7 +23,7 @@ This continues [[From Polyforms to Partitions]] and [[Vector and Vertex Normaliz
 
 ## A directed forest in the exponential
 
-Consider a finite loopless balanced graph $G$ on $a_1,\ldots,a_n$, $n\ge2$, with weights $f_{ij}\ge0$. Parallel arcs are combined by adding weights. Connectedness is not yet required. Use the outgoing Laplacian:
+Consider a finite loopless balanced graph $G$ on $a_1,\ldots,a_n$, $n\ge2$, where arc $i\to j$ has weight $f_{ij}\ge0$. Parallel arcs are combined by adding weights. Connectedness is not yet required. Use the outgoing Laplacian:
 
 $$
 \mathbf L=\operatorname{diag}\left(\sum_j f_{ij}\right)-\mathbf F,
@@ -171,7 +171,7 @@ See [[en/PythonExamples/Example - Balanced Graphs#The toponome of a directed cyc
 
 ## Two opposite directed 4-cycles
 
-Add the reverse unit cycle $C_-:a\to d\to c\to b\to a$. Their sum is the symmetric unit cycle $C_4$. In polyform algebra,
+To $C_+$ add the reverse unit cycle $C_-:a\to d\to c\to b\to a$. Their sum is the symmetric unit cycle $C_4$. In polyform algebra,
 
 $$
 M_{C_4}=\exp(L_++L_-)=M_+M_-
@@ -190,7 +190,7 @@ Alongside forests contained entirely in one directed cycle, mixed forests appear
 
 *Arc $a\to b$ comes from $C_+$ and $c\to b$ from $C_-$. Together they form a tree toward root $b$ and singleton $d$, giving type $(2)$. This is one of the four mixed contributions of that type in the table; neither original cycle contains the whole forest.*
 
-Count the empty forest once. Hence
+Including the empty forest exactly once gives
 
 $$
 \begin{aligned}
@@ -263,7 +263,7 @@ $$
 The sum of coefficients of $[a_I]^2$ is therefore $p_k$. This auxiliary coordinate contraction is not a resistance-norm evaluation of vertices. In particular, it cannot be replaced by simply summing principal minors of a reduced Laplacian in a boundary basis; that basis change requires its coordinate metric.
 
 > [!note]- Why each centroid forest term contributes one
-> **Proof.** For this contraction only, introduce the auxiliary coordinate product $\langle a_i,a_j\rangle_0=\delta_{ij}$. On $[u_1\cdots u_k,v_1\cdots v_k]$, the sum of diagonal coefficients is $\det(\langle u_s,v_t\rangle_0)$. At the centroid,
+> **Proof.** For this contraction only, introduce the auxiliary coordinate product $\langle a_i,a_j\rangle_0=\delta_{ij}$. On $[u_1\cdots u_k,v_1\cdots v_k]$, the sum of diagonal coefficients is $\det(\langle u_s,v_t\rangle_0)$. At the centroid $h$,
 >
 > $$
 > \langle a_i-h,a_p-a_q\rangle_0=\delta_{ip}-\delta_{iq}
@@ -279,7 +279,7 @@ $$
 p_{n-1}=n\tau
 $$
 
-The common spanning-tree coefficient is $\tau$: the order-$(n-1)$ principal-minor sum has $n$ equal terms. The first coefficients are $p_0=1$ and $p_1=\operatorname{tr}\mathbf L=\sum_i d_i^{\mathrm{out}}$.
+The common spanning-tree coefficient is $\tau$. The sum of principal minors of order $n-1$ has $n$ equal terms. The first coefficients are $p_0=1$ and $p_1=\operatorname{tr}\mathbf L=\sum_i d_i^{\mathrm{out}}$.
 
 The directed-cycle and symmetric-square examples give
 

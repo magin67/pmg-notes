@@ -1,8 +1,8 @@
 ---
 title: Effective Resistance and Graph Geometry
 date: 2026-10-03
-updated: 2026-12-12
-revision: 14
+updated: 2026-12-27
+revision: 15
 translated_revision: 16
 status: draft
 text_prepared_by: ChatGPT
@@ -58,7 +58,7 @@ $$
 
 Here $I$ is the identity matrix, and $\alpha\mathbf1$ has every entry equal to $\alpha$. The Green matrix has rank $n-1$ and is positive definite on nonzero collections with zero sum: for these, $u^{\mathsf T}\mathrm{Gr}u>0$. It is positive semidefinite on all collections.
 
-In an electrical network, $J_i$ is the current supplied externally to vertex $i$; it is negative when current is withdrawn. The condition $\sum_iJ_i=0$ means that the total supplied current equals the total withdrawn current. The solution of $L\varphi=J$ with zero sum of potentials is
+In an electrical network, $J_i$ is the current supplied externally to vertex $i$; $J_i$ is negative when current is withdrawn. The condition $\sum_iJ_i=0$ means that the total supplied current equals the total withdrawn current. The solution of $L\varphi=J$ with zero sum of potentials is
 
 $$
 \varphi=\mathrm{Gr}J,\qquad \sum_i\varphi_i=0

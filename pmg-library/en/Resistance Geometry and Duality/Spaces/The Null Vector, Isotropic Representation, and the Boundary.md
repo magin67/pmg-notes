@@ -1,9 +1,9 @@
 ---
 title: The Null Vector, Isotropic Representation, and the Boundary
 date: 2026-10-12
-updated: 2026-12-12
-revision: 11
-translated_revision: 11
+updated: 2026-12-27
+revision: 12
+translated_revision: 12
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -138,7 +138,7 @@ The subscript $z$ marks the added row and column of the null vector. The Green m
 
 ### Example: the same three-vertex path
 
-For the path $a-b-c$ with unit coupling strengths, choose orthogonal directions $u,v\in W_0$ with $u^2=v^2=1$. Its local vertices are
+For the path $a-b-c$ with unit coupling strengths, choose orthogonal directions $u,v$ in $W_0$ with $u^2=v^2=1$. Its local vertices are
 
 $$
 a=p_0,\qquad b=p_0+u-\frac12z,\qquad c=p_0+u+v-z
@@ -185,7 +185,7 @@ The component along $z$ thus distinguishes two-point vectors with the same displ
 
 ## The null vector as two inward arrows
 
-Choose three local points on a line:
+Choose three local points lying on the same straight line
 
 $$
 a_-=x(q-h),\qquad m=x(q),\qquad a_+=x(q+h)

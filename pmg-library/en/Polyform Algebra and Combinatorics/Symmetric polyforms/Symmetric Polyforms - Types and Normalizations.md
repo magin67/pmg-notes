@@ -1,9 +1,9 @@
 ---
 title: "Symmetric Polyforms: Types and Normalizations"
 date: 2026-10-19
-updated: 2026-12-12
-revision: 9
-translated_revision: 8
+updated: 2026-12-27
+revision: 10
+translated_revision: 9
 status: draft
 text_prepared_by: ChatGPT
 translation_key: symmetric-polyforms-types-and-normalizations
@@ -186,7 +186,7 @@ $$
 
 As the general counting formula will show, this is the special case of (3) with $r=1$, $\mu_k=1$, and $\ell=n-k-1$.
 
-In grade $1$, we sum the forms of all pairs:
+In grade $1$ we sum the forms of all pairs
 
 $$
 E_n[1]=\sum_{1\leqslant i<j\leqslant n}[(a_i a_j)]^2

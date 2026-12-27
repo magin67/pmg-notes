@@ -1,8 +1,8 @@
 ---
 title: "The Spectral Cone of a Fixed Basis"
 date: 2026-10-30
-updated: 2026-11-18
-revision: 4
+updated: 2026-12-27
+revision: 5
 translated_revision: 8
 status: draft
 text_prepared_by: ChatGPT
@@ -221,7 +221,7 @@ The centered identification $\mathcal C:a_i^\vee\mapsto a_i-h$, $h=n^{-1}\sum_i 
 
 Here $t$ marks the grade, and the dual pair is taken at $t=1$. Conductance scale $s>0$ gives the pair $M(s;\boldsymbol\mu)$, $D(s^{-1};\boldsymbol\mu)$; see the [[en/Invariants, Decompositions, and Spectra/Spectra and diagonalization in polyform algebra/Diagonal Representation of Polyforms and Duality#The grade parameter and rescaling a dual pair|parameter convention]].
 
-Complementing eigendirection sets gives
+Passing to the complementary set of eigendirections gives
 
 $$
 \prod_{k\in I}\mu_k^{-1}=\frac{\prod_{k\notin I}\mu_k}{\Delta},\qquad

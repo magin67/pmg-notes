@@ -3,7 +3,7 @@ title: "The Laplacian Exponential in Graph Weaving"
 date: 2026-11-02
 updated: 2026-11-18
 revision: 4
-translated_revision: 6
+translated_revision: 7
 status: draft
 text_prepared_by: ChatGPT
 lang: en

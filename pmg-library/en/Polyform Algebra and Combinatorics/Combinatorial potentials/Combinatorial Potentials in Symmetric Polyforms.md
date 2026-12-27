@@ -1,9 +1,9 @@
 ---
 title: Combinatorial Potentials in Symmetric Polyforms
 date: 2026-10-20
-updated: 2026-12-12
-revision: 4
-translated_revision: 6
+updated: 2026-12-27
+revision: 5
+translated_revision: 7
 status: draft
 text_prepared_by: ChatGPT
 translation_key: combinatorial-potentials-in-symmetric-polyforms
@@ -233,7 +233,7 @@ We use the [[Partitions and the Combinatorial Potential of the Second Kind#The p
 > [!note]- Proof
 > **Proof.** Partition the original vertices into blocks of sizes $k_i+1$ and $\ell$ singletons. Apply the potential formula to this collection of sizes. The shift $k_i\mapsto k_i+1$ preserves the multiplicities of the positive parts. All these blocks have size at least $2$, so the singletons form a separate group of multiplicity $\ell$. Their permutations supply the factor $\ell!$, giving the stated formula. $\square$
 
-For type $[2,1,0]$ on six vertices,
+For type $[2,1,0]$ on six vertices we obtain
 
 $$
 \#E_6[2,1,0]
@@ -366,7 +366,7 @@ s_2([1,1,1])=1,
 E_6[1,1,1]=2E_6[3]
 $$
 
-The additional factor is $2!=2$.
+For three disjoint edges the extra factor is $2!=2$.
 
 Grade zero is treated separately: $E_n[0^n]=e$. Its sole partition consists of singletons, and its sole forest has no edges. The formula involving $s_2(\boldsymbol k)$ assumes at least one positive part and does not apply to this case.
 

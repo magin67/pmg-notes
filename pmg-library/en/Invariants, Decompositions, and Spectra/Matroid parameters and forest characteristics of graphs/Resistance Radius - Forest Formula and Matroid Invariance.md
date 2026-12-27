@@ -1,9 +1,9 @@
 ---
 title: "Resistance Radius: Forest Formula and Matroid Invariance"
 date: 2026-10-28
-updated: 2026-11-11
-revision: 4
-translated_revision: 7
+updated: 2026-12-27
+revision: 5
+translated_revision: 8
 status: draft
 text_prepared_by: ChatGPT
 translation_key: resistance-radius-forest-formula-and-matroid-invariance
@@ -174,7 +174,7 @@ These forests have a prescribed root set: each component contains exactly one of
 
 For a nonempty root set $S$, the determinant of $\mathbf L_{\mathcal V\setminus S,\mathcal V\setminus S}$ is the weight sum of forests with exactly one root from $S$ in each component. This is a special case of the matrix-forest formula in [[Forest Coefficients and the Laplacian Polynomial]].
 
-A short derivation clarifies the weights. After deleting root coordinates, expand the determinant of $\sum c_\ell\mathbf b_\ell\mathbf b_\ell^{\mathsf T}$ by Cauchy-Binet. A cycle gives dependent columns; a component without a root gives dependent rows. The remaining edge sets are forests with one root in each component. The coordinate-matrix determinant is $\pm1$, as seen by successively deleting leaves. The contribution is therefore exactly $\prod_{\ell\in F}c_\ell$. For the empty matrix, set $\det=1$.
+A short derivation clarifies the weights. After deleting root coordinates, expand the determinant of $\sum_{\ell}c_\ell\mathbf b_\ell\mathbf b_\ell^{\mathsf T}$ by Cauchy-Binet. A cycle gives dependent columns; a component without a root gives dependent rows. The remaining edge sets are forests with one root in each component. The coordinate-matrix determinant is $\pm1$, as seen by successively deleting leaves. The contribution is therefore exactly $\prod_{\ell\in F}c_\ell$. For the empty matrix, set $\det=1$.
 
 > [!info] Auxiliary forest sums with prescribed roots
 > **Lemma.** For fixed $q$,
@@ -321,7 +321,7 @@ This is equivalent to (1).
 >
 > Formula (1) therefore preserves $\rho$. $\square$
 
-Matroid invariance concerns the scalar $\rho$. An edge isomorphism does not match all vertex pairs; it does not imply preservation of the entire matrix $\mathbf R$, the coordinates of $O$, its distance from the centroid, or the shape of the resistance simplex. The path and star in the [[The Cycle Matroid and Exterior Products of Edges#One matroid, different vertex geometry|two-tree comparison]] have the same radius but different vertex characteristics.
+Matroid invariance concerns the scalar $\rho$. An edge isomorphism does not match all vertex pairs; it does not imply preservation of the entire matrix $\mathbf R$, the coordinates of $O$, the distance from $O$ to the centroid, or the shape of the resistance simplex. The path and star in the [[The Cycle Matroid and Exterior Products of Edges#One matroid, different vertex geometry|two-tree comparison]] have the same radius but different vertex characteristics.
 
 The converse also fails: equal radii, like equality of several other scalars, do not by themselves prove matroid isomorphism.
 

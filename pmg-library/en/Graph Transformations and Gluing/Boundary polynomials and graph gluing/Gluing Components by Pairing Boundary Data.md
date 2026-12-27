@@ -3,7 +3,7 @@ title: "Gluing Components by Pairing Boundary Data"
 date: 2026-10-30
 updated: 2026-11-11
 revision: 3
-translated_revision: 10
+translated_revision: 11
 status: draft
 text_prepared_by: ChatGPT
 lang: en

@@ -1,8 +1,8 @@
 ---
 title: "Forest Coefficients and Abel Polynomials"
 date: 2026-10-19
-updated: 2026-12-12
-revision: 6
+updated: 2026-12-27
+revision: 7
 translated_revision: 8
 status: draft
 text_prepared_by: ChatGPT
@@ -396,7 +396,7 @@ The notation $\Delta^m f(0)$ means the value of the polynomial $\Delta^m f(x)$ a
 >
 > In all these formulas, the difference operator acts on the variable $x$. $\square$
 
-For $k\geqslant m$, the first cases are
+For $k\geqslant m$ the first cases of the formula are
 
 $$
 \begin{aligned}

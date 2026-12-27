@@ -1,9 +1,9 @@
 ---
 title: Cayley's Theorem and Joining Prescribed Components
 date: 2026-10-20
-updated: 2026-12-12
-revision: 5
-translated_revision: 7
+updated: 2026-12-27
+revision: 6
+translated_revision: 8
 status: draft
 text_prepared_by: ChatGPT
 translation_key: cayleys-formula-and-connecting-given-components
@@ -46,7 +46,7 @@ Take four vertices $a,b,c,d$. The edge $ab$ is prescribed, while $c$ and $d$ are
 
 *Figure 1. The prescribed edge $ab$ is blue; new edges are black. In the upper group the new edges are disjoint, with positive type $[1,1]$. In the lower group they share a vertex, giving type $[2]$. A crossing without a marked vertex does not create a connection. Adapted from the author's research materials.*
 
-The upper two cases have new edge sets
+The two cases at the top of the figure use the following sets of new edges
 
 $$
 \{ac,bd\},\qquad \{ad,bc\}
@@ -91,7 +91,7 @@ Both types of new edges produce a connected tree because $ab$ is already present
 >
 > Here $\mathbf x!=[x_i]!$ is the product of the component sizes. This is the [[Partitions and the Combinatorial Potential of the Second Kind#The product of a collection|collection product notation]]; the factorial of a scalar retains its usual meaning.
 >
-> For the proof, first consider trees on the components themselves. Temporarily number them from $1$ to $m$, and let $\mathcal T_m$ be the set of all trees on these labels. For $S\in\mathcal T_m$, let $d_i(S)$ be the degree of vertex $i$ in $S$.
+> For the proof, first consider trees on the components themselves. Temporarily number them from $1$ to $m$, and let $\mathcal T_m$ be the set of all trees on these $m$ labels. For $S\in\mathcal T_m$, let $d_i(S)$ be the degree of vertex $i$ in $S$.
 
 ![Blocks of sizes two, two, and one contracted to a weighted triangle with conductances four, two, and two](images/Block%20Contraction%20for%20Cayleys%20Formula.svg)
 
@@ -246,7 +246,7 @@ $$
 
 For $m=1$, both sides equal $e$. The number of completions of the prescribed forest thus becomes the coefficient of the boundary form on the contracted vertices.
 
-For sizes $[2,2,1]$, this identity is
+For component sizes $[2,2,1]$ the identity becomes
 
 $$
 \frac{\bigl(4[(AB)]^2+2[(AC)]^2+2[(BC)]^2\bigr)^2}{2!}

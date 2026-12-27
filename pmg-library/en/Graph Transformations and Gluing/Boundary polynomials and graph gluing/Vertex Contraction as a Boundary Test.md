@@ -3,7 +3,7 @@ title: "Vertex Contraction as a Boundary Test"
 date: 2026-10-30
 updated: 2026-12-12
 revision: 5
-translated_revision: 10
+translated_revision: 11
 status: draft
 text_prepared_by: ChatGPT
 lang: en

@@ -1,9 +1,9 @@
 ---
 title: Structural Identities and Graph Gluing
 date: 2026-10-18
-updated: 2026-12-12
-revision: 6
-translated_revision: 6
+updated: 2026-12-27
+revision: 7
+translated_revision: 7
 status: draft
 text_prepared_by: ChatGPT
 translation_key: structural-identities-and-graph-gluing
@@ -246,7 +246,7 @@ For a different vertex identification, the vertices of one piece must first be r
 
 ## Four shared vertices and the tetrahedron identity
 
-Take two paths with unit edge weights:
+Consider two paths with unit weights on all edges
 
 $$
 G_1:\ a-c-b-d,\qquad
@@ -255,7 +255,7 @@ $$
 
 Their edge sets are disjoint, and all four vertices are shared: $S=\{a,b,c,d\}$. Their union contains all six vertex pairs and equals $K_4$.
 
-![[images/Gluing Two Paths into K4.svg]]
+![Gluing two paths at four common vertices gives the complete graph K4](<images/Gluing Two Paths into K4.svg>)
 
 *Two paths and their union after identifying vertices with the same names. Solid blue edges belong to $G_1$; dashed orange edges belong to $G_2$. The vertices are arranged in the cyclic order $a,b,c,d$. The crossing of diagonals in the figure is not a vertex.*
 

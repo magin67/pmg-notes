@@ -1,9 +1,9 @@
 ---
 title: Balanced Graphs and Spanning-Tree Potentials
 date: 2026-10-24
-updated: 2026-12-12
-revision: 4
-translated_revision: 9
+updated: 2026-12-27
+revision: 5
+translated_revision: 10
 status: draft
 text_prepared_by: ChatGPT
 translation_key: balanced-graphs-spanning-tree-potentials
@@ -31,7 +31,7 @@ $$
 a\longrightarrow b\longrightarrow c\longrightarrow a
 $$
 
-![[images/The Unit Directed 3-Cycle.svg]]
+![Three arcs of unit weight form a directed cycle](<images/The Unit Directed 3-Cycle.svg>)
 
 *A unit directed 3-cycle. Each vertex has one incoming and one outgoing arc of weight $1$. There are no reverse arcs: balance holds without symmetric couplings.*
 
@@ -151,7 +151,7 @@ In Secret Santa, this graph describes an assignment in which everyone gives and 
 
 ## The spanning-tree potential of a vertex
 
-Delete row and column $r$ from $\mathbf L$, denoting the resulting matrix by $\mathbf L_{\widehat r,\widehat r}$.
+For root $r$, delete the row and column indexed by $r$ from $\mathbf L$, denoting the resulting matrix by $\mathbf L_{\widehat r,\widehat r}$.
 
 > [!info] Spanning-tree potential
 > **Definition.** The spanning-tree potential of vertex $r$ is
@@ -207,7 +207,7 @@ In particular, $\tau_r\ge0$. In a strongly connected graph, $\tau_r>0$ for every
 The proof uses the adjugate $\operatorname{adj}\mathbf L$, the transpose of the cofactor matrix. Its diagonal entries are $\tau_i$.
 
 > [!note]- Proof of the criterion
-> **Proof.** First suppose $\operatorname{rank}\mathbf L=n-1$. Since $\mathbf L\mathbf1=0$, its kernel is $\operatorname{span}\{\mathbf1\}$. The identity
+> **Proof.** First suppose $\operatorname{rank}\mathbf L=n-1$. Since $\mathbf L\mathbf1=0$, we have $\ker\mathbf L=\operatorname{span}\{\mathbf1\}$. The identity
 >
 > $$
 > \mathbf L\operatorname{adj}\mathbf L
@@ -223,7 +223,7 @@ The proof uses the adjugate $\operatorname{adj}\mathbf L$, the transpose of the 
 >
 > If the graph is connected and balanced, the lemma makes it strongly connected. The matrix-tree theorem gives $\tau_i>0$, hence $\operatorname{rank}\mathbf L=n-1$. Balance gives $\mathbf1^{\mathsf T}\mathbf L=0$. The left kernel is one-dimensional, so $\boldsymbol\tau$ is proportional to $\mathbf1$: all potentials have the same positive value.
 >
-> Conversely, suppose $\tau_i=\tau>0$ for all $i$. A nonzero minor of order $n-1$, together with $\mathbf L\mathbf1=0$, gives rank $n-1$. The preceding identity becomes
+> Conversely, suppose $\tau_i=\tau>0$ for all $i$. A nonzero minor of order $n-1$, together with $\mathbf L\mathbf1=0$, implies $\operatorname{rank}\mathbf L=n-1$. The preceding identity becomes
 >
 > $$
 > 0=\boldsymbol\tau^{\mathsf T}\mathbf L

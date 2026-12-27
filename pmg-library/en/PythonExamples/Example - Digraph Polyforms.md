@@ -1,8 +1,8 @@
 ---
 title: 'Example: Digraph Polyforms'
 date: 2026-11-21
-updated: 2026-11-21
-revision: 1
+updated: 2026-12-27
+revision: 2
 translated_revision: 1
 status: published
 text_prepared_by: ChatGPT
@@ -74,7 +74,7 @@ for root in vertices:
 
 In the arc form $H_{a\to b}=[a,a-b]$ the left argument is vertex $a$. In the measurement form $\Phi_{ab}=[b-h,b-a]$ it is the vector from the centroid of all vertices to $b$. Each method returns two coordinate columns $(x,y)$ in vertex order. The form has matrix $xy^{\mathsf T}$.
 
-First add $t$ to the arc weight. Compute the principal minor for each root and independently compare its linear coefficient with the package result.
+First add $t$ to the arc weight. For each root, compute the principal minor of the perturbed Laplacian and independently compare the coefficient of $t$ with the package result.
 
 [[en/Directed Graphs/Digraph Polyforms/The Arc Form and the One-Way Resistance Form|The Arc Form and the One-Way Resistance Form]] · [[en/Directed Graphs/Digraph Polyforms/How to Normalize One-Way Resistance in an Unbalanced Digraph|How to Normalize One-Way Resistance in an Unbalanced Digraph]]
 

@@ -1,8 +1,8 @@
 ---
 title: One Changing Edge
 date: 2026-10-31
-updated: 2026-11-18
-revision: 6
+updated: 2026-12-27
+revision: 7
 status: draft
 text_prepared_by: ChatGPT
 translation_key: variations-one-changing-edge
@@ -194,7 +194,7 @@ $$
 
 ## How normalization gives the resistance variation
 
-Keep three quantities in view:
+The table compares three quantities before and after the change.
 
 | Quantity | Before the change | After the change |
 |---|---|---|
@@ -304,7 +304,7 @@ The derivative measures response to an absolute change in $c_{kl}$; the coeffici
 
 ## Symmetric variation from directed spanning-tree potentials
 
-Compare two changes of the same connected undirected graph. The first changes only the arc $p\to q$ by $t$; the second changes the undirected coupling $pq$ by the same amount. Write $u'_i$ for the rooted spanning-tree potentials of the first graph and use a prime for the metric of the second. Negative $t$ decreases an existing weight; final conductances are nonnegative and the symmetric graph remains connected. Assume $t\ne0$ below.
+Compare two changes of the same connected undirected graph. The first changes only the arc $p\to q$ by $t$; the second changes the undirected coupling $pq$ by the same amount. Write $u'_i$ for the rooted spanning-tree potentials of the first graph and use a prime for the metric of the second. For $t<0$ the change decreases an existing weight. The final conductances are nonnegative and the symmetric graph remains connected. Assume $t\ne0$ below.
 
 With outgoing arcs in the rows of the Laplacian, $u'_i$ is the principal minor obtained by deleting row and column $i$, hence the weight of trees directed towards root $i$. The theorem in [[Balanced Variations#One-way variation and loss of balance|Balanced Variations]] specializes in the symmetric case to
 

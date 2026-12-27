@@ -3,7 +3,7 @@ title: "Example: Metric Parameters of Graphs"
 date: 2026-11-10
 updated: 2026-11-10
 revision: 1
-translated_revision: 1
+translated_revision: 2
 status: draft
 text_prepared_by: ChatGPT
 translation_key: python-metric-parameters

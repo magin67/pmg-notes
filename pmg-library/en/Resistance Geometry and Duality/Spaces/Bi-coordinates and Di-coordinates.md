@@ -1,9 +1,9 @@
 ---
 title: Bi-coordinates and Di-coordinates
 date: 2026-10-13
-updated: 2026-12-12
-revision: 13
-translated_revision: 13
+updated: 2026-12-27
+revision: 14
+translated_revision: 14
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -206,19 +206,6 @@ Di-coordinates are defined even for a degenerate metric. Recovering bi-coordinat
 
 Coordinate expansions, the metric and inverse metric tensors, raising and lowering indices, and the reciprocal basis are standard constructions of linear algebra. Here they are expressed in PMG's terminology of bi-coordinates and di-coordinates; the required identities follow from the definitions as shown above. The example is calculated directly.
 
-<span id="an-element-and-its-projection"></span>
-<span id="which-coordinates-determine-the-projection"></span>
-<span id="decomposing-a-form-using-frame-elements-and-their-differences"></span>
-<span id="the-difference-part-and-the-laplacian-of-a-frame"></span>
-<span id="the-center-and-the-moment-of-inertia"></span>
-<span id="decomposition-of-the-polar-form"></span>
-<span id="calculation-using-polyforms"></span>
-<span id="a-direct-calculation-on-the-path"></span>
-<span id="distance-to-a-subspace"></span>
-<span id="projection-of-exterior-structures-and-forms"></span>
-<span id="coordinates-in-the-isotropic-extension"></span>
-<span id="the-linear-midpoint-and-its-local-center"></span>
-<span id="when-the-construction-needs-qualification"></span>
-<span id="sources-and-status-of-the-results"></span>
+<span id="an-element-and-its-projection"></span><span id="which-coordinates-determine-the-projection"></span><span id="decomposing-a-form-using-frame-elements-and-their-differences"></span><span id="the-difference-part-and-the-laplacian-of-a-frame"></span><span id="the-center-and-the-moment-of-inertia"></span><span id="decomposition-of-the-polar-form"></span><span id="calculation-using-polyforms"></span><span id="a-direct-calculation-on-the-path"></span><span id="distance-to-a-subspace"></span><span id="projection-of-exterior-structures-and-forms"></span><span id="coordinates-in-the-isotropic-extension"></span><span id="the-linear-midpoint-and-its-local-center"></span><span id="when-the-construction-needs-qualification"></span><span id="sources-and-status-of-the-results"></span>
 
 Continuation: [[Decomposing a Form into Atomic and Difference Parts|frames and form decompositions]], including [[Decomposing a Form into Atomic and Difference Parts#Which coordinates determine the projection|projections]], [[Decomposing a Form into Atomic and Difference Parts#Calculation using polyforms|polyform calculations]], and [[Decomposing a Form into Atomic and Difference Parts#Coordinates in the isotropic extension|isotropic coordinates]]. Navigation: [[en/Resistance Geometry and Duality/Spaces/Spaces|Spaces]].

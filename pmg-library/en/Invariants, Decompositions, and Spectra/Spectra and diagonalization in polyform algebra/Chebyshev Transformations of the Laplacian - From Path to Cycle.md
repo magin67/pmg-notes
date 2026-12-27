@@ -3,7 +3,7 @@ title: "Chebyshev Transformations of the Laplacian: From Path to Cycle"
 date: 2026-10-30
 updated: 2026-12-12
 revision: 5
-translated_revision: 9
+translated_revision: 10
 status: draft
 text_prepared_by: ChatGPT
 lang: en

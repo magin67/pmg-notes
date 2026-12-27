@@ -1,9 +1,9 @@
 ---
 title: Vertex Elimination and Induced Couplings
 date: 2026-10-14
-updated: 2026-12-12
-revision: 9
-translated_revision: 9
+updated: 2026-12-27
+revision: 10
+translated_revision: 10
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -321,7 +321,7 @@ Let $\tau_G=u_M(e)$ be the spanning-tree coefficient of the original graph and $
 > r_x=(x-p_0)-\sum_{p\in P}b_{xp}(p-p_0)
 > $$
 >
-> Therefore, for $T_P=[(p_0\ldots p_{|P|-1})]^2$ and $T_\perp=[r_1 \cdots  r_m]^2$, the product $T_PT_\perp$ is the original spanning-tree form. Orientation signs disappear in the quadratic form.
+> Here $r_1,\ldots,r_m$ denote the deviations of the vertices $x_1,\ldots,x_m$. Thus for $T_P=[(p_0\ldots p_{|P|-1})]^2$ and $T_\perp=[r_1 \cdots  r_m]^2$, the product $T_PT_\perp$ is the original spanning-tree form. Orientation signs disappear in the quadratic form.
 >
 > The coefficient matrix of $L_\perp$ in the basis $r_x$ is $\mathbf A$. The top-grade component of $M_\perp$ is therefore $(\det\mathbf A)T_\perp$, by the determinant formula for the exponential in the PMG core. This is also the spanning-tree coefficient of the graph in which all of $P$ is contracted to one vertex.
 >

@@ -1,8 +1,8 @@
 ---
 title: Sphere Centers and Graph Heterogeneity
 date: 2026-11-03
-updated: 2026-11-18
-revision: 4
+updated: 2026-12-27
+revision: 5
 translated_revision: 7
 status: draft
 text_prepared_by: ChatGPT
@@ -306,7 +306,7 @@ The values were obtained in rational arithmetic by independently solving the equ
 
 For any unit-conductance cycle $C_n$, $n\ge3$, both coordinate vectors equal $u$, and $\sigma=2$. This follows from regularity and vertex transitivity. The path and star illustrate substantial differences between the coordinates of the two centers.
 
-For the check triangle $(7,1,1)$,
+For the reference triangle $(7,1,1)$ we obtain
 
 $$
 \mathbf L=

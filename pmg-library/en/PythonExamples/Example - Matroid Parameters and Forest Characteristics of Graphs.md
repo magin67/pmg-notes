@@ -3,7 +3,7 @@ title: "Example: Matroid Parameters and Forest Characteristics of Graphs"
 date: 2026-11-11
 updated: 2026-11-11
 revision: 1
-translated_revision: 1
+translated_revision: 2
 status: draft
 text_prepared_by: ChatGPT
 translation_key: python-matroid-forest-characteristics

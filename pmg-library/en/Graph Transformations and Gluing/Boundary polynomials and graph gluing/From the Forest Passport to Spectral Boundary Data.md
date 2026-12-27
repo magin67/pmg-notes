@@ -1,8 +1,8 @@
 ---
 title: "From the Forest Passport to Spectral Boundary Data"
 date: 2026-10-30
-updated: 2026-12-12
-revision: 6
+updated: 2026-12-27
+revision: 7
 translated_revision: 8
 status: draft
 text_prepared_by: ChatGPT
@@ -36,7 +36,7 @@ $$
 
 The last expression for $\chi_G$ is a polynomial identity, including at $\xi=0$. The coefficient $p_g$ counts rooted forests: each ordinary forest weight is additionally multiplied by the product of its component sizes. This is the matrix-forest formula, presented with sources in [[en/Polyform Algebra and Combinatorics/Polynomial toponomes/Forest Coefficients and the Laplacian Polynomial|Forest Coefficients and the Laplacian Polynomial]]. The ordinary coefficient $f_g$ has no such factor.
 
-**An example computed here.** Take two trees with vertex names $a,b,c,d$: the path with edges $ab,bc,cd$ and the star with edges $ab,bc,bd$. All conductances are $1$; both have the ordered boundary $(a,b)$. We are comparing separate components with identical boundary labels.
+**An example computed here.** Take two trees with vertex names $a,b,c,d$: the path with edges $ab,bc,cd$ and the star with edges $ab,bc,bd$. Both trees have unit conductances and the same ordered boundary $(a,b)$. We are comparing separate components with identical boundary labels.
 
 ![[images/The same forest passport and different spectra.svg]]
 
@@ -126,7 +126,7 @@ $$
 \tag{7}
 $$
 
-This is the symmetric case of the Desnanot–Jacobi identity for minors underlying Dodgson condensation; see Fulmek [1, Proposition 2, equation (8), §5.1] for a modern proof. In our notation, (7) follows directly from the determinant of (6). The proof first holds for $E\ne0$, then for every $\xi$: both sides of (7) are polynomials, and $E$ is a nonzero monic polynomial. $\square$
+This is the symmetric case of the Desnanot–Jacobi identity for minors underlying Dodgson condensation; see Fulmek [1, Proposition 2, equation (8), §5.1] for a modern proof. In our notation, (7) follows directly from the determinant of (6). The proof first holds for $E\ne0$, then for every $\xi$: both sides of (7) are polynomials, and $E$ is a nonzero polynomial with leading coefficient $1$. $\square$
 
 The five polynomials are therefore **not algebraically independent**. Given the full polynomials $B,C,D,E$ of a realizable passport, $A$ is recovered by exact division of $BC-D^2$ by $E$. Retaining $A$ keeps the gluing law polynomial, without division, and allows it to be used at zeros of $E$. No minimality of five coordinates among all possible spectral passports is proved here.
 
@@ -216,7 +216,7 @@ $$
 
 ![[images/Spectral gluing of two paths.svg]]
 
-In (11), temporarily set $h=\xi-2$. Then
+In (11) use the temporary abbreviation $h=\xi-2$. This gives
 
 $$
 \begin{aligned}

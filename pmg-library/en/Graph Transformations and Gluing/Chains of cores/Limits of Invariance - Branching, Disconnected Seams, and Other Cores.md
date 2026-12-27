@@ -1,8 +1,8 @@
 ---
 title: "Limits of Invariance: Branching, Disconnected Seams, and Other Cores"
 date: 2026-10-31
-updated: 2026-11-18
-revision: 5
+updated: 2026-12-27
+revision: 6
 translated_revision: 9
 status: draft
 text_prepared_by: ChatGPT
@@ -121,7 +121,7 @@ The tabulated radii are also computed directly and independently. Different span
 > $$
 
 > [!note]- Proof of Lemma 1
-> **Proof.** Let $S$ have $v$ vertices and $e$ edges. Since it is a forest with $k$ components, $v-e=k$. A cycle of length $m$ adds $m-v$ vertices and $m-e$ edges; the union remains connected. The difference of the increments is $v-e=k$. $\square$
+> **Proof.** Let $S$ have $v$ vertices and $e$ edges. Since $S$ is a forest with $k$ components, $v-e=k$. A cycle of length $m$ adds $m-v$ vertices and $m-e$ edges; the union remains connected. The difference of the increments is $v-e=k$. $\square$
 
 For a connected path, $k=1$, and each core adds one independent cycle. For a seam consisting of two separate edges, $k=2$, and two independent cycles are added. Three such cycle cores have rank $1+2+2=5$, so the model with one bounded face per core does not apply.
 

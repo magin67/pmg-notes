@@ -6,7 +6,7 @@ revision: 3
 status: draft
 text_prepared_by: ChatGPT
 lang: en
-translated_revision: 6
+translated_revision: 7
 translation_key: metric-distributions-edge-influence
 order: 1
 description: "From adding a coupling and the finite change in a form's value to a sensitivity field and the metric distribution operator D_L."

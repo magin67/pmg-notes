@@ -1,8 +1,8 @@
 ---
 title: Joint Variation of Greenian Coefficients
 date: 2026-10-31
-updated: 2026-11-18
-revision: 4
+updated: 2026-12-27
+revision: 5
 status: draft
 text_prepared_by: ChatGPT
 translation_key: variations-joint-greenian-coefficients
@@ -310,7 +310,7 @@ $$
 \mathbf L_1=\mathbf L-\frac{s}{A}\mathbf x\mathbf x^{\mathsf T}
 $$
 
-The second step uses the updated data:
+The second step uses the values updated in the first step
 
 $$
 q_v^{(1)}=q_v-\frac{s g^2}{A},\qquad

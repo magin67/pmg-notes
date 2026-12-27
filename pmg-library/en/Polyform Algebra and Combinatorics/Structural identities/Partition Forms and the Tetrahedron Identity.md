@@ -3,7 +3,7 @@ title: Partition Forms and the Tetrahedron Identity
 date: 2026-10-18
 updated: 2026-12-12
 revision: 8
-translated_revision: 8
+translated_revision: 9
 status: draft
 text_prepared_by: ChatGPT
 translation_key: partition-forms-and-tetrahedron-identity

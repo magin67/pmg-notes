@@ -1,8 +1,8 @@
 ---
 title: The Second-Kind Algebra on Partitions
 date: 2026-10-22
-updated: 2026-12-12
-revision: 5
+updated: 2026-12-27
+revision: 6
 translated_revision: 8
 status: draft
 text_prepared_by: ChatGPT
@@ -81,8 +81,8 @@ Temporarily distinguish occurrences of parts by indices, even when their values 
 
 For each such $H$, construct a partition $\nu_H$:
 
-- replace each pair $(i,j)\in H$ by a single part $a_i+b_j$;
-- leave every unmatched part unchanged;
+- replace each pair $(i,j)\in H$ by a single part $a_i+b_j$,
+- leave each part that has no partner unchanged,
 - forget the temporary indices and sort the parts.
 
 > [!info] The product through partial matchings
@@ -102,7 +102,7 @@ $$
 (a)*(b)=(a,b)+(a+b)
 $$
 
-For two factors $(1^2)$, we obtain
+Multiplying two copies of $(1^2)$ gives the expansion
 
 $$
 \boxed{
@@ -272,7 +272,7 @@ $$
 
 All the right factors $\mu'$ and $\mu'_j$ have fewer parts than $\mu$. Together with the rule for $(b)$ and the unit, this formula therefore gives a finite algorithm for computing any product. Repeated occurrences of $\mu'_j$ are counted with their multiplicities.
 
-For example, $(2)*(2)=(2^2)+(4)$, so
+For example, the identity $(2)*(2)=(2^2)+(4)$ gives
 
 $$
 \lambda*(2^2)=(\lambda*(2))*(2)-\lambda*(4)

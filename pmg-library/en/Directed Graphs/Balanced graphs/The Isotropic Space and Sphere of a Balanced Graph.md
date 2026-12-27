@@ -1,8 +1,8 @@
 ---
 title: The Isotropic Space and Sphere of a Balanced Graph
 date: 2026-10-24
-updated: 2026-12-12
-revision: 4
+updated: 2026-12-27
+revision: 5
 translated_revision: 6
 status: draft
 text_prepared_by: ChatGPT
@@ -51,7 +51,7 @@ $$
 \tag{1}
 $$
 
-For $X=\sum_i x_i a_i+\lambda z$,
+For the element $X=\sum_i x_i a_i+\lambda z$ we obtain
 
 $$
 X_{\mathrm{out}}\cdot z_{\mathrm{in}}
@@ -144,7 +144,7 @@ Let $\mathbf q$ be the column of $q_i$, with mean $\bar q=n^{-1}\operatorname{tr
 >
 > The symmetric part of a balanced Laplacian is an undirected graph Laplacian. $\square$
 
-The original Laplacian is recovered exactly: transpose the upper block according to our convention. In particular, the original arc weight is $f_{ij}=-(\mathbf G_z^{-1})_{ji}$ for $i\ne j$. Exchanging these indices does not reverse the arcs.
+The original Laplacian is recovered exactly: transpose the upper block according to our convention. In particular, the weight of the original arc $i\to j$ is $f_{ij}=-(\mathbf G_z^{-1})_{ji}$ for $i\ne j$. Exchanging these indices does not reverse the arcs.
 
 > [!info] Inverting the Gram matrix
 > **Definition.** The corner entry $\rho$ in (2) is the balanced graph's resistance radius. We retain the PMG quadratic normalization; the corresponding linear quantity is $\sqrt\rho$. This extends the inverse-Gram definition in [[Resistance Radius of a Set - Gram Matrix and Volume]], rather than defining the parameter through an additional geometric model.
@@ -238,7 +238,7 @@ An incoming arborescence is directed toward its root: each nonroot vertex has on
 
 A tree's weight is the product of its arc weights. In each family, choose the root uniformly and then choose a tree with probability proportional to its weight. Balance makes the total weight at each root equal to $\tau$; for outgoing trees, apply the matrix-tree theorem to $\mathbf L^{\mathsf T}$. The total weight of either family is $n\tau$.
 
-Let $\deg_T(i)$ count all tree arcs incident to $i$, regardless of direction. This is an ordinary tree degree: arc weights affect sampling probabilities, not the degree count itself.
+Let $\deg_T(i)$ count all tree arcs incident to $i$, regardless of direction. Arc weights affect the probability of selecting the tree. Each arc still contributes one to the degree $\deg_T(i)$ at either endpoint.
 
 > [!info] Mean degrees and bi-coordinates
 > **Theorem.** Under these distributions,

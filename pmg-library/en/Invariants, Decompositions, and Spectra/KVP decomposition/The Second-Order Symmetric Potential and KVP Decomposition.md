@@ -3,7 +3,7 @@ title: The Second-Order Symmetric Potential and KVP Decomposition
 date: 2026-10-26
 updated: 2026-12-12
 revision: 4
-translated_revision: 6
+translated_revision: 7
 status: draft
 text_prepared_by: ChatGPT
 translation_key: second-order-symmetric-potential-and-kvp

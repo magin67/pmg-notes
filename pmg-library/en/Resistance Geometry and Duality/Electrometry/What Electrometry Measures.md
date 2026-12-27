@@ -1,9 +1,9 @@
 ---
 title: What Electrometry Measures
 date: 2026-11-13
-updated: 2026-12-12
-revision: 5
-translated_revision: 6
+updated: 2026-12-27
+revision: 6
+translated_revision: 7
 status: draft
 text_prepared_by: ChatGPT
 translation_key: electrometry-measurements-and-pairwise-data
@@ -93,7 +93,7 @@ The formula is exact for a linear symmetric resistive network; its edge conducta
 >
 > This is the transfer resistance obtained above. $\square$
 
-Four points have six pairwise values:
+Four points determine six pairwise resistances
 
 $$
 R_{ab},\ R_{am},\ R_{an},\ R_{bm},\ R_{bn},\ R_{mn}
@@ -105,7 +105,7 @@ $$
 T_{ab,mn},\qquad T_{am,bn},\qquad T_{an,bm}
 $$
 
-They satisfy the four-point identity:
+The three measurements satisfy the four-point identity
 
 $$
 T_{ab,mn}-T_{am,bn}+T_{an,bm}=0
@@ -211,7 +211,7 @@ $$
 
 Each probe uses its own changed edge, admissible increment, and original resistance. In a continuous medium, changing the local conductivity of a volume is generally not a single graph-edge change; see [[Resistance Variations in Graphs and Continuous Media]].
 
-Five vertices give $3\binom54=15$ such inner products. The theorem above gives rank $5$, hence a ten-dimensional space of linear relations. Coordinatewise squaring preserves the dimension of the family in general position: where every coordinate is nonzero, its differential is an invertible diagonal matrix. Signs are lost, however, and compatibility conditions on the squares become nonlinear. The identities on individual quadruples are not asserted to be a complete set of those conditions. This count concerns four-point data of grade one, not structural identities of higher-grade forms.
+Five vertices give $3\binom54=15$ such inner products. The theorem above gives rank $5$, so the space of linear relations has dimension $10$. Coordinatewise squaring preserves the dimension of the family in general position: where every coordinate is nonzero, its differential is an invertible diagonal matrix. Signs are lost, however, and compatibility conditions on the squares become nonlinear. The identities on individual quadruples are not asserted to be a complete set of those conditions. This count concerns four-point data of grade one, not structural identities of higher-grade forms.
 
 The exact identity, finite-probe normalization, and ranks are checked in the [[en/PythonExamples/Example - Laplacian, Greenian and Resistance Variations#Sensitivity identity and the rank of four-point data|programming example]].
 

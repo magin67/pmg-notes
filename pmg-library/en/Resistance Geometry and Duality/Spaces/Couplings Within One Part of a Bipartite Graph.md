@@ -1,9 +1,9 @@
 ---
 title: Couplings Within One Part of a Bipartite Graph
 date: 2026-10-14
-updated: 2026-12-12
-revision: 10
-translated_revision: 10
+updated: 2026-12-27
+revision: 11
+translated_revision: 11
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -259,7 +259,7 @@ The first part of the Laplacian describes the selected subspace. Each remaining 
 >
 > In polyform algebra, the exponential of a sum equals the product of exponentials. For the form of a single vector, $([r_x]^2)^2=0$, since $r_x\wedge r_x=0$. Hence $\exp(d_x[r_x]^2)=e+d_x[r_x]^2$, which together with the first equality in (5) proves the second. $\square$
 
-In the main example, the squared lengths of the residuals are $1/2,1/3,1/2,1$. Then
+In the main example, the squared lengths of the residual vectors $r_i$ are $1/2,1/3,1/2,1$. Then
 
 $$
 M=M_P
@@ -424,7 +424,7 @@ $$
 Here $\rho_P+\rho_X=1/2<29/48=\rho(G)$, whereas in the example of Figure 2 the sum exceeds the original resistance radius.
 
 > [!example]- Calculating the resistance radii for $K_{2,6}$
-> Denote the parts by $P=\{a,b\}$ and $X=\{x_1,\ldots,x_6\}$. Eliminating $X$ gives a coupling of coefficient $3$ between $a,b$; eliminating $P$ gives coefficient $1/3$ between every pair of distinct $x_i$. The resistances are
+> Denote the parts by $P=\{a,b\}$ and $X=\{x_1,\ldots,x_6\}$. Eliminating $X$ gives coupling $ab$ of weight $3$. Eliminating $P$ gives coefficient $1/3$ between every pair of distinct $x_i$. Writing the resistance between two vertices as $R(u,v)$ gives
 >
 > $$
 > R(a,b)=\frac13,\qquad R(x_i,x_j)=1\ (i\ne j),\qquad

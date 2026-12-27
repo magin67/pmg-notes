@@ -3,7 +3,7 @@ title: Reducibility of Toponomes
 date: 2026-10-23
 updated: 2026-12-12
 revision: 4
-translated_revision: 7
+translated_revision: 8
 status: draft
 text_prepared_by: ChatGPT
 translation_key: reducibility-of-toponomes

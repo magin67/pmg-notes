@@ -1,9 +1,9 @@
 ---
 title: Degree Potential and Centralities
 date: 2026-11-03
-updated: 2026-11-18
-revision: 4
-translated_revision: 5
+updated: 2026-12-27
+revision: 5
+translated_revision: 6
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -109,7 +109,7 @@ Here $\bar d=2$ and $b=(0,0,1,0,-1)^{\mathsf T}$. Unit current flows from $c$ to
 
 ![Current flows from $c$ to $e$ through $d$](<images/Equal Potentials in a Triangle.svg>)
 
-*Current flows from $c$ to $e$ through $d$. The triangle vertices $a,b,c$ have equal potential, indicated by equal color. Arrows show this external-current distribution, not an orientation of the graph edges.*
+*Current flows from $c$ to $e$ through $d$. The triangle vertices $a,b,c$ have the same potential $\varphi$ and are shown in the same color. Arrows show this external-current distribution, not an orientation of the graph edges.*
 
 ## Agreement with closeness on trees
 
@@ -403,7 +403,7 @@ $$
 (\lambda+1)(v_b-v_c)=v_a>0
 $$
 
-so eigenvector centrality prefers $b$.
+so eigenvector centrality ranks $b$ higher.
 
 For a continuous transition from a regular graph, start from $K_5$. Keep conductance $1$ on the six listed edges and assign $1-\varepsilon$ to the other four, where $0\le\varepsilon\le1$. Exact solution gives
 

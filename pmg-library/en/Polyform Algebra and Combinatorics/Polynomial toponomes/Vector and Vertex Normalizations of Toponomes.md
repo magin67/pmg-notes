@@ -1,9 +1,9 @@
 ---
 title: Vector and Vertex Normalizations of Toponomes
 date: 2026-10-23
-updated: 2026-12-12
-revision: 4
-translated_revision: 9
+updated: 2026-12-27
+revision: 5
+translated_revision: 10
 status: draft
 text_prepared_by: ChatGPT
 translation_key: vector-and-vertex-normalizations-of-toponomes
@@ -58,7 +58,7 @@ $$
 
 The grade $k$ is the number of forest edges, $r$ is the number of nontrivial components, $m$ is the total number of components, and $\ell$ is the number of singleton vertices. A component of grade $k_i$ contains $k_i+1$ vertices. For the empty type $1$, set $k=r=0$ and $m=\ell=n$.
 
-The polynomial notation for the toponome is
+Write the toponome as a polynomial in variables indexed by component grades
 
 $$
 T_G(\mathbf x)=\sum_\lambda c_G(\lambda)x_\lambda,

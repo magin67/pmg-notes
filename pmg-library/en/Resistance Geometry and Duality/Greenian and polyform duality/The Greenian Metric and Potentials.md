@@ -1,8 +1,8 @@
 ---
 title: The Greenian Metric and Potentials
 date: 2026-10-28
-updated: 2026-11-11
-revision: 4
+updated: 2026-12-27
+revision: 5
 translated_revision: 5
 status: draft
 text_prepared_by: ChatGPT
@@ -152,7 +152,7 @@ Then $P_N([v_\varphi]^2)=\mathcal E(\varphi)$. Adding a common constant to all $
 
 ### Potentials of centered vertices
 
-Since $\mathbf L\mathbf1=0$, (2) gives
+Using $\mathbf L\mathbf1=0$ in formula (2) gives
 
 $$
 P_N([p_i,p_j])=L_{ij},\qquad

@@ -1,9 +1,9 @@
 ---
 title: "Example: Electrometry"
 date: 2026-11-13
-updated: 2026-12-12
-revision: 3
-translated_revision: 3
+updated: 2026-12-27
+revision: 4
+translated_revision: 4
 status: draft
 text_prepared_by: ChatGPT
 translation_key: python-electrometry
@@ -373,7 +373,7 @@ def forward(theta):
     return R_pairs, -S @ H
 ```
 
-The prescribed medium has parameters $(1,1.15,0.85,1.1)$. Its Jacobian is independently checked by central finite differences.
+The prescribed medium has parameters $(1;\,1.15;\,0.85;\,1.1)$. Its Jacobian is independently checked by central finite differences.
 
 Matrix $S$ is $120\times144$, and $A$ is $120\times4$. Singular values of the normalized Jacobian $\operatorname{diag}(1/R_0)A$ assess how well layer changes can be distinguished. They are not the spectrum of the geometric matrix $G_d$ in the earlier calculation. Here $R_0$ denotes the resistances of the homogeneous network with $\theta=(1,1,1,1)$.
 
@@ -408,7 +408,7 @@ print("condition, four parameters:", round(float(singular[0] / singular[-1]), 2)
 print("condition, known bottom:", round(float(singular_three[0] / singular_three[-1]), 2))
 ```
 
-The ratio of the largest to smallest singular value is about 9088 for the four-parameter model. With the bottom layer fixed it is about 446; the three-parameter derivative is evaluated at $(1,1,1,1.1)$. These condition numbers refer to the stated reference points and the same row normalization.
+The ratio of the largest to smallest singular value is about 9088 for the four-parameter model. With the bottom layer fixed it is about 446; the three-parameter derivative is evaluated at $(1;\,1;\,1;\,1.1)$. These condition numbers refer to the stated reference points and the same row normalization.
 
 Compare exact data with data perturbed by independent Gaussian noise of standard deviation $0.001R_{0,ij}$. The three noisy cases share the same realization, `seed=1304`. All cases impose $0.5\le\theta_i\le1.5$. The objective is the sum of squared normalized residuals; the final case adds $\lambda\sum_i(\theta_i-1)^2$ with $\lambda=1$. This penalty strength is illustrative, with no claim of optimal selection.
 

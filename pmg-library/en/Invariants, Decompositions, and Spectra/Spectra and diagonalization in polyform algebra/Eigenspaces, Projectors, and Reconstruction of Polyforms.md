@@ -1,8 +1,8 @@
 ---
 title: "Eigenspaces, Projectors, and Reconstruction of Polyforms"
 date: 2026-10-30
-updated: 2026-11-18
-revision: 4
+updated: 2026-12-27
+revision: 5
 translated_revision: 8
 status: draft
 text_prepared_by: ChatGPT
@@ -57,7 +57,7 @@ $$
 \end{pmatrix}
 $$
 
-An orthonormal basis of $H_2$ is
+We can choose the following orthonormal basis for $H_2$
 
 $$
 \mathbf u=\frac1{\sqrt2}(1,0,-1,0)^{\mathsf T},\qquad
@@ -167,7 +167,7 @@ Projectors can be obtained from the operator itself without choosing individual 
 
 On $H$, only positive eigenvalues are needed if $\mathbf L$ is replaced by $\mathbf L|_H$ and $I$ by $I_H$. Applying this shortened formula to all of $\mathbb R^n$ may give the wrong action on the constant mode.
 
-For $C_4$, the full formulas simplify to
+For $C_4$ the full formulas for the projectors reduce to
 
 $$
 \mathbf E_2=\frac{\mathbf L(4I-\mathbf L)}4,\qquad

@@ -3,7 +3,7 @@ title: "Resistance Radius of a Set: Gram Matrix and Volume"
 date: 2026-10-16
 updated: 2026-12-12
 revision: 9
-translated_revision: 11
+translated_revision: 12
 status: draft
 text_prepared_by: ChatGPT
 lang: en

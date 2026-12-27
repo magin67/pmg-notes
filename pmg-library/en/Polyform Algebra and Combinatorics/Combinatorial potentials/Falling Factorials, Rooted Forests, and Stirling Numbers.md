@@ -1,9 +1,9 @@
 ---
 title: "Falling Factorials, Rooted Forests, and Stirling Numbers"
 date: 2026-10-20
-updated: 2026-12-12
-revision: 5
-translated_revision: 5
+updated: 2026-12-27
+revision: 6
+translated_revision: 6
 status: draft
 text_prepared_by: ChatGPT
 translation_key: falling-factorials-rooted-forests-and-stirling-numbers
@@ -139,7 +139,7 @@ $$
 (q+r)^w=\sum_{m=0}^{w}c_r(w,m)q_{\underline m}
 $$
 
-Adding $r$ separate marker elements to the positions gives an ordinary partition of a $(w+r)$-element set into $m+r$ blocks, with all markers in different blocks. This defines the **$r$-Stirling numbers of the second kind** [1, 2]. In the notation using the full sizes of the set and partition,
+Adding $r$ separate marker elements to the positions gives an ordinary partition of a set of $w+r$ elements into $m+r$ blocks, with all markers in different blocks. This defines the **$r$-Stirling numbers of the second kind** [1, 2]. In the notation using the full sizes of the set and partition,
 
 $$
 \boxed{c_r(w,m)=\left\{\begin{matrix}w+r\\m+r\end{matrix}\right\}_r}

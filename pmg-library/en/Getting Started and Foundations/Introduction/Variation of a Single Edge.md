@@ -3,7 +3,7 @@ title: Variation of a Single Edge
 date: 2026-10-04
 updated: 2026-12-12
 revision: 11
-translated_revision: 11
+translated_revision: 12
 status: draft
 text_prepared_by: ChatGPT
 translation_key: single-edge-variation

@@ -1,9 +1,9 @@
 ---
 title: Forest Coefficients and the Laplacian Polynomial
 date: 2026-10-23
-updated: 2026-12-12
-revision: 4
-translated_revision: 11
+updated: 2026-12-27
+revision: 5
+translated_revision: 12
 status: draft
 text_prepared_by: ChatGPT
 translation_key: forest-coefficients-and-the-laplacian-polynomial
@@ -293,7 +293,7 @@ I+t\mathbf L=
 \end{pmatrix}
 $$
 
-Direct determinant computation gives
+Computing the determinant directly gives the factorization
 
 $$
 \begin{aligned}
@@ -414,7 +414,7 @@ p_2=4f_2-A
 \tag{6}
 $$
 
-The same formula follows independently from the sum of order-two principal minors:
+The sum of principal minors of order $2$ independently gives the same formula
 
 $$
 p_2=\sum_{i<j}(d_id_j-c_{ij}^2)

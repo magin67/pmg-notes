@@ -1,8 +1,8 @@
 ---
 title: "Example: Subspaces and Graph Transformations"
 date: 2026-11-10
-updated: 2026-11-10
-revision: 1
+updated: 2026-12-27
+revision: 2
 translated_revision: 1
 status: draft
 text_prepared_by: ChatGPT
@@ -121,7 +121,7 @@ print("∂z = 0; ∂(az) = z")
 
 ## The Dirichlet problem on a weighted path
 
-On the path $a-x-y-b$ with conductances $2,1,3$, prescribe $f_a=0$, $f_b=11$. The matrix $\mathbf B$ shows how the prescribed values determine $f_x,f_y$. Check the solution with the internal current equations and sum the energy over the edges.
+On the path $a-x-y-b$ with conductances $2,1,3$, prescribe $f_a=0$, $f_b=11$. The matrix $\mathbf B$ shows how the values at $a,b$ determine $f_x,f_y$. Check the solution with the internal current equations and sum the energy over the edges.
 
 [[en/Resistance Geometry and Duality/Spaces/Selected Vertices and the Dirichlet Problem#Matrix notation for computation|Related section of the note]].
 

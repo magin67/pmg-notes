@@ -1,8 +1,8 @@
 ---
 title: One Resistance and Quadric Connectivity
 date: 2026-10-31
-updated: 2026-11-18
-revision: 4
+updated: 2026-12-27
+revision: 5
 status: draft
 text_prepared_by: ChatGPT
 translation_key: variations-one-resistance-and-quadric-connectivity
@@ -376,7 +376,7 @@ Increasing a pair's own resistance therefore decreases its conductance to first 
 
 ## Two matrices on the full set of pairs
 
-Denote the set of all unordered pairs by
+Write the set of all unordered vertex pairs as
 
 $$
 \mathcal P=\{ij:1\le i<j\le n\},\qquad m=\binom n2

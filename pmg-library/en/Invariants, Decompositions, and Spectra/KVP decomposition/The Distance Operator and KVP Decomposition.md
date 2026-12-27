@@ -1,9 +1,9 @@
 ---
 title: The Distance Operator and KVP Decomposition
 date: 2026-10-26
-updated: 2026-12-12
-revision: 4
-translated_revision: 6
+updated: 2026-12-27
+revision: 5
+translated_revision: 7
 status: draft
 text_prepared_by: ChatGPT
 translation_key: distance-operator-kvp-decomposition
@@ -273,7 +273,7 @@ These are two ways to recover the same centered matrix: double centering, or div
 
 ## What changes without balance
 
-For arbitrary oriented $C$, set
+For an arbitrary oriented matrix $C$ define
 
 $$
 u=\frac{d^{out}-d^{in}}2,\qquad

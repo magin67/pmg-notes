@@ -1,9 +1,9 @@
 ---
 title: "Eigenmodes of Paths and Cycles"
 date: 2026-10-30
-updated: 2026-11-18
-revision: 4
-translated_revision: 8
+updated: 2026-12-27
+revision: 5
+translated_revision: 9
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -92,13 +92,13 @@ This selects the angles $\theta_k=\pi k/n$.
 
 This cosine basis corresponds to the type-II discrete cosine transform, DCT-II. The shift $r-1/2$ is essential for matching the mode to the path endpoints.
 
-For $P_6$, the nonzero eigenvalues are
+The nonzero eigenvalues of the path $P_6$ in increasing order are
 
 $$
 2-\sqrt3,\quad 1,\quad 2,\quad 3,\quad 2+\sqrt3
 $$
 
-![[images/Eigenmodes of the Path P6.svg]]
+![The six Laplacian eigenmodes of the path P6, including the constant mode](<images/Eigenmodes of the Path P6.svg>)
 
 *Figure 1. All six coordinate-normalized modes of $P_6$, including the constant mode. Color indicates component sign; numerical labels are rounded to three decimal places. The Laplacian and Greenian eigenvalues are compared on the right. Both matrices vanish on the constant mode, while all other multipliers are reciprocal.*
 

@@ -1,8 +1,8 @@
 ---
 title: An Algorithm for Variations with Conductance Constraints
 date: 2026-10-31
-updated: 2026-11-18
-revision: 4
+updated: 2026-12-27
+revision: 5
 status: draft
 text_prepared_by: ChatGPT
 translation_key: variations-constrained-algorithm
@@ -178,7 +178,7 @@ Passing these checks does not yet prove that an exact solution exists. If $P=\Om
 
 Fix a reference vertex $s\in\Omega$. Delete its row and column from $\mathbf L$ and call the resulting matrix $\mathbf A$. The vector $\mathbf v_{ab}$ is obtained by deleting the same coordinate from $\mathbf a_{ab}$.
 
-For each controlled pair $q=ab$, solve
+For each controlled pair $q=ab$ solve the linear system
 
 $$
 \mathbf A\boldsymbol h_q=\mathbf v_q,\qquad

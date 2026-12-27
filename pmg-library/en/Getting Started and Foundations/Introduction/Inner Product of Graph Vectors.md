@@ -1,9 +1,9 @@
 ---
 title: Inner Product of Graph Vectors
 date: 2026-10-03
-updated: 2026-12-12
-revision: 11
-translated_revision: 14
+updated: 2026-12-27
+revision: 12
+translated_revision: 15
 status: draft
 text_prepared_by: ChatGPT
 translation_key: inner-product-vectors
@@ -124,7 +124,7 @@ $$
 >
 > For a current of magnitude $I$ in the same direction, the right-hand side is multiplied by $I$.
 
-Interchanging the injection and withdrawal vertices changes the sign of the current column. The difference $\varphi_j-\varphi_i$ also changes sign. Adding a common constant to all potentials does not affect the measurement.
+Interchanging the injection vertex $l$ and the withdrawal vertex $k$ changes the sign of the current column. The difference $\varphi_j-\varphi_i$ also changes sign. Adding a common constant to all potentials does not affect the measurement.
 
 ## Reciprocity of measurements
 

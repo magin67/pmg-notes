@@ -1,8 +1,8 @@
 ---
 title: Properties of Resistances in a Continuous Medium
 date: 2026-11-13
-updated: 2026-12-12
-revision: 3
+updated: 2026-12-27
+revision: 4
 translated_revision: 4
 status: draft
 text_prepared_by: ChatGPT
@@ -188,7 +188,7 @@ In the homogeneous model with known geometry, one exact pair value determines th
 > [!info] Research problem
 > For a given electrode grid, choose pairwise measurements that allow the complete table to be recovered to a specified accuracy under stated assumptions about the medium and measurement errors.
 
-To make the problem definite, specify:
+To pose a well-defined problem, specify the following.
 
 - **What is recovered:** the full table, its change from a known background, or selected medium parameters.
 - **Which models are admissible:** which medium properties are known and which remain unknown.

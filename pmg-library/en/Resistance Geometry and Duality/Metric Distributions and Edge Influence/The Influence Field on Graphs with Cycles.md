@@ -1,8 +1,8 @@
 ---
 title: The Influence Field on Graphs with Cycles
 date: 2026-11-03
-updated: 2026-11-11
-revision: 3
+updated: 2026-12-27
+revision: 4
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -149,7 +149,7 @@ Each row denotes a separate probe from the initial square. Strengthening an edge
 
 ### Vector norm: initial value one
 
-Now fix $f=[(ac)]^2$ with $N_L(f)=1$.
+We now fix the form $f=[(ac)]^2$ with initial value $N_L(f)=1$.
 
 Finite effects of different edges generally interact. For example, on the square with $f=[(ac)]^2$, doubling either $ab$ or $bc$ separately gives a change of $-1/7$. After both are doubled simultaneously, the two route resistances are $1$ and $2$, and the new effective resistance is $2/3$. Adding the independent initial probes would incorrectly give $1-1/7-1/7=5/7$. Linear addition of first derivatives remains valid for an infinitesimal joint change.
 

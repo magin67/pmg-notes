@@ -1,8 +1,8 @@
 ---
 title: KVP on Simple and Weighted Graphs
 date: 2026-10-26
-updated: 2026-12-12
-revision: 3
+updated: 2026-12-27
+revision: 4
 translated_revision: 4
 status: draft
 text_prepared_by: ChatGPT
@@ -22,7 +22,7 @@ Definitions and proofs appear in [[KVP Decomposition of Pair Characteristics]]. 
 
 ## Calculation rule
 
-On a fixed set of $n\ge3$ vertices, use
+On a fixed set of $n\ge3$ vertices we use the following notation
 
 $$
 \begin{aligned}

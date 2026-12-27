@@ -1,8 +1,8 @@
 ---
 title: Metric Distribution in Higher Grades
 date: 2026-11-03
-updated: 2026-12-12
-revision: 5
+updated: 2026-12-27
+revision: 6
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -238,7 +238,7 @@ This follows by summing (2): the grade-one identity gives $\sum_m c_ms_m^2=\alph
 
 ### The edge field does not determine pair contributions
 
-On the unit square, consider two forms:
+Consider the following two forms on the unit square
 
 $$
 f_1=[(abc)]^2+[(acd)]^2,\qquad

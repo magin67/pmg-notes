@@ -1,8 +1,8 @@
 ---
 title: The Gram Matrix and Directional Coordinates of a Balanced Graph
 date: 2026-10-24
-updated: 2026-12-12
-revision: 5
+updated: 2026-12-27
+revision: 6
 translated_revision: 6
 status: draft
 text_prepared_by: ChatGPT
@@ -225,7 +225,7 @@ Other weights are zero. Incoming and outgoing weighted degrees at the vertices a
 
 ![[images/A Balanced Graph with Different Sphere Coordinates.svg]]
 
-*Arrows show directions and numbers show weights. The two arcs between $a,b$ have unequal weights; arcs through $c$ maintain balance.*
+*Arrows show directions and numbers show weights. The two arcs between $a$ and $b$ have unequal weights; arcs through $c$ maintain balance.*
 
 Direct calculation gives
 

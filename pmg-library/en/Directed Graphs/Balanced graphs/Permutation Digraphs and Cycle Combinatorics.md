@@ -1,9 +1,9 @@
 ---
 title: Permutation Digraphs and Cycle Combinatorics
 date: 2026-10-24
-updated: 2026-12-12
-revision: 5
-translated_revision: 7
+updated: 2026-12-27
+revision: 6
+translated_revision: 8
 status: draft
 text_prepared_by: ChatGPT
 translation_key: permutation-digraphs-and-cycle-combinatorics
@@ -96,7 +96,7 @@ Let $N_k(\sigma)$ count the selected permutation's directed $k$-cycles.
 > [!note]- Proof
 > **Proof.** Count pairs consisting of a permutation and one marked $k$-cycle in it. There are $\binom nk$ choices of vertices, $(k-1)!$ cyclic orders, and $D_{n-k}$ derangements of the remaining vertices.
 >
-> Each permutation $\sigma$ is counted $N_k(\sigma)$ times. Dividing the pair count by $D_n$ therefore gives the mean. $\square$
+> Each permutation $\sigma$ is counted $N_k(\sigma)$ times. Dividing the pair count by $D_n$ therefore gives the mean of $N_k$. $\square$
 
 For $n=4$,
 
@@ -121,7 +121,7 @@ The loopless model generally does not give $1/k$. For instance, when $n\geqslant
 
 During sequential arc addition, retain indegree and outdegree at most $1$. An intermediate graph consists of closed directed cycles, open directed paths, and isolated vertices. Nontrivial open paths have imbalanced endpoints, so these states are not yet completed degree-one balanced graphs.
 
-Mark path components with an underline:
+We underline the arc counts of paths to distinguish them from those of cycles.
 
 - $k$: a closed directed cycle with $k$ arcs and $k$ vertices;
 - $\underline{k}$: an open directed path with $k$ arcs and $k+1$ vertices;
@@ -167,7 +167,7 @@ Either of the two paths can be closed, and they can be joined in two directions.
 
 ## Regular balanced graphs and permutation decompositions
 
-Call a balanced graph **regular of degree $d$** if each vertex has exactly $d$ incoming and $d$ outgoing arcs. Here $d\geqslant1$, all weights are $1$, loops and repeated arcs are excluded, and opposite arcs are allowed. Degree-two regularity differs from “2-balanced”: the latter means a symmetric graph admitting a decomposition into 2-cycles, without restricting vertex degrees.
+Call a balanced graph **regular of degree $d$** if each vertex has exactly $d$ incoming and $d$ outgoing arcs. Here $d\geqslant1$, all weights are $1$, loops and repeated arcs are excluded, and opposite arcs are allowed. Regularity of degree $2$ differs from “2-balanced”: the latter means a symmetric graph admitting a decomposition into 2-cycles, without restricting vertex degrees.
 
 > [!info] Regular balanced graphs and permutation decompositions
 > **Theorem.** Every such graph decomposes into $d$ arc-disjoint permutation digraphs, each spanning all original vertices.

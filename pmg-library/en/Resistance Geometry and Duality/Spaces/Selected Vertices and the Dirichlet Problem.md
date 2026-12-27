@@ -1,8 +1,8 @@
 ---
 title: Selected Vertices and the Dirichlet Problem
 date: 2026-10-14
-updated: 2026-12-12
-revision: 10
+updated: 2026-12-27
+revision: 11
 translated_revision: 10
 status: draft
 text_prepared_by: ChatGPT
@@ -166,7 +166,7 @@ Expanding the $q_j$ in the selected vertices and comparing the coefficient of ea
 >
 > The matrix $\mathbf B=(b_{xp})$, whose rows correspond to internal vertices and whose columns correspond to selected vertices, is called the **influence matrix**.
 
-Thus the geometric expansion of a projection and the extension of numerical values use the same coefficients. The value $f_x$ is obtained by evaluating the affine function on $\mathcal A_P$ at the element $q_x$, with the prescribed values $f_p$ at the selected vertices.
+Thus the geometric expansion of a projection and the extension of numerical values use the same coefficients. The value $f_x$ is obtained by evaluating the affine function at $q_x\in\mathcal A_P$, with the prescribed values $f_p$ at the selected vertices.
 
 For the proof, introduce a vector formed from the couplings of an internal vertex:
 
@@ -250,7 +250,7 @@ $$
 \widehat M=\exp\widehat L
 $$
 
-The first sum runs over unordered pairs of internal vertices. Couplings within $P$ disappear, while all couplings from $x$ to $P$ combine into a single coupling $xs$. The vertex $s$ is an ordinary element of affine weight $1$, not the null vector $z$.
+The first sum runs over unordered pairs of internal vertices. Couplings within $P$ disappear, while all couplings from $x$ to $P$ combine into a single coupling $xs$. The vertex $s$ is an ordinary element of affine weight $1$. The null vector $z$ has weight $0$ and plays no role in this construction.
 
 Let $I=\{x_1,\ldots,x_m\}$. The spanning-tree form of the new graph is $[(sx_1\ldots x_m)]^2$. It is the coefficient of this form that is extracted in the potential $u_{\widehat M}$.
 

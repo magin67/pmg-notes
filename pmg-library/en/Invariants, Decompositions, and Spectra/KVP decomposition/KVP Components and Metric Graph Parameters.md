@@ -3,7 +3,7 @@ title: KVP Components and Metric Graph Parameters
 date: 2026-10-26
 updated: 2026-12-12
 revision: 5
-translated_revision: 8
+translated_revision: 9
 status: draft
 text_prepared_by: ChatGPT
 translation_key: kvp-components-and-graph-metric-parameters

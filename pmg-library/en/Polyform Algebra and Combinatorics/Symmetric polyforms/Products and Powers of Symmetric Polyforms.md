@@ -3,7 +3,7 @@ title: "Products and Powers of Symmetric Polyforms"
 date: 2026-10-19
 updated: 2026-12-12
 revision: 8
-translated_revision: 9
+translated_revision: 10
 status: draft
 text_prepared_by: ChatGPT
 translation_key: products-and-powers-of-symmetric-polyforms

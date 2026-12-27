@@ -3,7 +3,7 @@ title: "The Four-Point Passport and State Reduction"
 date: 2026-10-30
 updated: 2026-11-11
 revision: 3
-translated_revision: 8
+translated_revision: 9
 status: draft
 text_prepared_by: ChatGPT
 lang: en

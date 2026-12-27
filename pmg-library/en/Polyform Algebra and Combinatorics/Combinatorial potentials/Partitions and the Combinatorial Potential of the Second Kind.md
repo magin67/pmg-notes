@@ -1,9 +1,9 @@
 ---
 title: Partitions and the Combinatorial Potential of the Second Kind
 date: 2026-10-20
-updated: 2026-12-12
-revision: 5
-translated_revision: 6
+updated: 2026-12-27
+revision: 6
+translated_revision: 7
 status: draft
 text_prepared_by: ChatGPT
 translation_key: partitions-and-second-kind-combinatorial-potential
@@ -75,7 +75,7 @@ Here $\binom42=6$ is the number of ways to choose two elements from four. Divisi
 
 ### A triple and a singleton
 
-Type $[3,1]$ gives four partitions:
+The four partitions of type $[3,1]$ are as follows.
 
 $$
 abc\mid d,\qquad abd\mid c,\qquad acd\mid b,\qquad bcd\mid a
@@ -172,7 +172,7 @@ $$
 w(\boldsymbol\mu)=m
 $$
 
-Repeated parts can be written compactly:
+We can use exponents to record repeated parts.
 
 $$
 [3,3,2]=[3^2,2],\qquad
@@ -252,7 +252,7 @@ Let $\mathbf x=[x_1,\ldots,x_m]$ be a numerical type, let $w=w(\mathbf x)$, and 
 > [!note]- Proof
 > **Proof.** Fix one order of listing the sizes $x_1,\ldots,x_m$. Arrange the $w$ distinguishable elements in a row, then cut the row into consecutive block positions of these sizes. There are $w!$ rows.
 >
-> First forget the order of elements within each position. A block of size $x_i$ has $x_i!$ internal arrangements with the same members. Independent rearrangements in all blocks give the product $[x_i!]!$.
+> First forget the order of elements within each position. A block of size $x_i$ has $x_i!$ internal arrangements with the same members. The counts for the individual blocks form the collection $[x_i!]$. Their product is $[x_i!]!$.
 >
 > After division, we obtain
 >

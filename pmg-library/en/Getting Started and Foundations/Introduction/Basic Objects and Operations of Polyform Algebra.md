@@ -3,7 +3,7 @@ title: Basic Objects and Operations of Polyform Algebra
 date: 2026-10-06
 updated: 2026-12-12
 revision: 15
-translated_revision: 18
+translated_revision: 19
 status: draft
 text_prepared_by: ChatGPT
 translation_key: polyform-algebra-basics

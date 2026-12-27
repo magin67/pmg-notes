@@ -3,7 +3,7 @@ title: "Laplacian, Green Matrix, and Effective Resistance Matrix: Mutual Transfo
 date: 2026-10-04
 updated: 2026-12-12
 revision: 9
-translated_revision: 9
+translated_revision: 10
 status: draft
 text_prepared_by: ChatGPT
 translation_key: laplacian-green-resistance-matrices

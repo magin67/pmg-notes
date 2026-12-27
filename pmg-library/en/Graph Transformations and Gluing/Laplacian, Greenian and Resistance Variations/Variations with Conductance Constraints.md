@@ -1,8 +1,8 @@
 ---
 title: Variations with Conductance Constraints
 date: 2026-10-31
-updated: 2026-11-18
-revision: 4
+updated: 2026-12-27
+revision: 5
 status: draft
 text_prepared_by: ChatGPT
 translation_key: variations-constrained-couplings
@@ -34,7 +34,7 @@ $$
 V=\{de,df,ef,ad,be,cf\}
 $$
 
-All absent couplings must remain zero:
+All couplings absent from the initial graph must remain zero.
 
 $$
 Z=\{ae,af,bd,bf,cd,ce\}

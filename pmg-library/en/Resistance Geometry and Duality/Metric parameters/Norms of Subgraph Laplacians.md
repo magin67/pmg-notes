@@ -1,8 +1,8 @@
 ---
 title: Norms of Subgraph Laplacians
 date: 2026-11-04
-updated: 2026-12-12
-revision: 6
+updated: 2026-12-27
+revision: 7
 translated_revision: 6
 status: draft
 text_prepared_by: ChatGPT
@@ -219,7 +219,7 @@ Even a single vertex has zero internal norm, yet it may be an articulation point
 
 Suppose only a finite set $B$ is observed, while couplings and other vertices are unknown. All pairwise resistances on $B$ determine its metric, but generally do not determine the internal Laplacian of the original network.
 
-For example, the same observed resistances $R_{ab}=R_{ac}=R_{bc}=2/3$ arise in two networks:
+For example, the following two networks give the same resistances $R_{ab}=R_{ac}=R_{bc}=2/3$ at the observed vertices $a,b,c$.
 
 | Network | Couplings | Actual internal Laplacian norm of $abc$ |
 |---|---|---:|

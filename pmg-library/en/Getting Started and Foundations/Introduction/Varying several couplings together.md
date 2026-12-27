@@ -1,9 +1,9 @@
 ---
 title: Varying Several Couplings Together
 date: 2026-10-05
-updated: 2026-12-12
-revision: 10
-translated_revision: 11
+updated: 2026-12-27
+revision: 11
+translated_revision: 12
 status: draft
 text_prepared_by: ChatGPT
 translation_key: joint-edge-variation
@@ -107,7 +107,7 @@ The matrix $G$ is symmetric and positive semidefinite. It describes the selected
 
 For a unit current injected at the end of pair $\beta$ and withdrawn at its start, $g_{\alpha\beta}$ is the end-minus-start potential difference across pair $\alpha$.
 
-For a set of indices $S$, retain only the rows and columns of $G$ with indices in $S$. The resulting matrix $G_S$ is a **principal submatrix**, and its determinant $\det G_S$ is a **principal minor**. For example, $S=\{1,3\}$ retains rows $1,3$ and columns $1,3$. Reversing one pair changes the signs of the corresponding row and column of $G$, so every principal minor is preserved.
+For a set of indices $S$, retain the corresponding rows and columns of $G$. The resulting matrix $G_S$ is a **principal submatrix**, and its determinant $\det G_S$ is a **principal minor**. For example, $S=\{1,3\}$ retains rows $1,3$ and columns $1,3$. Reversing one pair changes the signs of the corresponding row and column of $G$, so every principal minor is preserved.
 
 ## The spanning-tree coefficient and the connectivity condition
 

@@ -1,8 +1,8 @@
 ---
 title: Greenian Coefficients and Vertex Variations
 date: 2026-10-28
-updated: 2026-11-11
-revision: 4
+updated: 2026-12-27
+revision: 5
 translated_revision: 8
 status: draft
 text_prepared_by: ChatGPT
@@ -276,7 +276,7 @@ $$
 L(t)=L+t[a_{ij}]^2
 $$
 
-The added form has square zero, so
+The square of the added form vanishes, so the exponential becomes
 
 $$
 \exp L(t)=M\bigl(e+t[a_{ij}]^2\bigr)

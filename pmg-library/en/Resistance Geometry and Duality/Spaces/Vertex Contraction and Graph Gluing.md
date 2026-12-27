@@ -1,9 +1,9 @@
 ---
 title: Vertex Contraction and Graph Gluing
 date: 2026-10-14
-updated: 2026-12-12
-revision: 10
-translated_revision: 8
+updated: 2026-12-27
+revision: 11
+translated_revision: 9
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -125,7 +125,7 @@ This is the precise sense in which contraction gives a passage to a subspace. Th
 
 ### Derivation using potentials
 
-Recall that $\tau(G)$ is the spanning-tree coefficient, and $u_M(f)$ is the coefficient of the original spanning-tree form in the product $Mf$. The metric identity in the [[Core specification#Potential and the metric identity|Core Specification]] identifies the normalized potential with the numerical metric evaluation of the form.
+Compute the potential $u_N$ from the exponential $N$ of the contracted graph. Recall that $\tau(G)$ is the spanning-tree coefficient, and $u_M(f)$ is the coefficient of the original spanning-tree form in the product $Mf$. The metric identity in the [[Core specification#Potential and the metric identity|Core Specification]] identifies the normalized potential with the numerical metric evaluation of the form.
 
 > [!info] Derivation using potentials
 > **Lemma.** For the contraction of a pair $a,b$,
@@ -307,7 +307,7 @@ Here centers are calculated as elements of affine space: vertex combinations who
 > [!note]- Proof
 > **Proof.** Put $v_i=h_i-s$. The vectors $v_1,v_2$ belong to the orthogonal spaces of the two parts. Since the common vertex lies on both original spheres, $v_i^2=\rho(G_i)$.
 >
-> The element $h=h_1+h_2-s$ has affine weight $1$. For a vertex $x$ of the first part,
+> The element $h=h_1+h_2-s$ has affine weight $1$. Write $R(x,y;G)$ for resistance in the indicated graph. For a vertex $x$ of the first part,
 >
 > $$
 > \|x-h\|^2=\|(x-s)-v_1\|^2+\|v_2\|^2

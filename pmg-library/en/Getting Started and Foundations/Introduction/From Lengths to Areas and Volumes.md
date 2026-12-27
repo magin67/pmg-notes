@@ -1,9 +1,9 @@
 ---
 title: From Lengths to Areas and Volumes
 date: 2026-10-04
-updated: 2026-12-12
-revision: 10
-translated_revision: 10
+updated: 2026-12-27
+revision: 11
+translated_revision: 11
 status: draft
 text_prepared_by: ChatGPT
 translation_key: lengths-areas-volumes
@@ -161,7 +161,7 @@ The Gram determinant vanishes if and only if the vectors are linearly dependent.
 
 This section gives an alternative volume formula directly in terms of distances. On a first reading, you may proceed to [[#The spanning-tree coefficient as a Gram determinant|the spanning-tree coefficient]]: the subsequent arguments use the Gram formula.
 
-Let $\ell_{ij}=\|p_j-p_i\|$ for vertices $p_0,\ldots,p_k$, and define the matrix
+Let $\ell_{ij}=\|p_j-p_i\|$ for vertices $p_0,\ldots,p_k$, and define the matrix $M$
 
 $$
 M=\begin{pmatrix}

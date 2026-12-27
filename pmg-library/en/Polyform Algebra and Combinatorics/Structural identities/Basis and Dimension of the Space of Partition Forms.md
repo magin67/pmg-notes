@@ -1,9 +1,9 @@
 ---
 title: Basis and Dimension of the Space of Partition Forms
 date: 2026-10-18
-updated: 2026-12-12
-revision: 6
-translated_revision: 7
+updated: 2026-12-27
+revision: 7
+translated_revision: 8
 status: draft
 text_prepared_by: ChatGPT
 translation_key: partition-form-basis-and-dimension
@@ -26,7 +26,7 @@ The general proof uses two known combinatorial results: the Kenyon-Wilson algori
 
 ## The space whose dimension we compute
 
-Let $A=\{a_1,\ldots,a_n\}$, $n\geqslant1$, be a basis of the formal space $V$, and let $W=\ker\varepsilon$ be the $(n-1)$-dimensional space of affine vectors. For a partition $\pi=B_1|\cdots|B_k$, recall
+Let $A=\{a_1,\ldots,a_n\}$, $n\geqslant1$, be a basis of the formal space $V$, and let $W=\ker\varepsilon$ be the space of affine vectors. Its dimension is $n-1$. For a partition $\pi=B_1|\cdots|B_k$, recall
 
 $$
 X_\pi=(B_1)\cdots(B_k),\qquad
@@ -87,13 +87,13 @@ q_{ac|bd}
 \end{aligned}
 $$
 
-Thus a basis can be chosen in the order
+We can therefore order the basis elements as follows
 
 $$
 q_{a|bcd},\ q_{b|acd},\ q_{c|abd},\ q_{d|abc},\ q_{ab|cd},\ q_{ad|bc}
 $$
 
-One of the seven forms is now expressed through the other six. This proves that the selected family spans the space. Its independence is checked by the pairing matrix in “A four-vertex check”: its determinant is $8$. Thus this grade really has dimension $6$, with one independent relation.
+One of the seven forms is now expressed through the other six. This proves that the selected family spans the space. Its independence is checked by the pairing matrix in “A four-vertex check”: its determinant is $8$. Thus the dimension of this grade is $6$, and the number of independent relations is $1$.
 
 Repeat the exact check in the [[en/PythonExamples/Example - Checking Structural Identities#Rank and kernel on four vertices|Python example]].
 

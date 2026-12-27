@@ -1,9 +1,9 @@
 ---
 title: Resistance Variations in Graphs and Continuous Media
 date: 2026-11-13
-updated: 2026-12-12
-revision: 4
-translated_revision: 5
+updated: 2026-12-27
+revision: 5
+translated_revision: 6
 status: draft
 text_prepared_by: ChatGPT
 translation_key: electrometry-variations-in-graphs-and-continuous-media
@@ -107,7 +107,7 @@ The product of gradients is a standard sensitivity kernel in electrometry. For c
 > \int_\Omega\sigma\nabla u_{ab}\cdot\nabla v\,dx=v_a-v_b
 > $$
 >
-> Here $v_i$ is its value on electrode $i$. Differentiating at fixed currents gives
+> Here $v_i$ is the value of $v$ on electrode $i$. Differentiating at fixed currents gives
 >
 > $$
 > \int_\Omega\sigma\nabla(du_{ab})\cdot\nabla v\,dx
@@ -314,7 +314,7 @@ c^\partial_{ac}=c^\partial_{ad}=c^\partial_{bc}=c^\partial_{bd}
 =\frac{t}{4(t+1)}
 $$
 
-The values and derivatives at $t=1$ are:
+The table lists the values and derivatives at $t=1$.
 
 | Pairs | $R$ | $dR/dt$ | $c^\partial$ | $dc^\partial/dt$ |
 | --- | ---: | ---: | ---: | ---: |

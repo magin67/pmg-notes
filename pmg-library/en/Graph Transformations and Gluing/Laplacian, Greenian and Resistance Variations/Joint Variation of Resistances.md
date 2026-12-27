@@ -1,8 +1,8 @@
 ---
 title: Joint Variation of Resistances
 date: 2026-10-31
-updated: 2026-11-18
-revision: 4
+updated: 2026-12-27
+revision: 5
 status: draft
 text_prepared_by: ChatGPT
 translation_key: variations-joint-resistances
@@ -81,7 +81,7 @@ $$
 
 Formulas (1)-(2) will be derived below by substitution into the general formula. Setting $\alpha=\beta=1/3$ gives $\Phi=5/3$ and the numbers in the example. Setting $\beta=0$ recovers [[One Resistance and Quadric Connectivity#Substitution for the triangle|the single-resistance formulas]].
 
-The mixed term is directly visible here:
+We can read off the mixed term from the expansion
 
 $$
 \Phi=1+\alpha+\beta-\frac34\alpha^2

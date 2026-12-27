@@ -1,9 +1,9 @@
 ---
 title: Metric of Higher-Grade Objects
 date: 2026-10-06
-updated: 2026-12-12
-revision: 12
-translated_revision: 14
+updated: 2026-12-27
+revision: 13
+translated_revision: 15
 status: draft
 text_prepared_by: ChatGPT
 translation_key: higher-grade-object-metric
@@ -231,7 +231,7 @@ Forms, their transposition, and polarization were defined in [[Basic Objects and
 
 Symmetry of the numerical evaluation does not imply equality of the forms $[X,Y]$ and $[Y,X]$. In particular, their difference may be a nonzero form with zero evaluation.
 
-The product of forms retains the rule
+The product of two forms follows the same multiplication rule
 
 $$
 [X,Y][A,B]=[X A,Y B]

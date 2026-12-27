@@ -1,9 +1,9 @@
 ---
 title: "The Normalized Forest Polynomial and Power-Sum Parameters"
 date: 2026-10-28
-updated: 2026-11-11
-revision: 3
-translated_revision: 7
+updated: 2026-12-27
+revision: 4
+translated_revision: 8
 status: draft
 text_prepared_by: ChatGPT
 translation_key: normalized-forest-polynomial-and-power-sum-parameters
@@ -320,7 +320,7 @@ The weights $\gamma_{ij}$ may have either sign. This is a third reduction: it us
 | $F_{\mathrm{Gr}}(u)$ | Ordinary forests of $k$ couplings with weights $\gamma_{ij}$ | Sum of products of $\gamma_{ij}$ |
 | $P_{\mathrm{Gr}}(u)$ | Rooted Greenian forests; equivalently, rooted original forests of corank $k$ | $p_{L,d-k}/(n\tau)$ |
 
-Since $F_{\mathrm{Gr}}(0)=1$, its formal logarithm also defines power sums of its own factorization parameters. This implies neither equality with $s_m^{\mathrm{for}}$ nor equality with the traces (12). Even the first coefficients differ:
+Since $F_{\mathrm{Gr}}(0)=1$, the formal logarithm of $F_{\mathrm{Gr}}$ also defines power sums of its own factorization parameters. This implies neither equality with $s_m^{\mathrm{for}}$ nor equality with the traces (12). Even the first coefficients differ:
 
 $$
 [u]\Phi_G=\frac{f_{d-1}}\tau,\qquad

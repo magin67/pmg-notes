@@ -1,9 +1,9 @@
 ---
 title: "Example: Deleting an Edge and a Bridge"
 date: 2026-10-29
-updated: 2026-12-12
-revision: 5
-translated_revision: 5
+updated: 2026-12-27
+revision: 6
+translated_revision: 6
 status: draft
 text_prepared_by: ChatGPT
 translation_key: python-edge-deletion
@@ -21,7 +21,7 @@ This example illustrates the deletion rule in [[Laplacian Exponential#Adding and
 
 This example was checked with `polyform_algebra 0.9.0`. Environment setup: [[Installing the Library and Running Examples]]. Run the Python cells in order.
 
-![[images/Deleting an edge and a bridge.svg]]
+![Deleting an edge of a cycle and deleting a bridge](<images/Deleting an edge and a bridge.svg>)
 
 ## Deletion rule
 

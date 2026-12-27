@@ -1,9 +1,9 @@
 ---
 title: Terminology
 date: 2026-10-09
-updated: 2026-12-12
-revision: 34
-translated_revision: 33
+updated: 2026-12-27
+revision: 35
+translated_revision: 34
 status: draft
 text_prepared_by: ChatGPT
 translation_key: pmg-terminology
@@ -22,7 +22,7 @@ Russian version: [[ru/Начало работы и основания/Основ
 
 The main model is a finite connected undirected graph without loops, with positive conductances on existing edges. The algebraic definitions do not require a graph. The disconnected case is addressed in the specification. Terms for the balanced model appear in [[PMG terminology#Balanced graphs and directional metrics|Balanced graphs and directional metrics]]; symmetric formulas do not automatically extend to that model.
 
-The tables use three status labels:
+The tables use three labels to indicate the status of a term.
 
 - **Standard:** the term has its usual mathematical meaning in the stated field.
 - **Qualified:** the term is established, but the object, convention, or normalization requires clarification here.
@@ -62,7 +62,7 @@ The notation $[x_i!]$ first constructs a new collection using the same indices a
 | Vertex-pair vector | Вектор пары вершин | PMG | The difference $a_{ij}=a_j-a_i=(ij)$, regardless of vertex norms or the presence of an edge. Reversing the order changes its sign. |
 | Two-point vector | Двуточечный вектор | PMG | The difference of two points. For a graph with local vertices, it is a vertex-pair vector. For arbitrary elements, use “difference of elements”. |
 | Multipoint expression of a vector | Многоточечная запись вектора | PMG | Three or more nonzero coefficients in a chosen basis of local vertices. The point count describes the expression, not another grade. Without locality, refer to the number of vertices involved. |
-| Space of affine vectors | Пространство аффинных векторов | Qualified | The $(n-1)$-dimensional subspace $W\subset V$ consisting of combinations with zero coefficient sum. |
+| Space of affine vectors | Пространство аффинных векторов | Qualified | The subspace $W\subset V$ of dimension $n-1$ consisting of combinations with zero coefficient sum. |
 | Exterior product; wedge product | Внешнее произведение | Standard | The product $XY$ in the exterior algebra, usually denoted by $X\wedge Y$. Exchanging homogeneous structures introduces a sign depending on their grades. |
 | Exterior structure of grade $k$ | Внешняя структура грейда $k$ | PMG | A structure in $\Lambda^kV$ or $\Lambda^kW$, including linear combinations of exterior products. Earlier headings use the general name “exterior structure”. At $k=1$, it is an object of the underlying space. |
 | Decomposable exterior structure | Простая внешняя структура | Qualified | A structure expressible as a single exterior product. A sum of decomposable structures need not be decomposable. |
@@ -199,8 +199,8 @@ When representations occur together, the polyform retains an ordinary letter and
 | Grade-one vector form | Векторная форма первого грейда | PMG | In the symmetric case, a sum of quadratic forms of vectors in $W$: $\sum c_\ell[u_\ell]^2$. The Laplacian and the Greenian have canonical representations through $[a_{ij}]^2$. Coefficients may have either sign. |
 | Boundary polyform | Граничная полиформа | PMG | A polyform whose form arguments belong to exterior powers of the vector space $W$. Laplacian and Greenian exponentials are of this type; higher grades contain exterior products of several vectors. |
 | Greenian | Гриниан | PMG | The grade-one form $\mathrm{Gr}=\sum_{i,j}\mathrm{Gr}_{ij}[a_i-h,a_j-h]$ with Green matrix $\mathbf{Gr}=\mathbf L^+$. In the symmetric case, $\mathrm{Gr}=-\sum_{i<j}\mathrm{Gr}_{ij}[a_{ij}]^2$. Formerly called the Green polyform; distinct from a Gram matrix $\mathbf G$. |
-| Dual representation of the Greenian | Дуальное представление гриниана | PMG | The form $Q_1$ on $W^*$ satisfying $\mathcal C(Q_1)=\mathrm{Gr}$ for $\mathcal C:a_i^\vee\mapsto p_i=a_i-h$. Its exponential $D=\exp Q_1$ has grade-zero term $e$. The dual elements satisfy $\sum_i a_i^\vee=0$; they are distinct from the independent direct vertices $a_i$. In a section confined to one space, the mark $\vee$ may be omitted by explicit convention. |
-| Mutually dual exponentials | Взаимно-дуальные экспоненты | PMG | For nondegenerate symmetric first grades: $M_d/Q_k=M_{d-k}$ and $Q_d/M_k=Q_{d-k}$ in paired direct and dual spaces. The slash means exterior contraction. This is a relation, not a separate type of polyform or multiplicative inversion. |
+| Dual representation of the Greenian | Дуальное представление гриниана | PMG | The form $Q_1$ on $W^*$ satisfying $\mathcal C(Q_1)=\mathrm{Gr}$ for $\mathcal C:a_i^\vee\mapsto p_i=a_i-h$. Its exponential $D=\exp Q_1$ has grade-zero term $e$. The dual element $a_i^\vee$ and the direct vertex $a_i$ belong to different spaces. The dual elements satisfy $\sum_i a_i^\vee=0$. In a section confined to one space, the mark $\vee$ may be omitted by explicit convention. |
+| Mutually dual exponentials | Взаимно-дуальные экспоненты | PMG | For nondegenerate symmetric first grades: $M_d/Q_k=M_{d-k}$ and $Q_d/M_k=Q_{d-k}$ in paired direct and dual spaces. The slash $/$ denotes exterior contraction. This is a relation, not a separate type of polyform or multiplicative inversion. |
 | Greenian exponential in the direct space | Экспонента гриниана в прямом пространстве | PMG | $N=\mathcal C(D)=\exp(\mathrm{Gr})$. With the same top-grade form $T_n$, $\tau(N)=1/(n^2\tau(G))$ for a connected undirected graph with positive conductances. It is not the multiplicative inverse of $M=\exp L$. |
 | Exterior contraction in both arguments of a form | Внешнее удаление в обоих аргументах формы | Qualified | The linear operation $/$ between paired direct and dual sides, used in $M_d/Q_k=M_{d-k}$. Distinct from polyform multiplication, matrix pseudoinversion, and division of numbers. [[Laplacian and Greenian - Mutual Duality of Exponentials]]. |
 
@@ -510,7 +510,7 @@ An arc specifies a change to the graph. An ordered pair for measurement can be c
 | Centroid measurement form of an ordered pair | Центроидная измерительная форма пары | $\Phi_{ij}=[a_j-h,a_j-a_i]$, where $h$ uses all graph vertices. |
 | Root coefficient of a form | Корневой коэффициент формы | $u_s(F)$ is the top-grade coefficient of $MF[a_s]^2$. In particular $u_s(e)=\tau_s$. |
 | Normalization by total spanning-tree potential | Нормировка по сумме остовных потенциалов | $P_M^\Sigma(F)=\sum_su_s(F)/S$ with $S=\sum_s\tau_s>0$. One-way resistance equals $P_M^\Sigma(\Phi_{ij})$. |
-| Directed scalar product; directional pairing | Направленное скалярное произведение (НСП) | The bilinear evaluation $\beta(u,v)=P_M^\Sigma([u,v])$ takes the source vector first and the receiver second. Its diagonal can be negative in an unbalanced digraph. |
+| Directed scalar product; directional pairing | Направленное скалярное произведение (НСП) | The bilinear evaluation $\beta(u,v)=P_M^\Sigma([u,v])$ takes the source vector first and the receiver second. In an unbalanced digraph, $\beta(u,u)$ need not be positive. |
 | Starting-vertex contribution | Вклад начальной вершины | $P_M^\Sigma(F_i)$, where $F_i$ is the product of consecutive pair forms starting at $a_i$. Summing over starts gives the boundary norm. |
 
 [[en/Getting Started and Foundations/Foundations/Core specification#Polyforms of general digraphs|Polyforms of general digraphs]].
@@ -567,7 +567,7 @@ The following definitions are used in the published series “Spaces”. They ex
 | Term | Russian equivalent | Meaning and source |
 | --- | --- | --- |
 | Frame of an object | Фрейм объекта | A representation of an object as a linear combination of selected elements, including the elements and coefficients. The set may be dependent; different frames may represent one object. [[Decomposing a Form into Atomic and Difference Parts#The frame of an object]]. |
-| Bi-coordinates | Би-координаты | Coefficients of the unique expansion of an object in a chosen basis of the corresponding linear space. A basis of weight-one elements is not required; barycentric coordinates of elements are a special case. [[Bi-coordinates and Di-coordinates#Bi-coordinates]]. |
+| Bi-coordinates | Би-координаты | Coefficients of the unique expansion of an object in a chosen basis of the corresponding linear space. A basis of elements of weight $1$ is not required; barycentric coordinates of elements are a special case. [[Bi-coordinates and Di-coordinates#Bi-coordinates]]. |
 | Bi-coordinate matrix | Матрица би-координат | The matrix $\mathbf B$ of expansion coefficients of selected objects in a specified basis. Its definition must state whether the coordinates of each object occupy a row or a column. The influence matrix is a particular case. |
 | Extended isotropic Gram matrix | Расширенный изотропный грамиан | The matrix $\mathbf G_z=G(a_1,\ldots,a_n,z)$ for local vertices and the null vector. With $z$ last, its blocks are $\left(\begin{smallmatrix}\mathbf G&\mathbf1\\\mathbf1^{\mathsf T}&0\end{smallmatrix}\right)$. [[The Null Vector, Isotropic Representation, and the Boundary#The vertex Gram matrix and the extended Gram matrix]]. |
 | Di-coordinates | Ди-координаты | Inner products of an object with the elements of the chosen basis. When the metric on its subspace is nondegenerate, these are also the coefficients of the projection in the reciprocal basis. [[Bi-coordinates and Di-coordinates#Di-coordinates: inner products]]. |
@@ -608,6 +608,7 @@ Within a derivation, distinguish the graph $G$, a Gram matrix $\mathbf G$, and t
 
 | Revision | Date | Content |
 |---|---|---|
+| 35 | 2026-12-27 | Aligned the notation for grades and the descriptions of the dual representation of the Greenian and the directed scalar product. |
 | 34 | 2026-12-12 | Added resistance symmetrization and specified the scope of Laplacian reconstruction from one-way resistances. |
 | 33 | 2026-12-12 | Aligned the terms for the norm of an exterior structure and the Russian spelling of spanning forests. |
 | 32 | 2026-11-21 | Added digraph measurement forms, root normalization and starting-vertex contributions. |

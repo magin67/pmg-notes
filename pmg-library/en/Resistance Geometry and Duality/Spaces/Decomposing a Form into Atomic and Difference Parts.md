@@ -3,7 +3,7 @@ title: Decomposing a Form into Atomic and Difference Parts
 date: 2026-11-08
 updated: 2026-12-12
 revision: 3
-translated_revision: 3
+translated_revision: 4
 status: draft
 text_prepared_by: ChatGPT
 lang: en

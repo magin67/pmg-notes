@@ -3,7 +3,7 @@ title: "Why Chain Configuration Preserves Matroid Parameters"
 date: 2026-10-31
 updated: 2026-11-18
 revision: 5
-translated_revision: 10
+translated_revision: 11
 status: draft
 text_prepared_by: ChatGPT
 lang: en

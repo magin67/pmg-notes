@@ -1,8 +1,8 @@
 ---
 title: "Edge Resistances and Random Spanning Trees"
 date: 2026-10-28
-updated: 2026-11-11
-revision: 4
+updated: 2026-12-27
+revision: 5
 translated_revision: 8
 status: draft
 text_prepared_by: ChatGPT
@@ -175,7 +175,7 @@ $$
 0<\eta_\ell\le1,\qquad 0<R_\ell\le\frac1{c_\ell}
 $$
 
-Equality $\eta_\ell=1$ holds exactly when $\ell$ is a bridge. Indeed, every spanning tree contains every bridge. If an edge is not a bridge, its deletion leaves a connected graph with a positive-weight tree omitting it.
+Equality $\eta_\ell=1$ holds exactly when $\ell$ is a bridge. Indeed, every spanning tree contains every bridge. If an edge is not a bridge, its deletion leaves a connected graph with a positive-weight spanning tree that omits $\ell$.
 
 Thus the effective resistance of the endpoints equals the edge's own resistance exactly for a bridge. For other edges, the inequality is strict.
 

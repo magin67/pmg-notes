@@ -1,9 +1,9 @@
 ---
 title: "Diagonal Representation of Polyforms and Duality"
 date: 2026-10-30
-updated: 2026-12-12
-revision: 5
-translated_revision: 9
+updated: 2026-12-27
+revision: 6
+translated_revision: 10
 status: draft
 text_prepared_by: ChatGPT
 lang: en
@@ -96,7 +96,7 @@ $$
 
 The first mode distinguishes the endpoints; the second distinguishes the middle vertex from the two endpoints. Reversing the signs of all components of a mode changes neither its projector nor its quadratic form.
 
-![[images/Eigenmodes of the Path P3.svg]]
+![The constant and two nonconstant Laplacian eigenmodes of the path P3](<images/Eigenmodes of the Path P3.svg>)
 
 *Figure 1. Eigenvector components at the path vertices. Blue means a positive component, orange a negative one, and grey zero; the numbers are exact. The multipliers of the Laplacian and Green matrices are shown on the right. The constant mode is separated from the two directions of the centered space.*
 

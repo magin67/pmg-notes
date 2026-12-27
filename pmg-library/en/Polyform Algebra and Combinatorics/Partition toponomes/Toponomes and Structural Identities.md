@@ -3,7 +3,7 @@ title: Toponomes and Structural Identities
 date: 2026-10-22
 updated: 2026-12-12
 revision: 4
-translated_revision: 5
+translated_revision: 6
 status: draft
 text_prepared_by: ChatGPT
 translation_key: partition-toponomes-and-structural-identities
